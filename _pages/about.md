@@ -160,7 +160,7 @@ redirect_from:
       </div>
       <h3>DiffFluid: Plain Diffusion Models are Effective Predictors of Flow Dynamics</h3>
       <p>
-        <strong>Dongyu Luo</strong>, Jianyu Wu, Jing Wang, Hairun Xie, Xiangyu Yue,
+        <strong>Dongyu Luo</strong>, Jianyu Wu, Jing Wang, Hairun Xie, <a href="https://xyue.io/">Xiangyu Yue</a>,
         <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>.
       </p>
       <p class="publication__desc">
