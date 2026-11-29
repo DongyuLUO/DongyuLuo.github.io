@@ -453,6 +453,7 @@ body.home-layout .home-nav__links a:last-child {
 }
 
 .publication__desc {
+    margin-top: 0.3rem;
     color: var(--home-muted) !important;
     font-size: 0.93rem !important;
     line-height: 1.55;
@@ -576,23 +577,58 @@ body.home-layout .home-nav__links a:last-child {
 .timeline__logo-box {
     display: flex;
     align-items: center;
-    justify-content: center;
-    width: 186px;
-    height: 54px;
-    padding: 7px 14px;
-    border: 1px solid var(--home-border);
-    border-radius: 8px;
-    background: #ffffff;
-    box-shadow: 0 2px 8px rgba(31, 35, 40, 0.04);
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 210px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
 }
 
 .timeline__logo {
     display: block;
-    max-width: 100%;
-    max-height: 100%;
+    max-width: 195px;
+    max-height: 46px;
     width: auto;
     height: auto;
     object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.timeline__logo--sharpa {
+    max-width: 148px;
+    max-height: 28px;
+}
+
+.timeline__logo--umd {
+    max-width: 190px;
+    max-height: 40px;
+}
+
+.timeline__logo--hku {
+    max-width: 195px;
+    max-height: 46px;
+}
+
+.timeline__logo--shlab {
+    max-width: 190px;
+    max-height: 60px;
+}
+
+html.dark-mode .timeline__logo-box {
+    display: inline-flex;
+    width: fit-content;
+    padding: 6px 10px;
+    border: 1px solid var(--home-border);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+html.dark-mode .timeline__logo {
+    mix-blend-mode: normal;
 }
 
 .timeline__head {
