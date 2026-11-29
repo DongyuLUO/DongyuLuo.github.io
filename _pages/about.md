@@ -168,38 +168,23 @@ redirect_from:
 
   <article class="publication">
     <div class="publication__media publication__media--cover">
-      <video autoplay loop muted playsinline preload="metadata" aria-label="IROS 2026 Robotic Origami Challenge Sharpa robot video">
+      <video autoplay loop muted playsinline preload="metadata" aria-label="Robotic Origami Challenge Sharpa CraftNet video">
         <source src="assets/videos/origami_teaser.mp4" type="video/mp4">
       </video>
     </div>
     <div class="publication__body">
       <div class="publication__badges">
         <span class="badge badge--workshop">IROS 2026</span>
+        <span class="badge badge--workshop">CoRL 2026 · SPIN Workshop</span>
       </div>
       <h3>The Robotic Origami Challenge</h3>
       <p class="publication__desc">
-        Built the end-to-end Sharpa CraftNet pipeline—from data collection and policy training to real-world deployment—delivering the baseline model and training dataset for participating teams, alongside on-site technical support and live demonstrations.
+        Built Sharpa’s end-to-end CraftNet baseline model and training dataset, supporting on-site live demonstrations for the IROS 2026 Robotic Origami Challenge and the CoRL 2026 SPIN Workshop (Child–Robot Dexterity Challenge).
       </p>
       <p class="publication__links">
-        <a href="https://robotic-origami-challenge.github.io/">Website</a>
-      </p>
-    </div>
-  </article>
-
-  <article class="publication">
-    <div class="publication__media publication__media--cover">
-      <img src="images/spin_challenge.jpg" alt="CoRL 2026 SPIN Workshop Child-Robot Dexterity Challenge">
-    </div>
-    <div class="publication__body">
-      <div class="publication__badges">
-        <span class="badge badge--workshop">CoRL 2026 · SPIN Workshop</span>
-      </div>
-      <h3>The Child–Robot Dexterity Challenge</h3>
-      <p class="publication__desc">
-        Developed the end-to-end Sharpa CraftNet workflow (data collection, training, and deployment), providing the baseline model, training dataset, and on-site technical support and live demonstrations.
-      </p>
-      <p class="publication__links">
-        <a href="https://spin-workshop.github.io/">Website</a>
+        <a href="https://robotic-origami-challenge.github.io/">Robotic Origami Challenge (IROS 2026)</a>
+        <span>/</span>
+        <a href="https://spin-workshop.github.io/">SPIN Workshop &amp; Challenge (CoRL 2026)</a>
       </p>
     </div>
   </article>
