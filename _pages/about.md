@@ -210,7 +210,8 @@ redirect_from:
   <div class="timeline">
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo timeline__logo--sharpa" src="images/logo_sharpa.png" alt="Sharpa logo">
+        <img class="timeline__logo timeline__logo--light timeline__logo--sharpa" src="images/logo_sharpa.png" alt="Sharpa logo">
+        <img class="timeline__logo timeline__logo--dark timeline__logo--sharpa" src="images/logo_sharpa_dark.png" alt="" aria-hidden="true">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
@@ -224,7 +225,8 @@ redirect_from:
 
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo timeline__logo--umd" src="images/logo_umd.png" alt="University of Maryland logo">
+        <img class="timeline__logo timeline__logo--light timeline__logo--umd" src="images/logo_umd.png" alt="University of Maryland logo">
+        <img class="timeline__logo timeline__logo--dark timeline__logo--umd" src="images/logo_umd_dark.png" alt="" aria-hidden="true">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
@@ -238,7 +240,8 @@ redirect_from:
 
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo timeline__logo--shlab" src="images/logo_shlab.png" alt="Shanghai AI Laboratory logo">
+        <img class="timeline__logo timeline__logo--light timeline__logo--shlab" src="images/logo_shlab.png" alt="Shanghai AI Laboratory logo">
+        <img class="timeline__logo timeline__logo--dark timeline__logo--shlab" src="images/logo_shlab_dark.png" alt="" aria-hidden="true">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
@@ -272,7 +275,8 @@ redirect_from:
     -->
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo timeline__logo--hku" src="images/logo_hku.png" alt="The University of Hong Kong logo">
+        <img class="timeline__logo timeline__logo--light timeline__logo--hku" src="images/logo_hku.png" alt="The University of Hong Kong logo">
+        <img class="timeline__logo timeline__logo--dark timeline__logo--hku" src="images/logo_hku_dark.png" alt="" aria-hidden="true">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
@@ -285,7 +289,8 @@ redirect_from:
 
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo timeline__logo--umd" src="images/logo_umd.png" alt="University of Maryland logo">
+        <img class="timeline__logo timeline__logo--light timeline__logo--umd" src="images/logo_umd.png" alt="University of Maryland logo">
+        <img class="timeline__logo timeline__logo--dark timeline__logo--umd" src="images/logo_umd_dark.png" alt="" aria-hidden="true">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
