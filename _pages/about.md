@@ -87,6 +87,9 @@ redirect_from:
         <a href="https://www.weiyuliu.com/">Weiyu Liu</a>,
         <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
       </p>
+      <p class="publication__desc">
+        Adapts frozen robot policies via real-world RL using brief hands-on human physical help as state-preference pairs—without teleoperation hardware—reaching 30/30 autonomous success within 10 minutes of online data.
+      </p>
     </div>
   </article>
 
@@ -105,6 +108,9 @@ redirect_from:
         <strong>Dongyu Luo*</strong>,
         <a href="https://colinyu1.github.io/">Kelin Yu*</a>,
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
+      </p>
+      <p class="publication__desc">
+        A physics-and-rendering decoupled visuotactile simulator modeling normal and shear gel contact mechanics with fast optical and reference-guided tactile renderers for scalable contact-rich manipulation.
       </p>
     </div>
   </article>
@@ -125,6 +131,9 @@ redirect_from:
         <a href="https://users.umiacs.umd.edu/~fermulcm/">Cornelia Fermüller</a>,
         <a href="https://users.umiacs.umd.edu/~yiannis/">Yiannis Aloimonos</a>,
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
+      </p>
+      <p class="publication__desc">
+        A two-stage, physics-guided generative framework that synthesizes controllable tactile images conditioned on contact force and pose to scale data for downstream perception and manipulation tasks.
       </p>
       <p class="publication__links">
         <a href="https://dongyuluo.github.io/controltac/">Project Page</a>
@@ -153,6 +162,9 @@ redirect_from:
       <p>
         <strong>Dongyu Luo</strong>, Jianyu Wu, Jing Wang, Hairun Xie, Xiangyu Yue,
         <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>.
+      </p>
+      <p class="publication__desc">
+        Investigates plain diffusion models as general-purpose predictors for modeling complex fluid dynamics across diverse physical benchmarks and grid geometries.
       </p>
       <p class="publication__links">
         <a href="https://arxiv.org/pdf/2409.13665">PDF</a>
@@ -198,42 +210,42 @@ redirect_from:
   <div class="timeline">
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo" src="images/logo_sharpa.png" alt="Sharpa logo">
+        <img class="timeline__logo timeline__logo--sharpa" src="images/logo_sharpa.png" alt="Sharpa logo">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
           <strong class="timeline__institution">Sharpa</strong>
           <time class="timeline__date">Jul 2026 – Present</time>
         </div>
-        <span class="timeline__role">Research Intern · Dexterous manipulation (CraftNet), Policy adaptation (Upaya)</span>
+        <span class="timeline__role">Research Intern</span>
         <span class="timeline__meta">Advisors: Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a></span>
       </div>
     </div>
 
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo" src="images/logo_umd.png" alt="University of Maryland logo">
+        <img class="timeline__logo timeline__logo--umd" src="images/logo_umd.png" alt="University of Maryland logo">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
           <strong class="timeline__institution">UMD Multisensory Machine Intelligence Lab</strong>
           <time class="timeline__date">Jan 2025 – Present</time>
         </div>
-        <span class="timeline__role">Research Intern · Tactile synthesis (ControlTac), Contact simulation (RoboTac)</span>
+        <span class="timeline__role">Research Intern</span>
         <span class="timeline__meta">Advisors: Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a> and <a href="https://colinyu1.github.io/">Kelin Yu</a></span>
       </div>
     </div>
 
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo" src="images/logo_shlab.png" alt="Shanghai AI Laboratory logo">
+        <img class="timeline__logo timeline__logo--shlab" src="images/logo_shlab.png" alt="Shanghai AI Laboratory logo">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
           <strong class="timeline__institution">Shanghai Artificial Intelligence Laboratory</strong>
           <time class="timeline__date">Apr 2024 – Dec 2024</time>
         </div>
-        <span class="timeline__role">Research Intern · Diffusion-based fluid dynamics prediction (DiffFluid)</span>
+        <span class="timeline__role">Research Intern</span>
         <span class="timeline__meta">Advisors: Prof. <a href="https://scholar.google.com/citations?user=pw_0Z_UAAAAJ&amp;hl=en">Wanli Ouyang</a> and Dr. <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a></span>
       </div>
     </div>
@@ -260,7 +272,7 @@ redirect_from:
     -->
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo" src="images/logo_hku.png" alt="The University of Hong Kong logo">
+        <img class="timeline__logo timeline__logo--hku" src="images/logo_hku.png" alt="The University of Hong Kong logo">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
@@ -273,7 +285,7 @@ redirect_from:
 
     <div class="timeline__item">
       <div class="timeline__logo-box">
-        <img class="timeline__logo" src="images/logo_umd.png" alt="University of Maryland logo">
+        <img class="timeline__logo timeline__logo--umd" src="images/logo_umd.png" alt="University of Maryland logo">
       </div>
       <div class="timeline__content">
         <div class="timeline__head">
