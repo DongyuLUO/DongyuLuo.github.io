@@ -360,12 +360,32 @@ body.home-layout a:hover {
     align-items: start;
 }
 
-.publication__media img {
+.publication + .publication {
+    margin-top: 1.75rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--home-border);
+}
+
+.publication__media img,
+.publication__media video {
     display: block;
     width: 100%;
+    height: auto;
     border: 1px solid var(--home-border);
     border-radius: 6px;
     background: var(--home-surface);
+}
+
+.publication--text .publication__aside {
+    padding-top: 0.12rem;
+    color: var(--home-muted);
+    font-family: var(--home-display-font);
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.publication--text .publication__body {
+    grid-column: 2;
 }
 
 .publication__body h3 {
@@ -409,6 +429,22 @@ body.home-layout a:hover {
 
 .badge--workshop {
     background: var(--home-badge-secondary);
+}
+
+.badge--review {
+    background: #6c584c;
+}
+
+.badge--report {
+    background: #3d5a6c;
+}
+
+html.dark-mode .badge--review {
+    background: #7d685b;
+}
+
+html.dark-mode .badge--report {
+    background: #4f6e82;
 }
 
 .publication__links {
@@ -499,10 +535,29 @@ body.home-layout a:hover {
     font-weight: 500;
 }
 
+.service-item {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 3rem;
+    align-items: baseline;
+}
+
+.service-item__label {
+    color: var(--home-muted);
+    font-family: var(--home-display-font);
+    font-size: 0.9rem;
+}
+
 .timeline__meta {
     margin-top: 0.2rem;
     color: var(--home-muted);
     font-size: 0.9rem;
+}
+
+.timeline__desc {
+    margin: 0.35rem 0 0;
+    color: var(--home-text);
+    font-size: 0.94rem;
 }
 
 .home-footer {
@@ -579,10 +634,15 @@ body.home-layout a:hover {
     .home-section__header,
     .publication,
     .news-item,
+    .service-item,
     .timeline__group-title,
     .timeline__item {
         grid-template-columns: 1fr;
         gap: 1rem;
+    }
+
+    .publication--text .publication__body {
+        grid-column: 1;
     }
 
     .home-intro {
@@ -606,7 +666,8 @@ body.home-layout a:hover {
         grid-column: 1;
     }
 
-    .publication__media img {
+    .publication__media img,
+    .publication__media video {
         max-width: 280px;
     }
 
