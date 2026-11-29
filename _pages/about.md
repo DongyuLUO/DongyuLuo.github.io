@@ -88,7 +88,7 @@ redirect_from:
         <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
       </p>
       <p class="publication__desc">
-        We introduce a real-world reinforcement learning paradigm that improves deployed robot policies through brief hands-on human help, without requiring teleoperation hardware. When a rollout drifts toward failure, a human intervenes directly in the workspace by guiding the arm, adjusting the fingers, or repositioning objects so the robot can continue autonomously. By turning pre- and post-help states from successful recoveries into state-preference pairs, our method adapts a frozen base policy to steer rollouts toward more favorable states.
+        We introduce Upaya, a real-world reinforcement learning paradigm that adapts deployed robot policies from brief hands-on human help without teleoperation hardware or action labels. When a rollout drifts toward failure, a human simply pauses execution to guide the arm, adjust the fingers, or reposition objects, producing verified state-preference pairs that reveal which states are preferable rather than how to act. Built on a frozen base policy, Upaya-RL converts these state preferences into critic value rankings and progress-based action guidance to learn residual action edits online.
       </p>
     </div>
   </article>
@@ -110,7 +110,7 @@ redirect_from:
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
       </p>
       <p class="publication__desc">
-        We present a scalable visuotactile simulation framework that decouples physically grounded elastomer contact dynamics from tactile appearance synthesis. By combining high-speed optical rendering with neural generative rendering, it delivers both real-time throughput and photorealistic sensor appearance across diverse contact geometries. This unified design bridges physical realism and rendering speed to scale tactile policy learning for contact-rich manipulation.
+        We present a scalable visuotactile simulation framework that decouples physically grounded elastomer contact dynamics from tactile appearance synthesis. On top of the shared contact physics, users can choose between two complementary rendering modes: a high-speed optical renderer for real-time throughput or a neural generative renderer for photorealistic, reference-guided sensor appearance. This modular design lets researchers flexibly trade off speed and visual realism when scaling tactile policy learning for contact-rich manipulation.
       </p>
     </div>
   </article>
