@@ -67,10 +67,8 @@ redirect_from:
 
 <section class="home-section" id="publications">
   <div class="home-section__header">
-    <div class="home-section__title-row">
-      <h2>Publications</h2>
-      <span class="home-section__note">*Equal contribution</span>
-    </div>
+    <h2>Publications</h2>
+    <span class="home-section__note">*Equal contribution</span>
   </div>
 
   <article class="publication">
@@ -93,7 +91,7 @@ redirect_from:
   </article>
 
   <article class="publication">
-    <div class="publication__media">
+    <div class="publication__media publication__media--cover">
       <video autoplay loop muted playsinline preload="metadata" aria-label="RoboTac visuotactile simulation teaser video">
         <source src="assets/videos/robotac_teaser.mp4" type="video/mp4">
       </video>
@@ -169,7 +167,7 @@ redirect_from:
   </div>
 
   <article class="publication">
-    <div class="publication__media">
+    <div class="publication__media publication__media--cover">
       <video autoplay loop muted playsinline preload="metadata" aria-label="IROS 2026 Robotic Origami Challenge Sharpa robot video">
         <source src="assets/videos/origami_teaser.mp4" type="video/mp4">
       </video>
@@ -189,7 +187,7 @@ redirect_from:
   </article>
 
   <article class="publication">
-    <div class="publication__media">
+    <div class="publication__media publication__media--cover">
       <img src="images/spin_challenge.jpg" alt="CoRL 2026 SPIN Workshop Child-Robot Dexterity Challenge">
     </div>
     <div class="publication__body">
