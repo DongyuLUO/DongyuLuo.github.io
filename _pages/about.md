@@ -191,7 +191,7 @@ redirect_from:
       </div>
       <h3>The Robotic Origami Challenge</h3>
       <p class="publication__desc">
-        Built Sharpa’s end-to-end CraftNet baseline model and training dataset, supporting on-site live demonstrations for the IROS 2026 Robotic Origami Challenge and the CoRL 2026 SPIN Workshop (Child–Robot Dexterity Challenge).
+        Trained and deployed challenge baselines based on Sharpa’s CraftNet, delivering the training dataset, baseline model, and on-site live demonstrations for the IROS 2026 Robotic Origami Challenge and CoRL 2026 SPIN Workshop.
       </p>
       <p class="publication__links">
         <a href="https://robotic-origami-challenge.github.io/">Robotic Origami Challenge (IROS 2026)</a>
@@ -293,7 +293,6 @@ redirect_from:
           <time class="timeline__date">Jan 2025 – May 2025</time>
         </div>
         <span class="timeline__role">Exchange Student</span>
-        <span class="timeline__meta">Advisor: Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a></span>
       </div>
     </div>
   </div>
