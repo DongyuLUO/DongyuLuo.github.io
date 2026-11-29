@@ -31,27 +31,25 @@ redirect_from:
     </p>
     -->
     <p>
-      I am a robotics researcher at <strong>Sharpa</strong>, working closely with
-      Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and
-      <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a> (Head of Academia)
-      on dexterous manipulation and post-deployment policy adaptation. I received my
-      Bachelor of Science in Decision Analytics (Top 3, First Class Honours) from
-      <strong>The University of Hong Kong</strong>.
-    </p>
-    <p>
+      I am a robotics researcher at <strong>Sharpa</strong>, working closely with Prof.
+      <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and
+      <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
       I also work closely with the best mentors I could ever ask for,
       <a href="https://colinyu1.github.io/">Kelin Yu</a> and
       Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a>, at the
       Multisensory Machine Intelligence Lab at the <strong>University of Maryland</strong>.
-      Previously, I conducted research at the <strong>Shanghai Artificial Intelligence Laboratory</strong>,
-      and I am deeply grateful to
+    </p>
+    <p>
+      I received my Bachelor of Science in Decision Analytics from
+      <strong>The University of Hong Kong</strong>. Previously, I conducted research at the
+      <strong>Shanghai Artificial Intelligence Laboratory</strong>, and I am deeply grateful to
       Dr. <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>
       and Prof. <a href="https://scholar.google.com/citations?user=pw_0Z_UAAAAJ&amp;hl=en">Wanli Ouyang</a>
       for introducing me to research and guiding me through the early stages of my academic journey.
     </p>
     <p>
-      My research interests primarily focus on <strong>Multisensory Intelligence</strong>,
-      <strong>Tactile Sensing</strong>, and <strong>Dexterous Robot Learning</strong>.
+      My research interests primarily focus on <strong>Multisensory Intelligence</strong>
+      and <strong>Robot Learning</strong>.
     </p>
     <p>
       I am always excited to connect and collaborate with people from diverse
@@ -69,7 +67,10 @@ redirect_from:
 
 <section class="home-section" id="publications">
   <div class="home-section__header">
-    <h2>Publications</h2>
+    <div class="home-section__title-row">
+      <h2>Publications</h2>
+      <span class="home-section__note">*Equal contribution</span>
+    </div>
   </div>
 
   <article class="publication">
@@ -88,7 +89,6 @@ redirect_from:
         <a href="https://www.weiyuliu.com/">Weiyu Liu</a>,
         <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
       </p>
-      <p class="timeline__meta">*Equal contribution.</p>
     </div>
   </article>
 
@@ -104,8 +104,8 @@ redirect_from:
       </div>
       <h3>RoboTac: Scalable Visuotactile Simulation for Contact-Rich Manipulation</h3>
       <p>
-        <strong>Dongyu Luo</strong>,
-        <a href="https://colinyu1.github.io/">Kelin Yu</a>,
+        <strong>Dongyu Luo*</strong>,
+        <a href="https://colinyu1.github.io/">Kelin Yu*</a>,
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
       </p>
     </div>
@@ -143,12 +143,13 @@ redirect_from:
     <h2>Technical Reports</h2>
   </div>
 
-  <article class="publication publication--text">
-    <div class="publication__aside">Sep 2024</div>
+  <article class="publication">
+    <div class="publication__media">
+      <img src="images/difffluid_fig3.jpg" alt="DiffFluid Navier-Stokes predictions and error maps">
+    </div>
     <div class="publication__body">
       <div class="publication__badges">
         <span class="badge badge--report">Technical Report</span>
-        <span class="badge badge--workshop">arXiv:2409.13665</span>
       </div>
       <h3>DiffFluid: Plain Diffusion Models are Effective Predictors of Flow Dynamics</h3>
       <p>
@@ -156,37 +157,54 @@ redirect_from:
         <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>.
       </p>
       <p class="publication__links">
-        <a href="https://arxiv.org/pdf/2409.13665">arXiv PDF</a>
-        <span>/</span>
-        <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NHxZZQ0AAAAJ&citation_for_view=NHxZZQ0AAAAJ:WF5omc3nYNoC">Google Scholar</a>
+        <a href="https://arxiv.org/pdf/2409.13665">PDF</a>
       </p>
     </div>
   </article>
 </section>
 
-<section class="home-section home-section--timeline" id="challenges">
+<section class="home-section" id="challenges">
   <div class="home-section__header">
     <h2>Workshops &amp; Challenges</h2>
   </div>
 
-  <div class="timeline">
-    <div class="timeline__item">
-      <time>IROS 2026</time>
-      <div class="timeline__content">
-        <strong class="timeline__institution">The Robotic Origami Challenge</strong>
-        <span class="timeline__role">Challenge Organization &amp; Technical Deployment (CraftNet, Sharpa) · <a href="https://robotic-origami-challenge.github.io/">Challenge Website</a></span>
-        <p class="timeline__desc">Co-organized and supported technical deployment for Sharpa's CraftNet visuotactile dexterous manipulation stack, benchmarking multi-fingered robotic hands on sequential paper-airplane folding against origami masters.</p>
-      </div>
+  <article class="publication">
+    <div class="publication__media">
+      <video autoplay loop muted playsinline preload="metadata" aria-label="IROS 2026 Robotic Origami Challenge Sharpa robot video">
+        <source src="assets/videos/origami_teaser.mp4" type="video/mp4">
+      </video>
     </div>
-    <div class="timeline__item">
-      <time>CoRL 2026</time>
-      <div class="timeline__content">
-        <strong class="timeline__institution">The Child–Robot Dexterity Challenge</strong>
-        <span class="timeline__role">Challenge Organization &amp; Live Deployment (SPIN Workshop, CraftNet, Sharpa) · <a href="https://spin-workshop.github.io/">Workshop Website</a></span>
-        <p class="timeline__desc">Co-organized and deployed live CraftNet dexterous manipulation systems for the head-to-head child–robot manipulation benchmark at the 1st Workshop on Structured Physical Intelligence (SPIN).</p>
+    <div class="publication__body">
+      <div class="publication__badges">
+        <span class="badge badge--workshop">IROS 2026</span>
       </div>
+      <h3>The Robotic Origami Challenge</h3>
+      <p class="publication__desc">
+        Built the end-to-end Sharpa CraftNet pipeline—from data collection and policy training to real-world deployment—delivering the baseline model and training dataset for participating teams, alongside on-site technical support and live demonstrations.
+      </p>
+      <p class="publication__links">
+        <a href="https://robotic-origami-challenge.github.io/">Website</a>
+      </p>
     </div>
-  </div>
+  </article>
+
+  <article class="publication">
+    <div class="publication__media">
+      <img src="images/spin_challenge.jpg" alt="CoRL 2026 SPIN Workshop Child-Robot Dexterity Challenge">
+    </div>
+    <div class="publication__body">
+      <div class="publication__badges">
+        <span class="badge badge--workshop">CoRL 2026 · SPIN Workshop</span>
+      </div>
+      <h3>The Child–Robot Dexterity Challenge</h3>
+      <p class="publication__desc">
+        Developed the end-to-end Sharpa CraftNet workflow (data collection, training, and deployment), providing the baseline model, training dataset, and on-site technical support and live demonstrations.
+      </p>
+      <p class="publication__links">
+        <a href="https://spin-workshop.github.io/">Website</a>
+      </p>
+    </div>
+  </article>
 </section>
 
 <section class="home-section home-section--timeline" id="experience">
@@ -196,30 +214,44 @@ redirect_from:
 
   <div class="timeline">
     <div class="timeline__item">
-      <time>Jul 2026 – Present</time>
+      <div class="timeline__logo-box">
+        <img class="timeline__logo" src="images/logo_sharpa.png" alt="Sharpa logo">
+      </div>
       <div class="timeline__content">
-        <strong class="timeline__institution">Sharpa</strong>
-        <span class="timeline__role">Research Intern</span>
-        <span class="timeline__meta">Advisors: Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a> (Head of Academia)</span>
-        <p class="timeline__desc">Developing online RL post-training methods from hands-on human physical help (<em>Upaya</em>), building integrated visuotactile dexterous manipulation workflows and challenge deployments (<em>CraftNet</em>), and designing agentic real-to-sim-to-real pipelines.</p>
+        <div class="timeline__head">
+          <strong class="timeline__institution">Sharpa</strong>
+          <time class="timeline__date">Jul 2026 – Present</time>
+        </div>
+        <span class="timeline__role">Research Intern · Dexterous manipulation (CraftNet), Policy adaptation (Upaya)</span>
+        <span class="timeline__meta">Advisors: Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a></span>
       </div>
     </div>
+
     <div class="timeline__item">
-      <time>Jan 2025 – Present</time>
+      <div class="timeline__logo-box">
+        <img class="timeline__logo" src="images/logo_umd.png" alt="University of Maryland logo">
+      </div>
       <div class="timeline__content">
-        <strong class="timeline__institution">University of Maryland, College Park</strong>
-        <span class="timeline__role">Research Intern · Multisensory Machine Intelligence Lab</span>
+        <div class="timeline__head">
+          <strong class="timeline__institution">UMD Multisensory Machine Intelligence Lab</strong>
+          <time class="timeline__date">Jan 2025 – Present</time>
+        </div>
+        <span class="timeline__role">Research Intern · Tactile synthesis (ControlTac), Contact simulation (RoboTac)</span>
         <span class="timeline__meta">Advisors: Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a> and <a href="https://colinyu1.github.io/">Kelin Yu</a></span>
-        <p class="timeline__desc">Developed <em>ControlTac</em>, a physics-guided tactile image generation framework conditioned on contact force and pose, and <em>RoboTac</em>, a scalable physics-and-rendering decoupled visuotactile simulation pipeline.</p>
       </div>
     </div>
+
     <div class="timeline__item">
-      <time>Apr 2024 – Dec 2024</time>
+      <div class="timeline__logo-box">
+        <img class="timeline__logo" src="images/logo_shlab.png" alt="Shanghai AI Laboratory logo">
+      </div>
       <div class="timeline__content">
-        <strong class="timeline__institution">Shanghai Artificial Intelligence Laboratory</strong>
-        <span class="timeline__role">Research Intern</span>
+        <div class="timeline__head">
+          <strong class="timeline__institution">Shanghai Artificial Intelligence Laboratory</strong>
+          <time class="timeline__date">Apr 2024 – Dec 2024</time>
+        </div>
+        <span class="timeline__role">Research Intern · Diffusion-based fluid dynamics prediction (DiffFluid)</span>
         <span class="timeline__meta">Advisors: Prof. <a href="https://scholar.google.com/citations?user=pw_0Z_UAAAAJ&amp;hl=en">Wanli Ouyang</a> and Dr. <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a></span>
-        <p class="timeline__desc">Investigated physics-informed neural networks and neural operators for solving PDEs, and developed <em>DiffFluid</em>, a plain diffusion-based predictor for fluid dynamics modeling.</p>
       </div>
     </div>
   </div>
@@ -233,25 +265,38 @@ redirect_from:
   <div class="timeline">
     <!--
     <div class="timeline__item">
-      <time>Fall 2027 –</time>
       <div class="timeline__content">
-        <strong class="timeline__institution">National University of Singapore</strong>
+        <div class="timeline__head">
+          <strong class="timeline__institution">National University of Singapore</strong>
+          <time class="timeline__date">Fall 2027 –</time>
+        </div>
         <span class="timeline__role">Incoming Ph.D. Student in Computer Science</span>
         <span class="timeline__meta">Advisor: Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a></span>
       </div>
     </div>
     -->
     <div class="timeline__item">
-      <time>Sep 2022 – Aug 2026</time>
+      <div class="timeline__logo-box">
+        <img class="timeline__logo" src="images/logo_hku.png" alt="The University of Hong Kong logo">
+      </div>
       <div class="timeline__content">
-        <strong class="timeline__institution">The University of Hong Kong</strong>
+        <div class="timeline__head">
+          <strong class="timeline__institution">The University of Hong Kong</strong>
+          <time class="timeline__date">Sep 2022 – Aug 2026</time>
+        </div>
         <span class="timeline__role">B.Sc. in Decision Analytics · Top 3 · First Class Honours · Dean’s Honours List</span>
       </div>
     </div>
+
     <div class="timeline__item">
-      <time>Jan 2025 – May 2025</time>
+      <div class="timeline__logo-box">
+        <img class="timeline__logo" src="images/logo_umd.png" alt="University of Maryland logo">
+      </div>
       <div class="timeline__content">
-        <strong class="timeline__institution">University of Maryland, College Park</strong>
+        <div class="timeline__head">
+          <strong class="timeline__institution">University of Maryland, College Park</strong>
+          <time class="timeline__date">Jan 2025 – May 2025</time>
+        </div>
         <span class="timeline__role">Exchange Student</span>
         <span class="timeline__meta">Advisor: Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a></span>
       </div>
@@ -266,12 +311,8 @@ redirect_from:
 
   <div class="service-list">
     <div class="service-item">
-      <span class="service-item__label">Conference Reviewer</span>
-      <p>CoRL 2026, ICLR 2026, ECCV 2026, ICCV 2025</p>
-    </div>
-    <div class="service-item">
-      <span class="service-item__label">Journal Reviewer</span>
-      <p>IEEE Robotics and Automation Letters (RA-L)</p>
+      <span class="service-item__label">Reviewer</span>
+      <p>CoRL 2026 · ICLR 2026 · ECCV 2026 · ICCV 2025 · IEEE RA-L</p>
     </div>
   </div>
 </section>
