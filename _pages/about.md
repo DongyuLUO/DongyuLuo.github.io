@@ -88,7 +88,7 @@ redirect_from:
         <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
       </p>
       <p class="publication__desc">
-        We introduce a real-world reinforcement learning paradigm that improves deployed robot policies through brief hands-on human help, without requiring teleoperation hardware. By treating pre- and post-help states from successful recoveries as state-preference pairs, our method adapts a frozen base policy to steer rollouts toward more favorable states.
+        We introduce a real-world reinforcement learning paradigm that improves deployed robot policies through brief hands-on human help, without requiring teleoperation hardware. When a rollout drifts toward failure, a human intervenes directly in the workspace by guiding the arm, adjusting the fingers, or repositioning objects so the robot can continue autonomously. By turning pre- and post-help states from successful recoveries into state-preference pairs, our method adapts a frozen base policy to steer rollouts toward more favorable states.
       </p>
     </div>
   </article>
@@ -110,7 +110,7 @@ redirect_from:
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
       </p>
       <p class="publication__desc">
-        We present a scalable visuotactile simulation framework that decouples gel contact physics from tactile rendering. It models both normal and shear contact mechanics and pairs them with fast optical and reference-guided renderers to support contact-rich robotic manipulation.
+        We present a scalable visuotactile simulation framework that decouples physically grounded elastomer contact dynamics from tactile appearance synthesis. By combining high-speed optical rendering with neural generative rendering, it delivers both real-time throughput and photorealistic sensor appearance across diverse contact geometries. This unified design bridges physical realism and rendering speed to scale tactile policy learning for contact-rich manipulation.
       </p>
     </div>
   </article>
