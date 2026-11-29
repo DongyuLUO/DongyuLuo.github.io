@@ -152,22 +152,21 @@ redirect_from:
 
   <article class="publication">
     <div class="publication__media">
-      <img src="images/difffluid_fig3.jpg" alt="DiffFluid Navier-Stokes predictions and error maps">
+      <img src="images/simdiffpde_teaser.jpg" alt="SimDiffPDE diffusion baseline for solving partial differential equations">
     </div>
     <div class="publication__body">
       <div class="publication__badges">
         <span class="badge badge--report">Technical Report</span>
       </div>
-      <h3>DiffFluid: Plain Diffusion Models are Effective Predictors of Flow Dynamics</h3>
+      <h3>SimDiffPDE: Simple Diffusion Baselines for Solving Partial Differential Equations</h3>
       <p>
-        <strong>Dongyu Luo</strong>, Jianyu Wu, Jing Wang, Hairun Xie, <a href="https://xyue.io/">Xiangyu Yue</a>,
-        <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>.
+        <strong>Dongyu Luo</strong>, Jianyu Wu, Qianhong Ma, Jing Wang, Hairun Xie, <a href="https://xyue.io/">Xiangyu Yue</a>, <a href="https://scholar.google.com/citations?user=pw_0Z_UAAAAJ&amp;hl=en">Wanli Ouyang</a>, Miao Zhang, <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>.
       </p>
       <p class="publication__desc">
-        We study plain diffusion models as direct predictors for complex fluid dynamics. Our formulation provides a unified approach to modeling spatiotemporal flow evolution across diverse physical benchmarks and grid geometries.
+        We reformulate general partial differential equation (PDE) solving as conditional generation with plain diffusion Transformers across regular grids, structured meshes, and point clouds. By introducing multi-scale noise and test-time ensembling, SimDiffPDE effectively captures both low- and high-frequency physical patterns across fluid dynamics and solid mechanics benchmarks.
       </p>
       <p class="publication__links">
-        <a href="https://arxiv.org/pdf/2409.13665">PDF</a>
+        <a href="files/SimDiffPDE.pdf">PDF</a>
       </p>
     </div>
   </article>
