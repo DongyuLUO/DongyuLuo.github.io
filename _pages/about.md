@@ -88,7 +88,7 @@ redirect_from:
         <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
       </p>
       <p class="publication__desc">
-        Adapts frozen robot policies via real-world RL using brief hands-on human physical help as state-preference pairs—without teleoperation hardware—reaching 30/30 autonomous success within 10 minutes of online data.
+        We introduce a real-world reinforcement learning paradigm that improves deployed robot policies through brief hands-on human help, without requiring teleoperation hardware. By treating pre- and post-help states from successful recoveries as state-preference pairs, our method adapts a frozen base policy to steer rollouts toward more favorable states.
       </p>
     </div>
   </article>
@@ -110,7 +110,7 @@ redirect_from:
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
       </p>
       <p class="publication__desc">
-        A physics-and-rendering decoupled visuotactile simulator modeling normal and shear gel contact mechanics with fast optical and reference-guided tactile renderers for scalable contact-rich manipulation.
+        We present a scalable visuotactile simulation framework that decouples gel contact physics from tactile rendering. It models both normal and shear contact mechanics and pairs them with fast optical and reference-guided renderers to support contact-rich robotic manipulation.
       </p>
     </div>
   </article>
@@ -133,7 +133,7 @@ redirect_from:
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
       </p>
       <p class="publication__desc">
-        A two-stage, physics-guided generative framework that synthesizes controllable tactile images conditioned on contact force and pose to scale data for downstream perception and manipulation tasks.
+        We propose a two-stage, physics-guided generative framework that synthesizes realistic tactile images conditioned on contact force and pose. This enables scalable tactile data generation to address data scarcity across downstream perception and manipulation tasks.
       </p>
       <p class="publication__links">
         <a href="https://dongyuluo.github.io/controltac/">Project Page</a>
@@ -164,7 +164,7 @@ redirect_from:
         <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>.
       </p>
       <p class="publication__desc">
-        Investigates plain diffusion models as general-purpose predictors for modeling complex fluid dynamics across diverse physical benchmarks and grid geometries.
+        We study plain diffusion models as direct predictors for complex fluid dynamics. Our formulation provides a unified approach to modeling spatiotemporal flow evolution across diverse physical benchmarks and grid geometries.
       </p>
       <p class="publication__links">
         <a href="https://arxiv.org/pdf/2409.13665">PDF</a>
