@@ -577,9 +577,9 @@ body.home-layout .home-nav__links a:last-child {
 .timeline__logo-box {
     display: flex;
     align-items: center;
-    justify-content: flex-start;
+    justify-content: center;
     width: 100%;
-    max-width: 210px;
+    max-width: none;
     padding: 0;
     border: none;
     border-radius: 0;
@@ -619,6 +619,7 @@ body.home-layout .home-nav__links a:last-child {
 
 html.dark-mode .timeline__logo-box {
     display: inline-flex;
+    justify-self: center;
     width: fit-content;
     padding: 6px 10px;
     border: 1px solid var(--home-border);
@@ -798,6 +799,12 @@ html.dark-mode .timeline__logo {
 
     .publication__media {
         max-width: 280px;
+    }
+
+    .timeline__logo-box,
+    html.dark-mode .timeline__logo-box {
+        justify-content: flex-start;
+        justify-self: start;
     }
 
     .home-footer {
