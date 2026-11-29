@@ -34,9 +34,9 @@ redirect_from:
       I am a robotics researcher at <strong>Sharpa</strong>, working closely with Prof.
       <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and
       <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
-      I also work closely with the best mentors I could ever ask for,
+      I also work closely with
       <a href="https://colinyu1.github.io/">Kelin Yu</a> and
-      Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a>, at the
+      Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a> at the
       Multisensory Machine Intelligence Lab at the <strong>University of Maryland</strong>.
     </p>
     <p>
