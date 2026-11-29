@@ -48,8 +48,8 @@ redirect_from:
       for introducing me to research and guiding me through the early stages of my academic journey.
     </p>
     <p>
-      My research interests primarily focus on <strong>Multisensory Intelligence</strong>
-      and <strong>Robot Learning</strong>.
+      My research interests primarily focus on <strong>Multisensory Intelligence</strong>,
+      <strong>Dexterous Manipulation</strong>, and <strong>Robot Learning</strong>.
     </p>
     <p>
       I am always excited to connect and collaborate with people from diverse
