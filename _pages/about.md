@@ -95,7 +95,7 @@ redirect_from:
 
   <article class="publication">
     <div class="publication__media publication__media--cover">
-      <video autoplay loop muted playsinline preload="metadata" aria-label="RoboTac visuotactile simulation teaser video">
+      <video autoplay loop muted playsinline preload="metadata" aria-label="RoboTac vision-based tactile sensor simulation teaser video">
         <source src="assets/videos/robotac_teaser.mp4" type="video/mp4">
       </video>
     </div>
@@ -103,14 +103,14 @@ redirect_from:
       <div class="publication__badges">
         <span class="badge badge--review">Under Review</span>
       </div>
-      <h3>RoboTac: Scalable Visuotactile Simulation for Contact-Rich Manipulation</h3>
+      <h3>RoboTac: Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</h3>
       <p>
         <strong>Dongyu Luo*</strong>,
         <a href="https://colinyu1.github.io/">Kelin Yu*</a>,
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
       </p>
       <p class="publication__desc">
-        We present a scalable visuotactile simulation framework that decouples physically grounded elastomer contact dynamics from tactile appearance synthesis. On top of the shared contact physics, users can choose between two complementary rendering modes: a high-speed optical renderer for real-time throughput or a neural generative renderer for photorealistic, reference-guided sensor appearance. This modular design lets researchers flexibly trade off speed and visual realism when scaling tactile policy learning for contact-rich manipulation.
+        We present a scalable vision-based tactile sensor simulation framework that decouples physically grounded elastomer contact dynamics from tactile appearance synthesis. On top of the shared contact physics, users can choose between two complementary rendering modes: a high-speed optical renderer for real-time throughput or a neural generative renderer for photorealistic, reference-guided sensor appearance. This modular design lets researchers flexibly trade off speed and visual realism when scaling tactile policy learning for contact-rich manipulation.
       </p>
     </div>
   </article>
