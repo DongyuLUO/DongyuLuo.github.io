@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="./css/task-replay.css?v=7-select-inset">
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
 <link rel="shortcut icon" href="./static/images/favicon.svg">
+<link rel="stylesheet" href="./css/sensor-comparison.css?v=2">
 </head>
 <body class="paper-home">
 <header class="paper-hero">
@@ -159,6 +160,17 @@
     <p class="paper-clip-caption" aria-live="polite"></p>
   </div>
 </section>
+<section id="sensor-comparison" class="paper-section paper-comparison rt-sensor-v2" aria-labelledby="sensor-comparison-title">
+  <div class="paper-width">
+  <h2 id="sensor-comparison-title">RoboTac Across Sensors</h2>
+<div class="paper-clips rt-sensor-objects" role="group" aria-label="Choose a sensor comparison"><button type="button" data-sensor-object="umd-m" aria-pressed="true">UMD Block M</button><button type="button" data-sensor-object="ring" aria-pressed="false">Ring</button><button type="button" data-sensor-object="cylinder" aria-pressed="false">Cylinder</button><button type="button" data-sensor-object="triple-cylinder" aria-pressed="false">Triple Cylinder</button><button type="button" data-sensor-object="sphere" aria-pressed="false">Sphere</button><button type="button" data-sensor-object="cross" aria-pressed="false">Cross</button><button type="button" data-sensor-object="threaded-bolt" aria-pressed="false">Threaded Bolt</button><button type="button" data-sensor-object="usb-a" aria-pressed="false">USB-A Plug</button><button type="button" data-sensor-object="usb-c" aria-pressed="false">USB-C Plug</button></div>
+<div class="rt-sensor-controls paper-pair-controls"><button type="button" data-sensor-play>Pause</button><div class="rt-sensor-speeds" role="group" aria-label="Playback speed"><button type="button" data-sensor-rate="1" aria-pressed="true">1×</button><button type="button" data-sensor-rate="0.5" aria-pressed="false">0.5×</button><button type="button" data-sensor-rate="0.25" aria-pressed="false">0.25×</button></div></div>
+<div class="rt-sensor-panels" aria-label="Synchronized interactions and tactile RGB"><figure><figcaption>GelSight Mini</figcaption><canvas width="320" height="240" role="img" aria-label="GelSight Mini: object and sensor interaction"></canvas><canvas width="320" height="240" role="img" aria-label="GelSight Mini: tactile RGB"></canvas></figure><figure><figcaption>DIGIT</figcaption><canvas width="320" height="240" role="img" aria-label="DIGIT: object and sensor interaction"></canvas><canvas width="320" height="240" role="img" aria-label="DIGIT: tactile RGB"></canvas></figure><figure><figcaption>9DTact</figcaption><canvas width="320" height="240" role="img" aria-label="9DTact: object and sensor interaction"></canvas><canvas width="320" height="240" role="img" aria-label="9DTact: tactile RGB"></canvas></figure>
+  </div>
+  <p class="rt-sensor-status" role="status" hidden></p>
+  <video data-sensor-source muted playsinline loop preload="metadata" hidden aria-hidden="true"></video>
+  </div>
+</section>
 <section class="paper-section rt-task-section" id="manipulation-replay" aria-labelledby="rt-task-title">
   <div class="paper-width">
   <h2 id="rt-task-title">Tactile Feedback in Manipulation</h2>
@@ -185,5 +197,6 @@
 </main>
 <script type="module" src="./js/paper-home.js?v=42-collapsible"></script>
 <script defer src="./js/task-replay.js?v=12-wall-oem"></script>
+<script defer src="./js/sensor-comparison.js?v=2"></script>
 </body>
 </html>

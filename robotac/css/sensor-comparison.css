@@ -1,0 +1,10 @@
+/* Three-sensor sensor-grid only; selectors use the site's existing comparison classes. */
+.rt-sensor-v2 .rt-sensor-controls{margin:0 0 24px;align-items:center;gap:8px}
+.rt-sensor-v2 .rt-sensor-speeds{display:flex;gap:6px}
+.rt-sensor-v2 .rt-sensor-panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1072px;margin:0 auto}
+.rt-sensor-v2 .rt-sensor-panels figure{margin:0;min-width:0}
+.rt-sensor-v2 .rt-sensor-panels figcaption{font-weight:700;text-align:center;font-size:clamp(12px,2.4vw,17px);margin:0 0 8px}
+.rt-sensor-v2 .rt-sensor-panels canvas{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#edf1f7;border-radius:8px}
+.rt-sensor-v2 .rt-sensor-panels canvas+canvas{margin-top:11px}
+.rt-sensor-v2 .rt-sensor-status{text-align:center;color:#465971;font-size:14px}
+@media(max-width:560px){.rt-sensor-v2 .rt-sensor-panels{gap:7px}.rt-sensor-v2 .rt-sensor-panels figcaption{margin-bottom:6px}.rt-sensor-v2 .rt-sensor-panels canvas{border-radius:5px}.rt-sensor-v2 .rt-sensor-panels canvas+canvas{margin-top:7px}}
