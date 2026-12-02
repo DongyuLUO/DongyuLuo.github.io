@@ -112,9 +112,9 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
 .paper-wipe-tag.left{left:10px}.paper-wipe-tag.right{right:10px}
 .paper-motion{position:absolute;bottom:10px;right:10px;z-index:2;width:36px;height:33px;padding:0;border:1px solid #ffffff6b;border-radius:7px;color:#fff;background:#18263cda;font-size:15px;cursor:pointer}
 @media(max-width:700px){
- .paper-home .paper-hero{min-height:315px;padding:22px 15px}
- .paper-hero-reel video{object-fit:contain}
- .paper-hero .paper-hero-reel::after{background:linear-gradient(#202b39 1%,#18253890 30%,#182538a8 68%,#202b39 99%)}
+ .paper-home .paper-hero{min-height:clamp(284px,78vw,375px);padding:26px 15px}
+ .paper-hero .paper-hero-reel video{object-fit:cover;object-position:50% 50%}
+ .paper-hero .paper-hero-reel::after{background:linear-gradient(180deg,#101a2a63 0%,#101a2a9e 45%,#101a2a73 100%)}
  .paper-hero .paper-name{font-size:clamp(43px,10vw,63px);margin-bottom:7px}
  .paper-hero h1{font-size:clamp(21px,5vw,33px)}
 }
@@ -213,11 +213,14 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
 .paper-key-views figcaption{margin-top:7px;font-weight:680;font-size:clamp(12px,1.5vw,16px);line-height:1.25}
 @media(max-width:650px){
  .paper-key-flat{margin-top:22px}
- .paper-key-steps{grid-template-columns:1fr;gap:11px;margin-bottom:23px;text-align:left}
- .paper-key-steps li{display:grid;grid-template-columns:minmax(105px,1fr) 1.35fr;align-items:center;gap:9px;padding:0 0 0 15px}
- .paper-key-steps span{margin:0;text-wrap:pretty}
- .paper-key-steps li:not(:last-child)::after{width:5px;height:5px;left:1px;right:auto;top:15px;transform:rotate(135deg)}
- .paper-key-views{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .paper-key-steps{grid-template-columns:minmax(0,1fr);gap:18px;width:min(100%,24rem);margin:0 auto 23px;text-align:left}
+ .paper-key-steps li{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:10px;min-height:42px;padding:8px 12px;background:#fff;border:1px solid #d7e1ef;border-radius:8px}
+ .paper-key-steps strong{font-size:.88rem;text-wrap:wrap}
+ .paper-key-steps span{margin:0;font-size:.78rem;text-wrap:pretty}
+ .paper-key-steps li:nth-child(3){background:#e7eef9;border-color:#b9cae4}
+ .paper-key-steps li:not(:last-child)::before{content:"";position:absolute;left:50%;top:calc(100% + 3px);width:1.5px;height:10px;background:#647eaa;transform:translateX(-50%)}
+ .paper-key-steps li:not(:last-child)::after{width:6px;height:6px;left:50%;right:auto;top:calc(100% + 7px);border-color:#647eaa;transform:translateX(-50%) rotate(135deg)}
+ .paper-key-views{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:29rem;margin-inline:auto;padding-top:15px;border-top:1px solid #d7e1ef}
 }
 
 /* GPU tiles use the same frame proportions and column sizes as the media. */
