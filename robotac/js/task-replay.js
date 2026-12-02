@@ -115,7 +115,7 @@
   restart.addEventListener('click',rewind);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;reconcile();},{threshold:.05}).observe(el);
   document.addEventListener('visibilitychange',reconcile);
-  fetch(new URL('manifest.json?v=6-strap',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
+  fetch(new URL('manifest.json?v=7-flip',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
     picker.replaceChildren(...tasks.map(t=>new Option(t.label,t.id)));
     function change(){
       const next=tasks.find(t=>t.id===picker.value);
