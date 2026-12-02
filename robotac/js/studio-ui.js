@@ -162,9 +162,9 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
             <div class="rt-out-title"><b>Depth</b></div>
 
           </div>
-          <button type="button" class="rt-canvas-wrap rt-readout-inspect" data-el="depthInspect" aria-label="Enlarge depth" title="Enlarge depth">
+          <button type="button" class="rt-canvas-wrap rt-readout-inspect" data-el="depthInspect" aria-label="Enlarge depth">
             <canvas width="320" height="240" data-el="depthCanvas"></canvas>
-            <span class="rt-inspect-badge" aria-hidden="true">Enlarge ↗</span>
+            <span class="rt-inspect-badge" aria-hidden="true">↗</span>
           </button>
           <div class="rt-scale-wrap">
             <div class="rt-viridis-bar"></div>
@@ -187,9 +187,9 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
 
             </div>
           </div>
-          <button type="button" class="rt-canvas-wrap rt-readout-inspect" data-el="markerInspect" aria-label="Enlarge marker motion" title="Enlarge marker motion">
+          <button type="button" class="rt-canvas-wrap rt-readout-inspect" data-el="markerInspect" aria-label="Enlarge marker motion">
             <canvas width="320" height="240" data-el="markerCanvas"></canvas>
-            <span class="rt-inspect-badge" aria-hidden="true">Enlarge ↗</span>
+            <span class="rt-inspect-badge" aria-hidden="true">↗</span>
           </button>
 
         </article>
@@ -205,11 +205,11 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
             </div>
           </div>
           <button type="button" class="rt-canvas-wrap rt-rgb-inspect" data-el="rgbInspect"
-            aria-label="Enlarge tactile RGB" title="Enlarge tactile RGB">
+            aria-label="Enlarge tactile RGB">
             <canvas width="320" height="240" data-el="rgbCanvas"></canvas>
-            <span class="rt-inspect-badge" aria-hidden="true">Enlarge ↗</span>
+            <span class="rt-inspect-badge" aria-hidden="true">↗</span>
           </button>
-          <div class="rt-out-foot rt-mono">
+          <div class="rt-out-foot rt-mono rt-motion-stats">
             <span data-el="forceVal">F = (0.00, 0.00, 0.00) N</span>
             <span data-el="perfVal" class="rt-timing">— ms</span>
           </div>
@@ -298,23 +298,13 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
   } catch {}
 
   const catalogById = new Map(catalog.map((c) => [c.id, c]));
-  const groups = new Map();
   for (const item of catalog) {
-    if (!groups.has(item.group)) groups.set(item.group, []);
-    groups.get(item.group).push(item);
+    const opt = document.createElement('option');
+    opt.value = item.id;
+    opt.textContent = item.label;
+    geomSelect.append(opt);
   }
-  for (const [grpName, items] of groups.entries()) {
-    const og = document.createElement('optgroup');
-    og.label = grpName;
-    for (const item of items) {
-      const opt = document.createElement('option');
-      opt.value = item.id;
-      opt.textContent = item.label;
-      if (item.id === (catalogById.has('umd_m') ? 'umd_m' : catalogById.has('drive_ring') ? 'drive_ring' : catalog[0].id)) opt.selected = true;
-      og.appendChild(opt);
-    }
-    geomSelect.appendChild(og);
-  }
+  geomSelect.value = catalogById.has('umd_m') ? 'umd_m' : catalogById.has('drive_ring') ? 'drive_ring' : catalog[0].id;
 
   const engine = new RoboTacEngine(assets.calib, assets.blankImg, assets.markerlessImg);
   let showMarkersRGB = true;
@@ -389,7 +379,8 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
   // and solver readouts and exported RGB remain in the native sensor frame.
   const initialObjectYawDeg=()=>currentId==='umd_m'&&!customUpload?180:0;
   const updateOutputOrientation=()=>{
-    q('.rt-studio').dataset.outputOrientation=initialObjectYawDeg()===180?'turned':'native';
+    const studio=q('.rt-studio'), next=initialObjectYawDeg()===180?'turned':'native';
+    if(studio.dataset.outputOrientation!==next) studio.dataset.outputOrientation=next;
   };
   const renderOutputs = () => {
     updateOutputOrientation();

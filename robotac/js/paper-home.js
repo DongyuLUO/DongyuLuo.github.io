@@ -62,7 +62,7 @@ async function loadStudio(){
  trigger.disabled=true;trigger.textContent='Loading interactive demo…';
  const fallback=mount.firstElementChild;
  try{
-   const {mountRoboTacStudio}=await import('./studio-ui.js?v=interactive-readout-zoom');
+   const {mountRoboTacStudio}=await import('./studio-ui.js?v=steady-rgb');
    if(!document.body.contains(trigger))return;
    mount.replaceChildren();
    await mountRoboTacStudio(mount,{fullscreen:false,dataPath:'./assets/data',meshesPath:'./assets/meshes'});

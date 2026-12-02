@@ -1234,3 +1234,23 @@ button, select, input, textarea { font-family: inherit; }
  .rt-studio .rt-out-foot.rt-mono{display:block;text-align:right}
  .rt-studio .rt-out-foot.rt-mono [data-el=forceVal]{display:none}
 }
+
+/* Keep readout geometry independent of changing force and timer widths. */
+.rt-studio .rt-out-foot.rt-motion-stats {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-auto-rows:1.15em;
+  gap:2px;
+  font-variant-numeric:tabular-nums;
+}
+.rt-studio .rt-motion-stats [data-el="forceVal"] {
+  min-width:0;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+}
+.rt-studio .rt-motion-stats .rt-timing {justify-self:end}
+.rt-studio .rt-inspect-badge {font-size:.8rem;padding:2px 4px}
+@media (max-width:600px) {
+  .rt-studio .rt-out-foot.rt-motion-stats {grid-auto-rows:1.15em}
+}
