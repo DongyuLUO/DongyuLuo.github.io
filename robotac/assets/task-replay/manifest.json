@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -22,8 +22,8 @@
       "id": "usb-unplug-retry",
       "label": "USB Unplug",
       "description": "",
-      "src": "usb-unplug-retry-sync.mp4",
-      "poster": "usb-unplug-retry-sync.jpg"
+      "src": "usb-unplug-physx-release-sync.mp4",
+      "poster": "usb-unplug-physx-release-sync.jpg"
     },
     {
       "id": "drawer-pull-retry",
