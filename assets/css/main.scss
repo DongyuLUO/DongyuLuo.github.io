@@ -433,6 +433,15 @@ body.home-layout .home-nav__links a:last-child {
     object-fit: cover;
 }
 
+/* The challenge video's logo and captions sit near the frame edges. */
+#challenges .publication__media {
+    aspect-ratio: 16 / 9;
+}
+
+#challenges .publication__media video {
+    object-fit: contain;
+}
+
 .publication__body h3 {
     margin: 0.45rem 0 0.5rem;
     color: var(--home-text);
@@ -631,11 +640,19 @@ html.dark-mode .timeline__logo--dark {
 }
 
 .timeline__head {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
     align-items: baseline;
-    gap: 1rem;
-    flex-wrap: wrap;
+    column-gap: clamp(0.5rem, 2vw, 1rem);
+}
+
+.timeline__head .timeline__institution {
+    overflow-wrap: anywhere;
+}
+
+.timeline__head .timeline__date {
+    justify-self: end;
+    text-align: right;
 }
 
 .timeline__date {
