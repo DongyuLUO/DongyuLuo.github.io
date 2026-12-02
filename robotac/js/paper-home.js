@@ -2,7 +2,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const hero=document.querySelector('#paper-hero-video'), toggle=document.querySelector('.paper-hero-toggle');
 let heroWants=!reduced.matches,heroVisible=true;
 function heroState(){
-  toggle.textContent=heroWants?'Pause background video':'Play background video';
+  toggle.textContent=heroWants?'Pause Background Video':'Play Background Video';
   if(heroWants&&heroVisible&&!document.hidden){
     if(!hero.src)hero.src='./assets/paper-home/hero-manipulation-25.mp4';
     hero.muted=true;hero.play().catch(()=>{});
@@ -59,17 +59,17 @@ const mount=document.querySelector('#studio-embed');
 const trigger=mount.querySelector('.paper-launch');
 async function loadStudio(){
  if(trigger.disabled)return;
- trigger.disabled=true;trigger.textContent='Loading interactive demo…';
+ trigger.disabled=true;trigger.textContent='Loading Interactive Demo…';
  const fallback=mount.firstElementChild;
  try{
-   const {mountRoboTacStudio}=await import('./studio-ui.js?v=steady-rgb');
+   const {mountRoboTacStudio}=await import('./studio-ui.js?v=title-case');
    if(!document.body.contains(trigger))return;
    mount.replaceChildren();
    await mountRoboTacStudio(mount,{fullscreen:false,dataPath:'./assets/data',meshesPath:'./assets/meshes'});
  }catch(e){
    console.warn('Studio did not load',e);
    mount.replaceChildren(fallback);
-   trigger.disabled=false;trigger.textContent='Retry interactive demo';
+   trigger.disabled=false;trigger.textContent='Retry Interactive Demo';
  }
 }
 trigger.addEventListener('click',loadStudio);
@@ -115,7 +115,7 @@ async function initComparison(section){
   else video.pause();
  }
  try{
-   manifest??=fetch(root+'comparisons.json?v=stock-mini').then(r=>{if(!r.ok)throw new Error('Comparison manifest unavailable');return r.json();});
+   manifest??=fetch(root+'comparisons.json?v=title-case').then(r=>{if(!r.ok)throw new Error('Comparison manifest unavailable');return r.json();});
    const items=(await manifest)[kind];
    if(!items?.length)throw new Error('No verified clips');
    const defaults=kind==='taxim'?[[34,50,424,318],[502,50,424,318]]:[[26,82,640,480],[694,82,640,480],[26,614,640,480],[694,614,640,480]];

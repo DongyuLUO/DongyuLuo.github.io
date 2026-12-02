@@ -125,7 +125,7 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
           </div>
           <div class="rt-side-group">
             <input type="file" accept=".stl,.obj,.ply" data-el="fileInput" hidden>
-            <button type="button" class="rt-btn-outline rt-btn-upload-light" data-el="uploadBtn" aria-label="Upload object (.stl, .obj, or .ply)">Upload object</button>
+            <button type="button" class="rt-btn-outline rt-btn-upload-light" data-el="uploadBtn" aria-label="Upload object (.stl, .obj, or .ply)">Upload Object</button>
             <p class="rt-upload-error" data-el="uploadError" role="alert" hidden></p>
           </div>
           <div class="rt-seg" role="group" aria-label="Transform mode">
@@ -222,7 +222,7 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
   <small>Clear 2× is a display treatment, not higher-resolution simulation. Original and exports retain the unfiltered frame.</small>
 </dialog>
 <dialog class="rt-rgb-dialog rt-readout-dialog" data-el="readoutDialog" aria-label="Enlarged tactile readout">
-  <form method="dialog" class="rt-rgb-dialog-head"><strong data-el="readoutTitle">Tactile readout</strong><button type="submit" class="rt-pill-mini">Close</button></form>
+  <form method="dialog" class="rt-rgb-dialog-head"><strong data-el="readoutTitle">Tactile Readout</strong><button type="submit" class="rt-pill-mini">Close</button></form>
   <canvas width="320" height="240" data-el="readoutDetail"></canvas>
 </dialog>
 
@@ -240,7 +240,7 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
   const rgbCanvas = q('[data-el="rgbCanvas"]');
   const readoutDialog=q('[data-el="readoutDialog"]');
   const readoutDetail=q('[data-el="readoutDetail"]');
-  for(const [name,label,source] of [['depth','Depth',depthCanvas],['marker','Marker motion',markerCanvas]]){
+  for(const [name,label,source] of [['depth','Depth',depthCanvas],['marker','Marker Motion',markerCanvas]]){
     const trigger=q(`[data-el="${name}Inspect"]`);
     trigger.addEventListener('click',()=>{
       if(readoutDialog.open)return;
@@ -288,7 +288,7 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
 
   let catalog = FALLBACK_CATALOG;
   try {
-    const catResp = await fetch(`${meshesPath}/objects/catalog.json?v=umd-m`);
+    const catResp = await fetch(`${meshesPath}/objects/catalog.json?v=title-case`);
     if (catResp.ok) {
       const catJson = await catResp.json();
       if (Array.isArray(catJson.objects) && catJson.objects.length) {

@@ -150,7 +150,7 @@
     },
     {
       "id": "triple-cylinder",
-      "label": "Triple cylinder",
+      "label": "Triple Cylinder",
       "fps": 24,
       "frames": 120,
       "poster_frame": 48,
@@ -289,7 +289,7 @@
     },
     {
       "id": "threaded-bolt",
-      "label": "Threaded bolt",
+      "label": "Threaded Bolt",
       "fps": 24,
       "frames": 120,
       "poster_frame": 35,
@@ -336,7 +336,7 @@
     },
     {
       "id": "usb-a",
-      "label": "USB-A plug",
+      "label": "USB-A Plug",
       "fps": 24,
       "frames": 120,
       "poster_frame": 53,
@@ -383,7 +383,7 @@
     },
     {
       "id": "usb-c",
-      "label": "USB-C plug",
+      "label": "USB-C Plug",
       "fps": 24,
       "frames": 155,
       "poster_frame": 41,
@@ -698,7 +698,7 @@
     },
     {
       "id": "triple-cylinder",
-      "label": "Triple cylinder",
+      "label": "Triple Cylinder",
       "fps": 24,
       "frames": 120,
       "poster_frame": 48,
@@ -926,7 +926,7 @@
     },
     {
       "id": "star",
-      "label": "Five-point star",
+      "label": "Five-Point Star",
       "clip": "Press, twist and reverse shear",
       "mesh_sha256": "03b012d8ccd1e38224b0a00c384b3383c2b41eef1c3faaf092e0ca1e20e88f8e",
       "pose_sha256": "a1959f6189433f7cc40b2895011510a4e7ca48502bc6c8840da286959bdee758",

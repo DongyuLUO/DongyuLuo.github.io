@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RoboTac: Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</title>
 <meta name="description" content="RoboTac simulates deformation and optical tactile feedback for contact-rich robot manipulation.">
-<link rel="stylesheet" href="./css/style.css?v=31-steady-rgb">
-<link rel="stylesheet" href="./css/paper-home.css?v=29-mobile-flow">
+<link rel="stylesheet" href="./css/style.css?v=32-equal-readouts">
+<link rel="stylesheet" href="./css/paper-home.css?v=30-title-case">
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
 <link rel="shortcut icon" href="./static/images/favicon.svg">
 </head>
@@ -16,12 +16,12 @@
     <h1><span class="paper-name"><span>Robo</span><span>Tac:</span></span><span class="paper-subtitle">Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</span></h1>
     <p class="paper-authors"><a href="https://dongyuluo.github.io/">Dongyu Luo<sup>*</sup></a>, <a href="https://colinyu1.github.io/">Kelin Yu<sup>*</sup></a>, <a href="https://ruohangao.github.io/">Ruohan Gao</a></p>
     <p class="paper-affils">University of Maryland</p>
-    <p class="paper-credit"><sup>*</sup> Equal contribution</p>
+    <p class="paper-credit"><sup>*</sup> Equal Contribution</p>
   </div>
   <div class="paper-hero-reel">
     <video id="paper-hero-video" muted loop playsinline preload="none" poster="./assets/paper-home/hero-manipulation-25.jpg" aria-label="Twenty-five contact-rich robot scenes in a five by five grid, with synchronized tactile feedback. Includes gripper pick and place, insertion, sorting, stacking, drawer and cabinet opening, and contact probes."></video>
   </div>
-  <button type="button" class="paper-hero-toggle">Pause background video</button>
+  <button type="button" class="paper-hero-toggle">Pause Background Video</button>
 </header>
 <main>
 <section id="interactive-demo" class="paper-section">
@@ -31,10 +31,10 @@
     <div id="studio-embed">
       <div class="paper-studio-cover">
         <img src="./assets/paper-home/studio-cover-umd-m-stock-step.jpg" alt="The red, gold and black Maryland M in contact with the GelSight Mini" loading="lazy">
-        <button class="paper-launch" type="button">Load interactive demo</button>
+        <button class="paper-launch" type="button">Load Interactive Demo</button>
       </div>
     </div>
-    <p class="paper-studio-small"><a href="./demo.html" target="_blank" rel="noopener">Open in a new tab ↗</a></p>
+    <p class="paper-studio-small"><a href="./demo.html" target="_blank" rel="noopener">Open In A New Tab ↗</a></p>
   </div>
 </section>
 <section id="pipeline" class="paper-section paper-key-idea" aria-labelledby="pipeline-title">
@@ -44,15 +44,15 @@
     <h2 id="pipeline-title">Pipeline</h2>
     <figure class="paper-key-flat" aria-label="RoboTac pipeline, with four views of the same simulated contact">
       <ol class="paper-key-steps">
-        <li><strong>Mesh + pose</strong><span>Object geometry and motion</span></li>
-        <li><strong>Contact mechanics</strong><span>Deformation and stick–slip</span></li>
-        <li><strong>Shared gel state</strong><span>Depth and marker motion</span></li>
-        <li><strong>Calibrated optics</strong><span>Marked or markerless RGB</span></li>
+        <li><strong>Mesh + Pose</strong><span>Object Geometry And Motion</span></li>
+        <li><strong>Contact Mechanics</strong><span>Deformation And Stick–Slip</span></li>
+        <li><strong>Shared Gel State</strong><span>Depth And Marker Motion</span></li>
+        <li><strong>Calibrated Optics</strong><span>Marked Or Markerless RGB</span></li>
       </ol>
       <div class="paper-key-views">
-        <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>3D contact</figcaption></figure>
+        <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>3D Contact</figcaption></figure>
         <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Depth</figcaption></figure>
-        <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Marker motion</figcaption></figure>
+        <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Marker Motion</figcaption></figure>
         <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Tactile RGB</figcaption></figure>
       </div>
       <video class="paper-pipeline-source" data-video="./assets/paper-home/pipeline-umd-m-stock-step.mp4" data-poster="./assets/paper-home/pipeline-umd-m-stock-step.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" hidden></video>
@@ -68,7 +68,7 @@
       <button type="button" data-object="umd-m" aria-pressed="true">UMD Block M</button>
       <button type="button" data-object="ring" aria-pressed="false">Ring</button>
       <button type="button" data-object="cylinder" aria-pressed="false">Cylinder</button>
-      <button type="button" data-object="triple-cylinder" aria-pressed="false">Triple cylinder</button>
+      <button type="button" data-object="triple-cylinder" aria-pressed="false">Triple Cylinder</button>
       <button type="button" data-object="sphere" aria-pressed="false">Sphere</button>
       <button type="button" data-object="cross" aria-pressed="false">Cross</button>
     </div>
@@ -102,7 +102,7 @@
       <button type="button" data-rate=".25" aria-pressed="false">0.25×</button>
       </div>
       <div class="paper-pair-grid paper-pair-grid-taxim">
-        <figure class="paper-pair-contact"><canvas width="320" height="240" aria-hidden="true"></canvas><figcaption>3D contact</figcaption></figure>
+        <figure class="paper-pair-contact"><canvas width="320" height="240" aria-hidden="true"></canvas><figcaption>3D Contact</figcaption></figure>
         <figure class="rgb-taxim-rt"><canvas width="320" height="240" aria-hidden="true"></canvas><figcaption>RoboTac</figcaption></figure>
         <figure class="rgb-taxim-base"><canvas width="320" height="240" aria-hidden="true"></canvas><figcaption>Taxim</figcaption></figure>
         <figure aria-label="RoboTac inference speed" class="paper-gpu-tile paper-gpu-taxim-rt">
@@ -133,13 +133,13 @@
       <button type="button" data-rate=".25" aria-pressed="false">0.25×</button>
       </div>
       <div class="paper-pair-grid paper-pair-grid-hydro">
-        <figure class="paper-pair-contact"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>3D contact</figcaption></figure>
+        <figure class="paper-pair-contact"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>3D Contact</figcaption></figure>
         <figure class="depth-rt"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Depth</figcaption></figure>
         <figure class="paper-pair-marker marker-rt"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Marker</figcaption></figure>
         <figure class="rgb-rt"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>RGB</figcaption></figure>
         <figure class="depth-hydro"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Depth</figcaption></figure>
         <figure class="paper-pair-marker marker-hydro"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Marker</figcaption></figure>
-        <figure class="rgb-hydro"><div class="paper-pair-na" aria-label="HydroShear does not generate RGB">Not supported</div><figcaption>RGB</figcaption></figure>
+        <figure class="rgb-hydro"><div class="paper-pair-na" aria-label="HydroShear does not generate RGB">Not Supported</div><figcaption>RGB</figcaption></figure>
         <figure aria-label="RoboTac inference speed" class="paper-gpu-tile paper-gpu-rt">
           <div class="paper-gpu-frame"><span data-gpu-rate="hydro-robotac" title="Slide 50: RoboTacOP, 93 FPS; RTX 4090 timing not verified." aria-label="Slide 50: RoboTacOP, 93 FPS; RTX 4090 timing not verified.">93 FPS</span></div>
           <figcaption>Inference Speed</figcaption>
@@ -159,6 +159,6 @@
   </div>
 </section>
 </main>
-<script type="module" src="./js/paper-home.js?v=39-steady-rgb"></script>
+<script type="module" src="./js/paper-home.js?v=40-title-case"></script>
 </body>
 </html>

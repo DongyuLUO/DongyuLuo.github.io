@@ -217,7 +217,6 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
  .paper-key-steps li{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:10px;min-height:42px;padding:8px 12px;background:#fff;border:1px solid #d7e1ef;border-radius:8px}
  .paper-key-steps strong{font-size:.88rem;text-wrap:wrap}
  .paper-key-steps span{margin:0;font-size:.78rem;text-wrap:pretty}
- .paper-key-steps li:nth-child(3){background:#e7eef9;border-color:#b9cae4}
  .paper-key-steps li:not(:last-child)::before{content:"";position:absolute;left:50%;top:calc(100% + 3px);width:1.5px;height:10px;background:#647eaa;transform:translateX(-50%)}
  .paper-key-steps li:not(:last-child)::after{width:6px;height:6px;left:50%;right:auto;top:calc(100% + 7px);border-color:#647eaa;transform:translateX(-50%) rotate(135deg)}
  .paper-key-views{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:29rem;margin-inline:auto;padding-top:15px;border-top:1px solid #d7e1ef}

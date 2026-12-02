@@ -1254,3 +1254,16 @@ button, select, input, textarea { font-family: inherit; }
 @media (max-width:600px) {
   .rt-studio .rt-out-foot.rt-motion-stats {grid-auto-rows:1.15em}
 }
+
+/* Equal header and footer tracks give the three sensor images the same 4:3 viewport. */
+.rt-studio .rt-out-card{
+  display:grid;
+  grid-template-rows:24px minmax(0,1fr) 26px;
+  align-items:stretch;
+}
+.rt-studio .rt-out-head{grid-row:1;align-self:center}
+.rt-studio .rt-canvas-wrap{grid-row:2;align-self:stretch}
+.rt-studio .rt-out-card :is(.rt-scale-wrap,.rt-motion-stats){grid-row:3;align-self:start}
+@media(max-width:600px){
+ .rt-studio .rt-out-card{grid-template-rows:34px auto 15px}
+}
