@@ -5,7 +5,14 @@
   const $=q=>el.querySelector(q), video=$('video'), picker=$('.rt-task-pick'), mode=$('.rt-task-mode');
   const play=$('.rt-task-play'), restart=$('.rt-task-restart'), desc=$('.rt-task-caption');
   const panels=Array.from(el.querySelectorAll('canvas')).map(c=>[c,c.getContext('2d',{alpha:false})]);
-  let fb=null, poster=null, shown=null, task=null, generation=0, visible=false, wanted=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finalFrame=document.createElement('canvas'),finalCtx=finalFrame.getContext('2d',{alpha:false});
+  const dwellMs=900;
+  let fb=null, requestedVideoFrame=false, poster=null, shown=null, task=null, generation=0, visible=false;
+  let wanted=!matchMedia('(prefers-reduced-motion: reduce)').matches, hold=null;
+  video.loop=false;
+  function isCurrentVideo(){
+    return task && video.currentSrc===new URL(task.src,assetRoot).href && video.readyState>=2;
+  }
   function paint(src){
     if(!src)return;
     shown=src;
@@ -14,37 +21,112 @@
       ctx.drawImage(src,...crops[c.dataset.view],0,0,c.width,c.height);
     }
   }
-  function displayed(){return video.readyState>=2 && task && video.currentSrc.endsWith('/'+task.src)?video:poster}
+  function setRate(t){
+    const speed=task?.id==='peg-insertion'&&t>=2.55 ? 0.63 : 1;
+    if(video.playbackRate!==speed)video.playbackRate=speed;
+  }
+  function stopWatch(){
+    if(fb===null)return;
+    if(requestedVideoFrame)video.cancelVideoFrameCallback(fb);else cancelAnimationFrame(fb);
+    fb=null;
+  }
   function watch(){
-    if(fb!==null)return;
-    const newFrame=()=>{fb=null;if(video.paused)return;paint(video);watch()};
-    fb=video.requestVideoFrameCallback?video.requestVideoFrameCallback(newFrame):requestAnimationFrame(newFrame);
+    if(fb!==null||video.paused||hold)return;
+    const token=generation;
+    const newFrame=(_,metadata)=>{
+      fb=null;
+      if(token!==generation||video.paused||hold||!isCurrentVideo())return;
+      setRate(metadata?.mediaTime??video.currentTime);
+      paint(video);watch();
+    };
+    requestedVideoFrame=typeof video.requestVideoFrameCallback==='function';
+    fb=requestedVideoFrame?video.requestVideoFrameCallback(newFrame):requestAnimationFrame(newFrame);
   }
-  function tryPlay(){
-    if(wanted&&visible&&!document.hidden)video.play().catch(()=>{play.textContent='Play'});
+  function stopHoldClock(){
+    if(!hold||hold.timer===null)return;
+    clearTimeout(hold.timer);
+    hold.remaining=Math.max(0,hold.remaining-(performance.now()-hold.started));
+    hold.timer=null;
   }
-  video.addEventListener('play',()=>{play.textContent='Pause';watch()});
-  video.addEventListener('pause',()=>{play.textContent='Play';if(fb!==null){if(video.cancelVideoFrameCallback)video.cancelVideoFrameCallback(fb);else cancelAnimationFrame(fb);fb=null}});
-  video.addEventListener('loadeddata',()=>{if(wanted){paint(video);tryPlay()}else if(!poster)paint(video)});
-  video.addEventListener('seeked',()=>{if(video.readyState>=2)paint(video)});
-  video.addEventListener('error',()=>{if(task)desc.textContent='Playback could not load.'});
-  mode.addEventListener('change',()=>paint(shown||displayed()));
-  play.addEventListener('click',()=>{wanted=video.paused;if(wanted)tryPlay();else video.pause();});
-  restart.addEventListener('click',()=>{video.currentTime=0;paint(displayed());tryPlay();});
-  const visibility=()=>{if(visible&&!document.hidden)tryPlay();else video.pause()};
-  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;visibility()},{threshold:.05}).observe(el);
-  document.addEventListener('visibilitychange',visibility);
+  function clearHold(){
+    stopHoldClock();hold=null;
+    if(shown===finalFrame)shown=null;
+  }
+  function rewind(){
+    clearHold();setRate(0);
+    if(isCurrentVideo()){
+      video.currentTime=0;
+      if(!video.seeking)paint(video);
+    }
+    reconcile();
+  }
+  function canPlay(){return wanted&&visible&&!document.hidden;}
+  function reconcile(){
+    const active=canPlay();
+    play.textContent=active&&task?'Pause':'Play';
+    if(hold){
+      if(!active){stopHoldClock();return;}
+      if(hold.timer===null){
+        const current=hold;
+        current.started=performance.now();
+        current.timer=setTimeout(()=>{if(hold===current&&canPlay())rewind();},current.remaining);
+      }
+      return;
+    }
+    if(!active){video.pause();return;}
+    if(!isCurrentVideo()||video.ended)return;
+    const token=generation;
+    video.play().catch(err=>{
+      if(token===generation&&canPlay()&&err.name!=='AbortError'){wanted=false;play.textContent='Play';}
+    });
+  }
+  video.addEventListener('play',()=>{if(canPlay())watch();else video.pause();});
+  video.addEventListener('pause',stopWatch);
+  video.addEventListener('loadeddata',()=>{
+    if(!isCurrentVideo())return;
+    setRate(video.currentTime);
+    if(wanted||!poster)paint(video);
+    reconcile();
+  });
+  video.addEventListener('timeupdate',()=>{if(!hold&&isCurrentVideo())setRate(video.currentTime);});
+  video.addEventListener('seeking',()=>{
+    if(hold&&video.currentTime<video.duration-.02)clearHold();
+    if(!hold)setRate(video.currentTime);
+  });
+  video.addEventListener('seeked',()=>{
+    if(!isCurrentVideo()||hold)return;
+    setRate(video.currentTime);paint(video);reconcile();
+  });
+  video.addEventListener('ended',()=>{
+    if(hold||!isCurrentVideo()||!video.ended)return;
+    stopWatch();
+    finalFrame.width=video.videoWidth;finalFrame.height=video.videoHeight;
+    finalCtx.drawImage(video,0,0);
+    hold={remaining:dwellMs,started:0,timer:null};
+    paint(finalFrame);reconcile();
+  });
+  video.addEventListener('error',()=>{
+    clearHold();stopWatch();
+    if(task)desc.textContent='Playback could not load.';
+    wanted=false;reconcile();
+  });
+  mode.addEventListener('change',()=>paint(hold?finalFrame:shown||(isCurrentVideo()?video:poster)));
+  play.addEventListener('click',()=>{wanted=!wanted;reconcile();});
+  restart.addEventListener('click',rewind);
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;reconcile();},{threshold:.05}).observe(el);
+  document.addEventListener('visibilitychange',reconcile);
   fetch(new URL('manifest.json?v=6-strap',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
     picker.replaceChildren(...tasks.map(t=>new Option(t.label,t.id)));
     function change(){
+      const next=tasks.find(t=>t.id===picker.value);
+      if(!next)return;
       const token=++generation;
-      task=tasks.find(t=>t.id===picker.value);
-      if(!task)return;
+      stopWatch();clearHold();video.pause();task=next;setRate(0);
       desc.textContent='';poster=null;shown=null;
       const img=new Image();
-      img.onload=()=>{if(token!==generation)return;poster=img;if(video.paused&&video.currentTime===0)paint(img)};
+      img.onload=()=>{if(token!==generation)return;poster=img;if(video.paused&&video.currentTime===0&&!hold)paint(img)};
       img.src=new URL(task.poster,assetRoot).href;
-      video.pause();video.src=new URL(task.src,assetRoot).href;video.load();tryPlay();
+      video.src=new URL(task.src,assetRoot).href;video.load();reconcile();
     }
     picker.addEventListener('change',change);change();
   }).catch(()=>{picker.disabled=true;desc.textContent='The task examples could not be loaded.';});
