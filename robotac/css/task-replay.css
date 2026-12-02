@@ -17,3 +17,11 @@
 
 .rt-task-replay{--rt-task-accent:var(--paper-blue,#455ea5)}.rt-task-controls select,.rt-task-player .rt-task-play{color:var(--rt-task-accent)}
 .rt-task-replay .rt-task-head h2{font:700 clamp(1.35rem,2.8vw,2rem)/1.13 var(--font);margin:0}
+
+/* Match the neighboring paper sections without changing the replay grid. */
+.paper-home main > .rt-task-replay {
+  box-sizing: border-box;
+  width: min(1160px, calc(100% - var(--paper-side-gutter, 22px) - var(--paper-side-gutter, 22px) - var(--paper-safe-left, 0px) - var(--paper-safe-right, 0px)));
+  position: relative;
+  left: calc((var(--paper-safe-left, 0px) - var(--paper-safe-right, 0px)) / 2);
+}
