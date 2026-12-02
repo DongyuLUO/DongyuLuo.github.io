@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoboTac: Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</title>
+<meta name="description" content="RoboTac simulates deformation and optical tactile feedback for contact-rich robot manipulation.">
+<link rel="stylesheet" href="./css/style.css?v=30-readout-zoom">
+<link rel="stylesheet" href="./css/paper-home.css?v=28-play-hierarchy">
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
+<link rel="shortcut icon" href="./static/images/favicon.svg">
+</head>
+<body class="paper-home">
+<header class="paper-hero">
+  <div class="paper-hero-copy">
+    <h1><span class="paper-name"><span>Robo</span><span>Tac:</span></span><span class="paper-subtitle">Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</span></h1>
+    <p class="paper-authors"><a href="https://dongyuluo.github.io/">Dongyu Luo<sup>*</sup></a>, <a href="https://colinyu1.github.io/">Kelin Yu<sup>*</sup></a>, <a href="https://ruohangao.github.io/">Ruohan Gao</a></p>
+    <p class="paper-affils">University of Maryland</p>
+    <p class="paper-credit"><sup>*</sup> Equal contribution</p>
+  </div>
+  <div class="paper-hero-reel">
+    <video id="paper-hero-video" muted loop playsinline preload="none" poster="./assets/paper-home/hero-manipulation-25.jpg" aria-label="Twenty-five contact-rich robot scenes in a five by five grid, with synchronized tactile feedback. Includes gripper pick and place, insertion, sorting, stacking, drawer and cabinet opening, and contact probes."></video>
+  </div>
+  <button type="button" class="paper-hero-toggle">Pause background video</button>
+</header>
+<main>
+<section id="interactive-demo" class="paper-section">
+  <div class="paper-width">
+    <h2>Try RoboTac in Your Browser</h2>
+    <p class="paper-lead">Drag an object to see depth, marker motion, and RGB.</p>
+    <div id="studio-embed">
+      <div class="paper-studio-cover">
+        <img src="./assets/paper-home/studio-cover-umd-m-stock-step.jpg" alt="The red, gold and black Maryland M in contact with the GelSight Mini" loading="lazy">
+        <button class="paper-launch" type="button">Load interactive demo</button>
+      </div>
+    </div>
+    <p class="paper-studio-small"><a href="./demo.html" target="_blank" rel="noopener">Open in a new tab ↗</a></p>
+  </div>
+</section>
+<section id="pipeline" class="paper-section paper-key-idea" aria-labelledby="pipeline-title">
+  <span id="key-idea" aria-hidden="true"></span>
+  <span id="framework" aria-hidden="true"></span>
+  <div class="paper-width">
+    <h2 id="pipeline-title">Pipeline</h2>
+    <figure class="paper-key-flat" aria-label="RoboTac pipeline, with four views of the same simulated contact">
+      <ol class="paper-key-steps">
+        <li><strong>Mesh + pose</strong><span>Object geometry and motion</span></li>
+        <li><strong>Contact mechanics</strong><span>Deformation and stick–slip</span></li>
+        <li><strong>Shared gel state</strong><span>Depth and marker motion</span></li>
+        <li><strong>Calibrated optics</strong><span>Marked or markerless RGB</span></li>
+      </ol>
+      <div class="paper-key-views">
+        <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>3D contact</figcaption></figure>
+        <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Depth</figcaption></figure>
+        <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Marker motion</figcaption></figure>
+        <figure><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Tactile RGB</figcaption></figure>
+      </div>
+      <video class="paper-pipeline-source" data-video="./assets/paper-home/pipeline-umd-m-stock-step.mp4" data-poster="./assets/paper-home/pipeline-umd-m-stock-step.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" hidden></video>
+      <button type="button" class="paper-pipeline-play" aria-label="Play synchronized pipeline video">Play</button>
+      <p class="paper-empty" hidden>Video unavailable.</p>
+    </figure>
+  </div>
+</section>
+<section id="dual-output" class="paper-section">
+  <div class="paper-narrow">
+    <h2>Dual Output: Marked vs. Native Markerless</h2>
+    <div class="paper-clips paper-dual-choices" role="group" aria-label="Choose a tactile object">
+      <button type="button" data-object="umd-m" aria-pressed="true">UMD Block M</button>
+      <button type="button" data-object="ring" aria-pressed="false">Ring</button>
+      <button type="button" data-object="cylinder" aria-pressed="false">Cylinder</button>
+      <button type="button" data-object="triple-cylinder" aria-pressed="false">Triple cylinder</button>
+      <button type="button" data-object="sphere" aria-pressed="false">Sphere</button>
+      <button type="button" data-object="cross" aria-pressed="false">Cross</button>
+    </div>
+    <div class="paper-dual">
+      <div class="paper-media paper-wipe" role="group" aria-label="Synchronized marked and native markerless tactile video">
+        <img src="./assets/paper-home/dual-umd-m-markerless.jpg" alt="" loading="lazy">
+        <img class="paper-wipe-marked" src="./assets/paper-home/dual-umd-m-marked.jpg" alt="" loading="lazy">
+        <canvas width="440" height="330" aria-hidden="true"></canvas>
+        <canvas class="paper-wipe-marked" width="440" height="330" aria-hidden="true"></canvas>
+        <video class="paper-wipe-source" data-motion="./assets/paper-home/dual-umd-m-motion.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <span class="paper-wipe-tag left">Marked</span><span class="paper-wipe-tag right">Native Markerless</span>
+        <span class="paper-wipe-line" aria-hidden="true"></span>
+        <div class="paper-wipe-handle" role="slider" tabindex="0" aria-label="Reveal marked tactile image" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-orientation="horizontal">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 7-5 5 5 5m6-10 5 5-5 5M4 12h16"/></svg>
+        </div>
+      </div>
+      <button class="paper-motion" type="button" aria-label="Play motion" title="Play motion">▶</button>
+    </div>
+  </div>
+</section>
+<section id="taxim-comparison" class="paper-section paper-comparison" data-comparison="taxim">
+  <div class="paper-width">
+    <h2>RoboTac vs. Taxim</h2>
+    
+    <div class="paper-clips" role="group" aria-label="Choose a Taxim comparison"></div>
+    <div class="paper-clip-media">
+      <div class="paper-pair-controls" role="group" aria-label="Playback controls">
+      <button class="paper-pair-play" type="button">Play</button>
+      <button type="button" data-rate="1" aria-pressed="true">1×</button>
+      <button type="button" data-rate=".5" aria-pressed="false">0.5×</button>
+      <button type="button" data-rate=".25" aria-pressed="false">0.25×</button>
+      </div>
+      <div class="paper-pair-grid paper-pair-grid-taxim">
+        <figure class="paper-pair-contact"><canvas width="320" height="240" aria-hidden="true"></canvas><figcaption>3D contact</figcaption></figure>
+        <figure class="rgb-taxim-rt"><canvas width="320" height="240" aria-hidden="true"></canvas><figcaption>RoboTac</figcaption></figure>
+        <figure class="rgb-taxim-base"><canvas width="320" height="240" aria-hidden="true"></canvas><figcaption>Taxim</figcaption></figure>
+        <figure aria-label="RoboTac inference speed" class="paper-gpu-tile paper-gpu-taxim-rt">
+          <div class="paper-gpu-frame"><span data-gpu-rate="taxim-robotac" title="Slide 50: RoboTacOP, 93 FPS; RTX 4090 timing not verified." aria-label="Slide 50: RoboTacOP, 93 FPS; RTX 4090 timing not verified.">93 FPS</span></div>
+          <figcaption>Inference Speed</figcaption>
+        </figure>
+        <figure aria-label="Taxim inference speed" class="paper-gpu-tile paper-gpu-taxim-base">
+          <div class="paper-gpu-frame"><span data-gpu-rate="taxim-baseline" title="Slide 50: Taxim, 9.6 FPS from the original paper’s CPU measurement." aria-label="Taxim: 9 FPS">9 FPS</span></div>
+          <figcaption>Inference Speed</figcaption>
+        </figure>
+      </div>
+      <video class="paper-pair-source" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+      <p class="paper-empty" hidden>Video unavailable.</p>
+    </div>
+    <p class="paper-clip-caption" aria-live="polite"></p>
+  </div>
+</section>
+<section id="hydroshear-comparison" class="paper-section paper-comparison" data-comparison="hydro">
+  <div class="paper-width">
+    <h2>RoboTac vs. HydroShear</h2>
+    
+    <div class="paper-clips" role="group" aria-label="Choose a HydroShear comparison"></div>
+    <div class="paper-clip-media">
+      <div class="paper-pair-controls" role="group" aria-label="Playback controls">
+      <button class="paper-pair-play" type="button">Play</button>
+      <button type="button" data-rate="1" aria-pressed="true">1×</button>
+      <button type="button" data-rate=".5" aria-pressed="false">0.5×</button>
+      <button type="button" data-rate=".25" aria-pressed="false">0.25×</button>
+      </div>
+      <div class="paper-pair-grid paper-pair-grid-hydro">
+        <figure class="paper-pair-contact"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>3D contact</figcaption></figure>
+        <figure class="depth-rt"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Depth</figcaption></figure>
+        <figure class="paper-pair-marker marker-rt"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Marker</figcaption></figure>
+        <figure class="rgb-rt"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>RGB</figcaption></figure>
+        <figure class="depth-hydro"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>SDF penetration</figcaption></figure>
+        <figure class="paper-pair-marker marker-hydro"><canvas width="640" height="480" aria-hidden="true"></canvas><figcaption>Marker</figcaption></figure>
+        <figure class="rgb-hydro"><div class="paper-pair-na" aria-label="HydroShear does not generate RGB">Not supported</div><figcaption>RGB</figcaption></figure>
+        <figure aria-label="RoboTac inference speed" class="paper-gpu-tile paper-gpu-rt">
+          <div class="paper-gpu-frame"><span data-gpu-rate="hydro-robotac" title="Slide 50: RoboTacOP, 93 FPS; RTX 4090 timing not verified." aria-label="Slide 50: RoboTacOP, 93 FPS; RTX 4090 timing not verified.">93 FPS</span></div>
+          <figcaption>Inference Speed</figcaption>
+        </figure>
+        <figure aria-label="HydroShear inference speed" class="paper-gpu-tile paper-gpu-hs">
+          <div class="paper-gpu-frame"><span data-gpu-rate="hydro-baseline" title="Slide 50: HydroShear, approximately 95 FPS; extrapolation, not a direct RTX 4090 measurement." aria-label="Slide 50: HydroShear, approximately 95 FPS; extrapolation, not a direct RTX 4090 measurement.">95 FPS</span></div>
+          <figcaption>Inference Speed</figcaption>
+        </figure>
+        <div class="paper-pair-method method-rt">RoboTac</div>
+        <div class="paper-pair-method method-hs">HydroShear</div>
+      </div>
+      <video class="paper-pair-source" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+      <div class="paper-pair-legend"><span class="paper-pair-swatch" aria-hidden="true"></span><span class="paper-pair-depthscale">0–1,200 µm</span><span class="paper-pair-scale">Arrows: RoboTac 3.5× · HydroShear 6×</span></div>
+      <p class="paper-empty" hidden>Video unavailable.</p>
+    </div>
+    <p class="paper-clip-caption" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+<script type="module" src="./js/paper-home.js?v=38-readout-zoom"></script>
+</body>
+</html>

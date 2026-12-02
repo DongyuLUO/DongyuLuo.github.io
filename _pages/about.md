@@ -112,6 +112,9 @@ redirect_from:
       <p class="publication__desc">
         We present a scalable vision-based tactile sensor simulation framework that decouples physically grounded elastomer contact dynamics from tactile appearance synthesis. On top of the shared contact physics, users can choose between two complementary rendering modes: a high-speed optical renderer for real-time throughput or a neural generative renderer for photorealistic, reference-guided sensor appearance. This modular design lets researchers flexibly trade off speed and visual realism when scaling tactile policy learning for contact-rich manipulation.
       </p>
+      <p class="publication__links">
+        <a href="https://dongyuluo.github.io/robotac/">Project Page</a>
+      </p>
     </div>
   </article>
 

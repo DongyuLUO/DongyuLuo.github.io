@@ -1,0 +1,256 @@
+{
+  "objects": [
+    {
+      "id": "umd_m",
+      "label": "UMD M",
+      "group": "Drive Indenter Suite",
+      "file": "./assets/meshes/objects/umd_m.stl",
+      "triCount": 732,
+      "dimsMm": [
+        14.9769,
+        14.4863,
+        2.35
+      ],
+      "defaultIndentMm": 0.57,
+      "desc": "The supplied Maryland Block M outline as a shallow rounded solid."
+    },
+    {
+      "id": "drive_ring",
+      "label": "Beveled Open Ring",
+      "group": "Drive Indenter Suite",
+      "file": "./assets/meshes/objects/open_ring.stl",
+      "triCount": 2688,
+      "dimsMm": [
+        12,
+        12,
+        4.3
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Compact annular indenter with an open bore and a flat beveled contact land."
+    },
+    {
+      "id": "drive_cross",
+      "label": "Cross",
+      "group": "Drive Indenter Suite",
+      "file": "./assets/meshes/objects/drive_cross_low.stl",
+      "triCount": 862,
+      "dimsMm": [
+        13.2001,
+        13.2001,
+        2.73
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Low-profile Cross with the original rounded cylindrical contact arms."
+    },
+    {
+      "id": "drive_cube",
+      "label": "Drive Scaled Block",
+      "group": "Drive Indenter Suite",
+      "file": "./assets/meshes/objects/drive_cube.stl",
+      "triCount": 250,
+      "dimsMm": [
+        10.5,
+        10.5,
+        5.2
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Flat sharp-edged square prism STL from Drive suite; tests 90-degree edge sharpness without SDF blur."
+    },
+    {
+      "id": "drive_cylinder",
+      "label": "Drive Cylinder Ridge",
+      "group": "Drive Indenter Suite",
+      "file": "./assets/meshes/objects/drive_cylinder.stl",
+      "triCount": 654,
+      "dimsMm": [
+        13.0,
+        3.32,
+        6.43
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Smooth cylindrical ridge STL from Drive suite; ideal for testing path-dependent Coulomb stick-slip hysteresis."
+    },
+    {
+      "id": "drive_triple_cylinder",
+      "label": "Drive Triple Cylinder",
+      "group": "Drive Indenter Suite",
+      "file": "./assets/meshes/objects/drive_triple_cylinder.stl",
+      "triCount": 1200,
+      "dimsMm": [
+        13.6,
+        10.26,
+        6.72
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Three parallel ridges STL from Drive suite; demonstrates inter-ridge Winkler-Pasternak elastic membrane coupling."
+    },
+    {
+      "id": "drive_sphere",
+      "label": "Sphere",
+      "group": "Drive Indenter Suite",
+      "file": "./assets/meshes/objects/drive_sphere_170mm.stl",
+      "triCount": 9024,
+      "dimsMm": [
+        17.0,
+        17.0,
+        17.0
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Smooth full sphere, 17.0 mm in diameter, with a continuously rounded contact surface."
+    },
+    {
+      "id": "screw",
+      "label": "Threaded Screw",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/screw.stl",
+      "triCount": 1600,
+      "dimsMm": [
+        15.01,
+        5.5,
+        5.2
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Hex-head machine bolt with real helical thread, lying on its side."
+    },
+    {
+      "id": "usb_a",
+      "label": "USB-A plug",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/usb_a.stl",
+      "triCount": 2492,
+      "dimsMm": [
+        14.6,
+        6.9,
+        24.5
+      ],
+      "defaultIndentMm": 0.29,
+      "desc": "Rectangular Type-A plug with a recessed metal opening."
+    },
+    {
+      "id": "usb_c",
+      "label": "USB-C plug",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/usb_c.stl",
+      "triCount": 2492,
+      "dimsMm": [
+        12.2,
+        6.5,
+        22.6
+      ],
+      "defaultIndentMm": 0.3,
+      "desc": "Rounded USB-C plug with a recessed metal opening."
+    },
+    {
+      "id": "star",
+      "label": "Domed 5-Point Star",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/star_central_crown.stl",
+      "triCount": 7000,
+      "dimsMm": [
+        12.84,
+        12.21,
+        3.8
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Fivefold symmetric star with a distinct convex contact dome, highest at the center (1.17 mm rise)."
+    },
+    {
+      "id": "cow",
+      "label": "Spot Cow Figurine",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/cow.stl",
+      "triCount": 1500,
+      "dimsMm": [
+        15.48,
+        8.5,
+        15.23
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Upright Spot cow mesh along X; multi-hoof & anatomical belly relief on the elastomer pad."
+    },
+    {
+      "id": "torus",
+      "label": "Torus Ring 7 mm",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/torus.stl",
+      "triCount": 900,
+      "dimsMm": [
+        13.6,
+        13.6,
+        2.72
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Smooth circular torus ring STL; tests curved inner/outer contact annulus without sharp edge discontinuities."
+    },
+    {
+      "id": "dumbbell",
+      "label": "Dumbbell Peg",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/dumbbell.stl",
+      "triCount": 1100,
+      "dimsMm": [
+        15.0,
+        5.63,
+        5.63
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Double-knobbed dumbbell object resting along X; creates twin pressure peaks with torsional stick-slip."
+    },
+    {
+      "id": "hex_bolt",
+      "label": "M10 Hex Bolt Head",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/hex_bolt.stl",
+      "triCount": 240,
+      "dimsMm": [
+        12.0,
+        10.39,
+        4.2
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "Sample M10 machined hex bolt head STL with central circular bore and bevelled perimeter."
+    },
+    {
+      "id": "peg_hex",
+      "label": "IndustReal Hex Peg",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/peg_hex.stl",
+      "triCount": 32,
+      "dimsMm": [
+        11.0,
+        9.53,
+        4.95
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "IndustReal insertion benchmark hexagonal peg tip; six crisp 120-degree faces."
+    },
+    {
+      "id": "peg_pyramid",
+      "label": "IndustReal Pyramid Tip",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/peg_pyramid.stl",
+      "triCount": 22,
+      "dimsMm": [
+        11.5,
+        11.5,
+        6.33
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "IndustReal pyramid tip benchmark peg pointing -Z into the silicone pad."
+    },
+    {
+      "id": "peg_mountain",
+      "label": "IndustReal Ridge Wedge",
+      "group": "Manipulation Objects",
+      "file": "./assets/meshes/objects/peg_mountain.stl",
+      "triCount": 24,
+      "dimsMm": [
+        12.0,
+        12.0,
+        6.6
+      ],
+      "defaultIndentMm": 0.4,
+      "desc": "IndustReal twin-slope mountain wedge tip; produces a sharp linear contact ridge."
+    }
+  ]
+}

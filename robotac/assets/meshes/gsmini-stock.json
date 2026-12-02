@@ -1,0 +1,23 @@
+{
+  "source": "GelSight manufacturer gsrobotics/docs/CAD/gsmini_shell.zip",
+  "step_sha256": "ed01357ae11417c12b422193eb130b790e0a0e6c90e7f5dbbd5b1043c8e7b080",
+  "binary_sha256": "a343e7f1f8ef758e199047b6975dbff5626c13e483b405f8b8d483dc1806fceb",
+  "parts": [
+    {
+      "label": "case",
+      "vertices": 20557,
+      "triangles": 24004
+    },
+    {
+      "label": "optical gel",
+      "vertices": 1859,
+      "triangles": 1886
+    },
+    {
+      "label": "dark collar",
+      "vertices": 30696,
+      "triangles": 42020
+    }
+  ],
+  "change": "Only common rigid coordinate transform and normal alignment for WebGL (no edited geometry, new parts, altered indices, or synthetic edges)."
+}

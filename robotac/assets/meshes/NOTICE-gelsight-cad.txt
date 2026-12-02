@@ -1,0 +1,7 @@
+GelSight Mini case, optical gel and dark collar display mesh (gsmini-stock.bin).
+Source: GelSight Inc., gsrobotics/docs/CAD/gsmini_shell.zip
+https://github.com/gelsightinc/gsrobotics/blob/main/docs/CAD/gsmini_shell.zip
+The source is available from the preceding URL. The STEP surfaces were converted
+to triangulated WebGL geometry with a common rigid coordinate transform and
+aligned surface normals. No extra geometric parts were added. This notice and
+LICENSE-gelsight-cad.txt apply to the manufacturer CAD asset.

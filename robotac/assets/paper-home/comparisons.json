@@ -1,0 +1,1198 @@
+{
+  "taxim": [
+    {
+      "id": "umd-m",
+      "label": "UMD Block M",
+      "clip": "Press, side-sweep and yaw",
+      "mesh_sha256": "21d6c9ebdaab916016720b98b4afaed0e79e30597c33b6a736dded87da20975f",
+      "pose_sha256": "15e1c82e70d8546a4c62674b98fca0c693002e686f7affaef1d3a8bb43a69be2",
+      "frames": 120,
+      "fps": 24,
+      "dimensions_mm": [
+        14.976921558380127,
+        14.48630142211914,
+        2.3499999046325684
+      ],
+      "src": "taxim-optical-cad-umd-m-stock-step.mp4",
+      "poster": "taxim-optical-cad-umd-m-stock-step.jpg",
+      "sha256": "8db1e354555350f131a49503d9b944347f62697fd73905c21c5401e9ae469e71",
+      "poster_sha256": "bd34f15a18bc9946341d2f2c694c316223af5fab6b974eacaf3e8fa80d3feb01",
+      "width": 960,
+      "height": 240,
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "poster_frame": 42,
+      "source_fields_sha256": "c96382a2348582854b4342aed34f04a616aeec4bfb7fec33ddc0444161320179",
+      "rgb_mode": "native markerless",
+      "contact_view": {
+        "src_sha256": "47a0ff0931c520ba4641854b5706898b850497cd406237b0912be142043d4bb4",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "note": "Press, side-sweep and yaw.",
+      "tactile_view_rotation_deg": 180,
+      "stock_base_sha256": "aa3d1139d1f8a4ed707b98a3f4094dcf19a67bebdf707f5e8a2ff552791f30f5",
+      "unchanged_lanes_sampled_mae": 0.0,
+      "rgb_antialias_input_sha256": "7e5fdcb245bcd0bac5424e853b04b4a6a0db3360d4fe4f5959863ab603e93854",
+      "rgb_output_note": "Same native trajectory, approved AA optical output."
+    },
+    {
+      "id": "ring",
+      "label": "Ring",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 59,
+      "mesh_sha256": "2d9486029d3bc9941ae574024a7a4580158e0db6d7e5bf7397ae99b0b53a11ee",
+      "pose_sha256": "ac919c42f01a1459698a5ab08e80748dd5463d45cee5c87feacea827c5ff6313",
+      "contact_view": {
+        "src_sha256": "23901499f7da37b9cb0a10d273fdf40adc9995ed57654e6950624d7348deb256",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "7f8a2e510dc47511ba10cde1789bdb88b3382278df61935e6326c1abbcc54c78",
+      "src": "taxim-mini47-polish-ring-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "taxim-mini47-polish-ring-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "width": 960,
+      "height": 240,
+      "sha256": "3be4640114bb917f3c430dc9544c9883949a8db5ed82afb710212ff71ed975a0",
+      "note": "Press, rock and slide.",
+      "poster_sha256": "41ff856fe8f898b29050beb29b43f067d8b507886900ba59ae195a37a38109f1",
+      "repolish_other_panel_mae": 0.4057400173611111,
+      "gel_rim_base_sha256": "15bdc883309b3a7417d506688356b9b00c64283628b03b6e4165791875d90b8d",
+      "unchanged_comparison_panels_rgb_mae_max": 0.39647352430555555,
+      "stock_base_sha256": "586727b6e04e7f3076117d0d03335b76bd880abd8b886e7a1568697b2bd098ee",
+      "unchanged_lanes_sampled_mae": 0.5384852430555556
+    },
+    {
+      "id": "cylinder",
+      "label": "Cylinder",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 95,
+      "mesh_sha256": "cedd4a62fe9c63a4b3bc590d8a79cc9d54f076c38990a7330f2251006358f424",
+      "pose_sha256": "323cd80d9a9e116a6820027589f408044b4ec29718c7722622e712f8d7825d0b",
+      "contact_view": {
+        "src_sha256": "c94eec513228ed1f5958fbd6c265c0db60b6ec816d41223fe1d5d0365d68a3c4",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "cabb1d068fba4cea95b8c21169866309b159ff0baa0dc1bb173764c864a6ca28",
+      "src": "taxim-mini47-polish-cylinder-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "taxim-mini47-polish-cylinder-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "width": 960,
+      "height": 240,
+      "sha256": "c0ddd9ca57b753f761a528f85b1849d7dc496de66a149b5a0410459abbd76572",
+      "note": "Slow 90° turn.",
+      "poster_sha256": "2a30b3fccf8037373b871a34984ad1b9a6061fd139cec13b39e20ad550cf20c5",
+      "repolish_other_panel_mae": 0.3161740451388889,
+      "gel_rim_base_sha256": "592f4f0464940102c592659f7e65fae452d3cf8a18a5ffd79c8995a9637b0090",
+      "unchanged_comparison_panels_rgb_mae_max": 0.4209743923611111,
+      "stock_base_sha256": "db0c0977fcf661cf0706b8e5f35d2b6220d8777d80c86d809bf9a6743f4c3313",
+      "unchanged_lanes_sampled_mae": 0.34732855902777776
+    },
+    {
+      "id": "triple-cylinder",
+      "label": "Triple cylinder",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 48,
+      "mesh_sha256": "751494791b8d0f9b5a081beac231b660a67c72b15ac55c1a7645645b398c4591",
+      "pose_sha256": "f95856cabb2853af2ebe5df984be9cb2415462202c64776256b808f212931513",
+      "contact_view": {
+        "src_sha256": "cb0d75a550ccd25148834598fc6509ad8bc9ab427090011ff4ea9af940c7533b",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "3353a1d2e4dd562f7450260b175e19f33de210f297b9e9f1831782de0203411e",
+      "src": "taxim-mini47-polish-triple-cylinder-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "taxim-mini47-polish-triple-cylinder-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "width": 960,
+      "height": 240,
+      "sha256": "fec0fdcf6e0300fa15a184e81e0107d17998de4ee5057828600f5bb562d6e85a",
+      "note": "Alternating lateral shear.",
+      "poster_sha256": "12855b15c33207d395b1fdf78200d5c15e07f5b72bea5782e7fa5a16db06e26f",
+      "repolish_other_panel_mae": 0.3977365451388889,
+      "gel_rim_base_sha256": "b7018740b11e263db5f90af44f1225f617ec835ed281f870883b9493a9896388",
+      "unchanged_comparison_panels_rgb_mae_max": 0.41482421875,
+      "stock_base_sha256": "4d01f594c4fb130a2f30640f40afede297ad0590d11040b1dbacc1ca627f489d",
+      "unchanged_lanes_sampled_mae": 0.3714149305555556
+    },
+    {
+      "id": "sphere",
+      "label": "Sphere",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 48,
+      "mesh_sha256": "98b9f91b1d396f7d09b85e5db1ee398f84c4f2643b8dc7d4278333a612af0c86",
+      "pose_sha256": "4840f4def99c5db4106b0203252cc8454d102be3633055a2e768a621fea3f811",
+      "contact_view": {
+        "src_sha256": "e8000b080ffbdf8e03ef479044e19b1d24d64e12b998872c77dc34f3096cc5b9",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "10692347ca1d9df5604d3e3f5f6e6d22a03a05ff1a02e6a06c32914609dd0f31",
+      "src": "taxim-mini47-polish-sphere-strong-softgel-optical-cad-stock-step.mp4",
+      "poster": "taxim-mini47-polish-sphere-strong-softgel-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "width": 960,
+      "height": 240,
+      "sha256": "2edc44ad1fd862ee97e177fba7fc375fe6965b295ad2a2200f30787edc36ea81",
+      "note": "Stronger sustained loaded sweep with the unchanged Ø17 mm sphere and fixed lateral path.",
+      "poster_sha256": "1d628afe677c6f689452d528ce2e5a48728df69d08a540a8ea5d9e7be005448e",
+      "gel_rim_base_sha256": "db003bae206617e753516480619574d5a18d51b58c68299bef010632cd1d1c03",
+      "unchanged_comparison_panels_rgb_mae_max": 0.2211328125,
+      "stock_base_sha256": "60c77a2ddb30bdace88f6fb1134fead1f2ca7657e53bd1e0b77badf0a896a453",
+      "unchanged_lanes_sampled_mae": 0.21747829861111112
+    },
+    {
+      "id": "cross",
+      "label": "Cross",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 37,
+      "mesh_sha256": "7b36c131c24087fea8aa3545f9cf1bd03442ac7ab13eda54cebc1f7973177657",
+      "pose_sha256": "ef4ce3e945a1b59b3b9da5111de7f53d8b0f68af12d7d060f0caef670cf453df",
+      "contact_view": {
+        "src_sha256": "eabc65e5d5699c5d5547272ffbd46ec8e6605b0a3cfc09cbe63e61ac157798b2",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "4ee52ce06406953dfba40ccda8787cacf1d02d5db871de055d1931fceabddd22",
+      "src": "taxim-mini47-polish-cross-rounded-low-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "taxim-mini47-polish-cross-rounded-low-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "width": 960,
+      "height": 240,
+      "sha256": "85ca97955569a785b49d26a7d1bfe693d832a989e71b574765606b735bed24d1",
+      "note": "Two presses with a 45° pivot.",
+      "poster_sha256": "a4cc9fd8ac8a06d45dc8d375a19e450842c297db174ad06b7c3a860a7de18953",
+      "gel_rim_base_sha256": "83929e0e10531c577db6b15ed90b445dfccee31ef1bce52b524f551ce92741b0",
+      "unchanged_comparison_panels_rgb_mae_max": 0.4495399305555556,
+      "stock_base_sha256": "530a5daf3a5d18528e08c144d888fdb3978030525a3e661fec2d08be919aa9c8",
+      "unchanged_lanes_sampled_mae": 0.4144552951388889
+    },
+    {
+      "id": "threaded-bolt",
+      "label": "Threaded bolt",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 35,
+      "mesh_sha256": "c91d88c5494ef7288228e4e1aae5cf27388b671a1f73cdd8b7bfc3cdac071170",
+      "pose_sha256": "f5e686cc3a898b2337fb1d59941e4c021ad41cb5b5cb2b5a1e906b66f585b881",
+      "contact_view": {
+        "src_sha256": "427e281daf49ef42e618526b1f3308f248b2aef8c68551133a20794eb1204df0",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "e9eaa3ac8d92451ec7eb60ac8fd7afaf006c7875380599c957d332166c56c60b",
+      "src": "taxim-mini47-polish-threaded-bolt-loaded-slide-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "taxim-mini47-polish-threaded-bolt-loaded-slide-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "width": 960,
+      "height": 240,
+      "sha256": "86460cc0d7b9db1d803d93e47ec47f102dee53d8012bd1903e2e991330ed95cc",
+      "note": "Lengthwise slide and pivot under greater normal indentation.",
+      "poster_sha256": "b94377fb935a47157fe1b3d19b8653f3466914436517d1165d2caa8acd132b11",
+      "repolish_other_panel_mae": 0.17341796875,
+      "gel_rim_base_sha256": "98fe5547fb3435488557db707b6a32714ffe22a93be1be538abc084bb766bc3c",
+      "unchanged_comparison_panels_rgb_mae_max": 0.35864583333333333,
+      "stock_base_sha256": "bf5f569f76db1da20c9f79e7e10d2e3c401326061ef157c4f32a6e8b5c92e3f8",
+      "unchanged_lanes_sampled_mae": 0.3144769965277778
+    },
+    {
+      "id": "usb-a",
+      "label": "USB-A plug",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 53,
+      "mesh_sha256": "608c29bbbb8ff437f6fef08c3299b1f9b566a19df9b7e3ce4b071fe7bc35e0f8",
+      "pose_sha256": "ee41950810754bc1a09c73c399bec28e50fde142e9cedddeea8d56975fedfc00",
+      "contact_view": {
+        "src_sha256": "7372784855c607dec6fd9363262ed53d1a03eb69cebaf5f531804a5a1aebd81d",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "2778f83f2d15a37deb42f3cc4b52d81c5744a149bae0bb07c2020bce4d7f94c0",
+      "src": "taxim-mini47-polish-usb-a-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "taxim-mini47-polish-usb-a-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "width": 960,
+      "height": 240,
+      "sha256": "c370c9f4b4cfaf6637e4172829468f2f65ac8b729e35d82f59b6bda7ceee40b9",
+      "note": "Rock between opposite edges.",
+      "poster_sha256": "ec79c56e712ffd9bb87244fbae7d4c55dba15a2f164e93d2a872bb194b8c05d3",
+      "repolish_other_panel_mae": 0.2640625,
+      "gel_rim_base_sha256": "23804b41c77495bdd7bb9b4259e261e63160e267ecf1fe5b32897dcae8a647f2",
+      "unchanged_comparison_panels_rgb_mae_max": 0.3134353298611111,
+      "stock_base_sha256": "164b161f6c9be16bf0f9ae401962f5026a54bbcd087e2e5635d9f4556beed6bf",
+      "unchanged_lanes_sampled_mae": 0.3044661458333333
+    },
+    {
+      "id": "usb-c",
+      "label": "USB-C plug",
+      "fps": 24,
+      "frames": 155,
+      "poster_frame": 41,
+      "mesh_sha256": "7a5040e839acfce2ceef4d66826eb30edf78b1a35739176f736f8daccf3aef04",
+      "pose_sha256": "f1b9b5506342fee4a063dc7ad9d13e393b43b3dd9397ffcbc565904f5178868c",
+      "contact_view": {
+        "src_sha256": "8a51748d149c6a99c751cccf1bd415bfe3dea0f49fe9c00f8c53c8ee18059a34",
+        "first_frame": 0,
+        "frames": 155
+      },
+      "source_fields_sha256": "5332047c9a1fd53a729695b0ea5fcfcb0da96a6abb5edc9e4f5a19a835c64b54",
+      "src": "taxim-mini47-polish-usb-c-usbc-deeper-slide-slow-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "taxim-mini47-polish-usb-c-usbc-deeper-slide-slow-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          320,
+          0,
+          320,
+          240
+        ],
+        [
+          640,
+          0,
+          320,
+          240
+        ]
+      ],
+      "width": 960,
+      "height": 240,
+      "sha256": "2c64859507d33fb2fb077f597c69cb93c391b92935f3f8b59238ae5635e2ee55",
+      "note": "Longer loaded sweep, lift and recontact.",
+      "poster_sha256": "034ef8b729d9dff4daca1e9177211659e183cda1d15f64bd2bf80e94bfa4c7c2",
+      "repolish_other_panel_mae": 0.1695464409722222,
+      "duration_s": 6.458333333333333,
+      "retime": {
+        "source": "taxim-mini47-polish-usb-c-usbc-deeper.mp4",
+        "source_sha256": "e1b93d044277965c479493f00123d89a97718347b24ad73133eb972226c47869",
+        "source_frames": 120,
+        "source_poster_frame": 31,
+        "shared_frame_map": "usb-c-time-map.json",
+        "frame_map_sha256": "66431d2bf5230968e4ec03c299fbba76664a5ac7741cf8a5363780f33612d80f"
+      },
+      "qa": {
+        "max_decoded_mae": 0.15563657407407408,
+        "mean_decoded_mae": 0.08731264934289128,
+        "max_luma_mae_by_panel": [
+          0.065703125,
+          0.20032552083333333,
+          0.25615885416666667
+        ]
+      },
+      "gel_rim_base_sha256": "2d538b0f8a53ef2e247ec7cce49d01a5690f7da75f67dfaadd368728ed729298",
+      "unchanged_comparison_panels_rgb_mae_max": 0.24338541666666666,
+      "stock_base_sha256": "c91e61453f1dbe0bde45f5b8f40db15013e438bdd313c7be654590ce7413a9ac",
+      "unchanged_lanes_sampled_mae": 0.21845920138888889
+    }
+  ],
+  "hydro": [
+    {
+      "id": "umd-m",
+      "label": "UMD Block M",
+      "clip": "Press, side-sweep and yaw",
+      "mesh_sha256": "21d6c9ebdaab916016720b98b4afaed0e79e30597c33b6a736dded87da20975f",
+      "pose_sha256": "15e1c82e70d8546a4c62674b98fca0c693002e686f7affaef1d3a8bb43a69be2",
+      "frames": 120,
+      "fps": 24,
+      "dimensions_mm": [
+        14.976921558380127,
+        14.48630142211914,
+        2.3499999046325684
+      ],
+      "src": "hydro-optical-cad-umd-m-stock-step.mp4",
+      "poster": "hydro-optical-cad-umd-m-stock-step.jpg",
+      "sha256": "f5272eff9c57605aa6e93e0dcc6330b40ea644cafccdd9fdc8bd130535d5e3a7",
+      "poster_sha256": "4c59f016f1073a37850ff62b429b98b3d0419afd5f2edb4aacd6eea097f47831",
+      "width": 3840,
+      "height": 480,
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "poster_frame": 42,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "markers": 63,
+      "markerDisplayPixelsPerMetre": 22500,
+      "depthScaleUm": 1200,
+      "source_fields_sha256": "c96382a2348582854b4342aed34f04a616aeec4bfb7fec33ddc0444161320179",
+      "rgb_mode": "native markerless",
+      "contact_view": {
+        "src_sha256": "47a0ff0931c520ba4641854b5706898b850497cd406237b0912be142043d4bb4",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "note": "Press, side-sweep and yaw.",
+      "native_metrics": {
+        "depth_peak_um": [
+          791.2000291980803,
+          1000.0000474974513
+        ],
+        "marker_peak_um": [
+          1073.3128292486072,
+          892.4553985707462
+        ],
+        "hydro_frames_positive": 89
+      },
+      "tactile_view_rotation_deg": 180,
+      "stock_base_sha256": "f1f460037c9311aa1d10ea386cfac44cb7079b8b112971b1b7c084888ecd77ff",
+      "unchanged_lanes_sampled_mae": 0.23019151475694444,
+      "rgb_antialias_input_sha256": "7e5fdcb245bcd0bac5424e853b04b4a6a0db3360d4fe4f5959863ab603e93854",
+      "rgb_output_note": "Same native trajectory, approved AA optical output.",
+      "rgb_source": "taxim-optical-cad-umd-m-stock-step.mp4",
+      "rgb_source_sha256": "8db1e354555350f131a49503d9b944347f62697fd73905c21c5401e9ae469e71"
+    },
+    {
+      "id": "ring",
+      "label": "Ring",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 59,
+      "mesh_sha256": "2d9486029d3bc9941ae574024a7a4580158e0db6d7e5bf7397ae99b0b53a11ee",
+      "pose_sha256": "ac919c42f01a1459698a5ab08e80748dd5463d45cee5c87feacea827c5ff6313",
+      "contact_view": {
+        "src_sha256": "23901499f7da37b9cb0a10d273fdf40adc9995ed57654e6950624d7348deb256",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "7f8a2e510dc47511ba10cde1789bdb88b3382278df61935e6326c1abbcc54c78",
+      "src": "hydro-mini47-polish-ring-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "hydro-mini47-polish-ring-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "width": 3840,
+      "height": 480,
+      "sha256": "046d4cd573d252fc24b56680bbf83e2a6ed5d05488d5f7754864b79f0f4555e4",
+      "note": "Press, rock and slide.",
+      "markers": 63,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "depthScaleUm": 1200,
+      "rgb_mode": "native markerless",
+      "rgb_source": "taxim-mini47-polish-ring-gel-rim-optical-cad-stock-step.mp4",
+      "rgb_source_sha256": "3be4640114bb917f3c430dc9544c9883949a8db5ed82afb710212ff71ed975a0",
+      "base_hydro_sha256": "d6b17eab86814cce8f40edee255184cf0076ccec67217c4ab4808beb11deb1dc",
+      "poster_sha256": "696451a1670e2c9c4950b341c8de64bc8104de17eeefbea965174b1477e8f4a3",
+      "markerDisplayPixelsPerMetre": 22500,
+      "five_x_previous_sha256": "77732580c874e396ea9e4e905c151f7f2b39465a9562b4a472587eb883c8de98",
+      "unchanged_lanes_max_luma_mae": 0.075751953125,
+      "repolish_other_panel_mae": 0.14476323784722223,
+      "gel_rim_base_sha256": "5a829c9c3cfb37a0f2ef2f5cfd0ee93f91e2171612937368c05ed8081a3fa2dd",
+      "unchanged_comparison_panels_rgb_mae_max": 0.11232747395833333,
+      "stock_base_sha256": "6ec71a438925600c32dbf5202106d1f3211e98b3344084afedabb2cc22184a4d",
+      "unchanged_lanes_sampled_mae": 0.10414930555555556
+    },
+    {
+      "id": "cylinder",
+      "label": "Cylinder",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 95,
+      "mesh_sha256": "cedd4a62fe9c63a4b3bc590d8a79cc9d54f076c38990a7330f2251006358f424",
+      "pose_sha256": "323cd80d9a9e116a6820027589f408044b4ec29718c7722622e712f8d7825d0b",
+      "contact_view": {
+        "src_sha256": "c94eec513228ed1f5958fbd6c265c0db60b6ec816d41223fe1d5d0365d68a3c4",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "cabb1d068fba4cea95b8c21169866309b159ff0baa0dc1bb173764c864a6ca28",
+      "src": "hydro-mini47-polish-cylinder-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "hydro-mini47-polish-cylinder-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "width": 3840,
+      "height": 480,
+      "sha256": "e56c580c78249dbbce05d52b40ae4ea3c3d6d061b50ba04a8e4b9f53a62342f0",
+      "note": "Slow 90° turn.",
+      "markers": 63,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "depthScaleUm": 1200,
+      "rgb_mode": "native markerless",
+      "rgb_source": "taxim-mini47-polish-cylinder-gel-rim-optical-cad-stock-step.mp4",
+      "rgb_source_sha256": "c0ddd9ca57b753f761a528f85b1849d7dc496de66a149b5a0410459abbd76572",
+      "base_hydro_sha256": "7c545af39c3e268ce0ea2587ccf80f9c0e3f52c4ef5ac095c39efb37b0ffd5e8",
+      "poster_sha256": "f46e1a6eacea8d57c53340768c279cde2e22a444b5fb7700df5684e3de55fb7b",
+      "markerDisplayPixelsPerMetre": 22500,
+      "five_x_previous_sha256": "66a191c1b24cdff3b11487d5b85f0b4a3194b80c45433b0f62d1fac3c18b8551",
+      "unchanged_lanes_max_luma_mae": 0.08350830078125,
+      "repolish_other_panel_mae": 0.0835642361111111,
+      "gel_rim_base_sha256": "874248564e6b9b0a34cd1b98887f02fa93b225a327f5a49dfd0687e19d191b1a",
+      "unchanged_comparison_panels_rgb_mae_max": 0.18401584201388888,
+      "stock_base_sha256": "5500dc74c2f5bd8675a599c383ba9dc033d77bbb09c195c929429781a71e363b",
+      "unchanged_lanes_sampled_mae": 0.129384765625
+    },
+    {
+      "id": "triple-cylinder",
+      "label": "Triple cylinder",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 48,
+      "mesh_sha256": "751494791b8d0f9b5a081beac231b660a67c72b15ac55c1a7645645b398c4591",
+      "pose_sha256": "f95856cabb2853af2ebe5df984be9cb2415462202c64776256b808f212931513",
+      "contact_view": {
+        "src_sha256": "cb0d75a550ccd25148834598fc6509ad8bc9ab427090011ff4ea9af940c7533b",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "3353a1d2e4dd562f7450260b175e19f33de210f297b9e9f1831782de0203411e",
+      "src": "hydro-mini47-polish-triple-cylinder-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "hydro-mini47-polish-triple-cylinder-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "width": 3840,
+      "height": 480,
+      "sha256": "d2c9a7a02d94a6a6ead845673c3d1ae58d02019f4c294f69f59b41d745676a6e",
+      "note": "Alternating lateral shear.",
+      "markers": 63,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "depthScaleUm": 1200,
+      "rgb_mode": "native markerless",
+      "rgb_source": "taxim-mini47-polish-triple-cylinder-gel-rim-optical-cad-stock-step.mp4",
+      "rgb_source_sha256": "fec0fdcf6e0300fa15a184e81e0107d17998de4ee5057828600f5bb562d6e85a",
+      "base_hydro_sha256": "6450fb9fd65e127410805c8cf68c4bed1f288cb8eba0c7e7cdc22bdba96d632c",
+      "poster_sha256": "405d605c2557207c2de671049affd412f5ffd748163b93f9c82ff5c72fd09a68",
+      "markerDisplayPixelsPerMetre": 22500,
+      "five_x_previous_sha256": "14b6b8492f6a36c69ef61ba362f37e332f33db2fed41cbf9411b1826bcea96ad",
+      "unchanged_lanes_max_luma_mae": 0.06725423177083334,
+      "repolish_other_panel_mae": 0.12745225694444445,
+      "gel_rim_base_sha256": "a04aab8144adfeccb43293db8ac42660e028cf922242724afba2eef44101259d",
+      "unchanged_comparison_panels_rgb_mae_max": 0.14505946180555557,
+      "stock_base_sha256": "9ddf9f22fadb380e0a4ceee7f81ef350a39bf64de851b70db2867969f4612905",
+      "unchanged_lanes_sampled_mae": 0.13356163194444445
+    },
+    {
+      "id": "sphere",
+      "label": "Sphere",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 48,
+      "mesh_sha256": "98b9f91b1d396f7d09b85e5db1ee398f84c4f2643b8dc7d4278333a612af0c86",
+      "pose_sha256": "4840f4def99c5db4106b0203252cc8454d102be3633055a2e768a621fea3f811",
+      "contact_view": {
+        "src_sha256": "e8000b080ffbdf8e03ef479044e19b1d24d64e12b998872c77dc34f3096cc5b9",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "10692347ca1d9df5604d3e3f5f6e6d22a03a05ff1a02e6a06c32914609dd0f31",
+      "src": "hydro-mini47-polish-sphere-strong-softgel-optical-cad-stock-step.mp4",
+      "poster": "hydro-mini47-polish-sphere-strong-softgel-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "width": 3840,
+      "height": 480,
+      "sha256": "4523dd24979cd2c57f46a67f3f70e4470b33a01992f0682bac850651cb8d179b",
+      "note": "Stronger sustained loaded sweep with the unchanged Ø17 mm sphere and fixed lateral path.",
+      "markers": 63,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "depthScaleUm": 1200,
+      "rgb_mode": "native markerless",
+      "rgb_source": "taxim-mini47-polish-sphere-strong-softgel-optical-cad-stock-step.mp4",
+      "rgb_source_sha256": "2edc44ad1fd862ee97e177fba7fc375fe6965b295ad2a2200f30787edc36ea81",
+      "poster_sha256": "00396f7112b56b640135d87a2289a4777efec17bb5ee46a0d1d98e671b67fe11",
+      "markerDisplayPixelsPerMetre": 22500,
+      "raw_data_video_sha256": "eea1520c0d14f5c8daf26504290802f4965ecabd59b6d13dd8e096fdb1bea537",
+      "gel_rim_base_sha256": "97a2d1049cf2269b1b38cda078e16d60a680e72a2eb38c66280cc00d33bd6a41",
+      "unchanged_comparison_panels_rgb_mae_max": 0.049817708333333335,
+      "stock_base_sha256": "1ff520e13b58662db4363adb2fc2b880e3310c8cfd531292e6dfe41759475f12",
+      "unchanged_lanes_sampled_mae": 0.056211371527777776
+    },
+    {
+      "id": "cross",
+      "label": "Cross",
+      "fps": 24,
+      "frames": 120,
+      "poster_frame": 37,
+      "mesh_sha256": "7b36c131c24087fea8aa3545f9cf1bd03442ac7ab13eda54cebc1f7973177657",
+      "pose_sha256": "ef4ce3e945a1b59b3b9da5111de7f53d8b0f68af12d7d060f0caef670cf453df",
+      "contact_view": {
+        "src_sha256": "eabc65e5d5699c5d5547272ffbd46ec8e6605b0a3cfc09cbe63e61ac157798b2",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "source_fields_sha256": "4ee52ce06406953dfba40ccda8787cacf1d02d5db871de055d1931fceabddd22",
+      "src": "hydro-mini47-polish-cross-rounded-low-gel-rim-optical-cad-stock-step.mp4",
+      "poster": "hydro-mini47-polish-cross-rounded-low-gel-rim-optical-cad-stock-step.jpg",
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "width": 3840,
+      "height": 480,
+      "sha256": "e86097fe39121dad4692afedf36256ae34a8680669fd2e576e8951fb27dd8206",
+      "note": "Two presses with a 45° pivot.",
+      "markers": 63,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "depthScaleUm": 1200,
+      "rgb_mode": "native markerless",
+      "rgb_source": "taxim-mini47-polish-cross-rounded-low-gel-rim-optical-cad-stock-step.mp4",
+      "rgb_source_sha256": "85ca97955569a785b49d26a7d1bfe693d832a989e71b574765606b735bed24d1",
+      "poster_sha256": "43d798b96565d23b79f0f4a8c84e4360930491db7e3a3a4c3926a7b24e39ec50",
+      "markerDisplayPixelsPerMetre": 22500,
+      "raw_data_video_sha256": "4675ac7306ff0da7843f4716021f02f4b4f5de3a2714acd9a964c3426989f9bf",
+      "gel_rim_base_sha256": "db76e3512f0192b7cd8e5cc8843ef4f4bd9ef33f153edc5a86197053f4ffc7ca",
+      "unchanged_comparison_panels_rgb_mae_max": 0.195787109375,
+      "stock_base_sha256": "187e192807c4053bd43412326c69cf121edecc9a17f7e6975c9fe3e942d93652",
+      "unchanged_lanes_sampled_mae": 0.1505212673611111
+    },
+    {
+      "id": "star",
+      "label": "Five-point star",
+      "clip": "Press, twist and reverse shear",
+      "mesh_sha256": "03b012d8ccd1e38224b0a00c384b3383c2b41eef1c3faaf092e0ca1e20e88f8e",
+      "pose_sha256": "a1959f6189433f7cc40b2895011510a4e7ca48502bc6c8840da286959bdee758",
+      "frames": 120,
+      "fps": 24,
+      "dimensions_mm": [
+        12.879785665229692,
+        12.263882951639246,
+        2.18
+      ],
+      "src": "hydro-optical-cad-star-stock-step.mp4",
+      "poster": "hydro-optical-cad-star-stock-step.jpg",
+      "sha256": "7ecc9989f2eff53e9c040b37ff69b47658220cc2f1d7b05cd3402e1edbb071af",
+      "poster_sha256": "458008feb223ff1d1737055d22b6d19117b9e9627bb51148a0646ac80bd3b92b",
+      "width": 3840,
+      "height": 480,
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "poster_frame": 96,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "markers": 63,
+      "markerDisplayPixelsPerMetre": 22500,
+      "depthScaleUm": 1200,
+      "source_fields_sha256": "7339cf45331c552dd8f791918db020b0084fde2b7e587b4f0c6a18b6c7ceb323",
+      "rgb_mode": "native markerless",
+      "contact_view": {
+        "src_sha256": "be851d9a33380f6bae52e46585e6b606c8a8e7f3d4785fa9a9590fd2950317a1",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "note": "Press, twist and reverse shear.",
+      "native_metrics": {
+        "depth_peak_um": [
+          939.7116955369711,
+          999.9843314290047
+        ],
+        "marker_peak_um": [
+          788.9412809163332,
+          1413.683989085257
+        ],
+        "hydro_frames_positive": 93
+      },
+      "stock_base_sha256": "15e9dcbc295dc609f083cfdf4c4079f8a7b4f9fac66f539fa2e834343a0a2750",
+      "unchanged_lanes_sampled_mae": 0.27634266493055554
+    },
+    {
+      "id": "hexagon",
+      "label": "Hexagon",
+      "clip": "Flat press, slide and mild yaw",
+      "mesh_sha256": "93c92f718b0d441c6a5d75b875e1149273532c83e45a41a6fe31050dfaa9c21b",
+      "pose_sha256": "d5252387b8d15f817cab354a45dc343d42fafa2106184e6b8006e7ad563d3cd6",
+      "frames": 120,
+      "fps": 24,
+      "dimensions_mm": [
+        13.54,
+        11.7259839672413,
+        2.12
+      ],
+      "src": "hydro-optical-cad-hexagon-flat-stock-step.mp4",
+      "poster": "hydro-optical-cad-hexagon-flat-stock-step.jpg",
+      "sha256": "2ca2b89a2888330af31058cca597f761c9baeffe8211b20e4370cd37f210f22d",
+      "poster_sha256": "a3832d62a935b0ce4cc332ef075a468ae2040edf4d762993ab821edcc4d0e6a4",
+      "width": 3840,
+      "height": 480,
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "poster_frame": 39,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "markers": 63,
+      "markerDisplayPixelsPerMetre": 22500,
+      "depthScaleUm": 1200,
+      "source_fields_sha256": "0e42390390ee90063904df82eee3d68c75d513fb9a6e5a7ab712daea5dadd206",
+      "rgb_mode": "native markerless",
+      "contact_view": {
+        "src_sha256": "1b4ecd182ec5c2c88b6f3c1ceb2104bd5cb03cd98b96071beaca6f0e8f6e11e9",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "note": "Flat press, slide and mild yaw.",
+      "native_metrics": {
+        "depth_peak_um": [
+          760.0000826641917,
+          1000.0000474974513
+        ],
+        "marker_peak_um": [
+          1005.9631895273924,
+          1347.8670734912157
+        ],
+        "hydro_frames_positive": 86
+      },
+      "stock_base_sha256": "49c3b404050a1860747814feb64e7301972179c53f712122a3bd7a3496b5ce44",
+      "unchanged_lanes_sampled_mae": 0.1917185329861111
+    },
+    {
+      "id": "triangle",
+      "label": "Triangle",
+      "clip": "Press, diagonal sweep and turn",
+      "mesh_sha256": "f8a55298a38bfa58272e322245f3602013aa6e6e9dff8f32e27c9023308894fe",
+      "pose_sha256": "8bce4a6fa5f9f928459f81a6688f93a0314cfc178121ffec74dc8b2f5d467ded",
+      "frames": 120,
+      "fps": 24,
+      "dimensions_mm": [
+        12.490573435631246,
+        10.869115427318803,
+        2.16
+      ],
+      "src": "hydro-optical-cad-triangle-stock-step.mp4",
+      "poster": "hydro-optical-cad-triangle-stock-step.jpg",
+      "sha256": "61dff729d232315dc9e579e4f87fe1761af7265985a8b793448e8292af33c3ad",
+      "poster_sha256": "97fe6d73810b863350c3c7e6f6c4aca4215313d450c1bca4592fb085804babb1",
+      "width": 3840,
+      "height": 480,
+      "crops": [
+        [
+          0,
+          0,
+          640,
+          480
+        ],
+        [
+          640,
+          0,
+          640,
+          480
+        ],
+        [
+          1280,
+          0,
+          640,
+          480
+        ],
+        [
+          1920,
+          0,
+          640,
+          480
+        ],
+        [
+          2560,
+          0,
+          640,
+          480
+        ],
+        [
+          3200,
+          0,
+          640,
+          480
+        ]
+      ],
+      "poster_frame": 36,
+      "arrowScale": [
+        5,
+        5
+      ],
+      "markers": 63,
+      "markerDisplayPixelsPerMetre": 22500,
+      "depthScaleUm": 1200,
+      "source_fields_sha256": "355bc60e84cb7bb77d3ee09478d996de3a59e6e5232d0131e26e570e2330142e",
+      "rgb_mode": "native markerless",
+      "contact_view": {
+        "src_sha256": "c0897fc5e866c9366f2bb6bb4954d0845d3942f6a2db694ac12ddef2bff447b6",
+        "first_frame": 0,
+        "frames": 120
+      },
+      "note": "Press, diagonal sweep and turn.",
+      "native_metrics": {
+        "depth_peak_um": [
+          879.8812050372362,
+          999.9918984249234
+        ],
+        "marker_peak_um": [
+          790.9609121270478,
+          1540.9279149025679
+        ],
+        "hydro_frames_positive": 86
+      },
+      "stock_base_sha256": "77e47d0ce210e83dc053ec4ca9d1e5118985d59249e7e537c51af53dbbd945d5",
+      "unchanged_lanes_sampled_mae": 0.1774236111111111
+    }
+  ],
+  "provenance": {
+    "reference": "Motion design inspired by Slide 47: geometry-specific contact sequences; not a frame-for-frame reproduction.",
+    "shared": "All nine object meshes, 120-pose trajectories, chosen poster frames and source 3D views match across both comparisons.",
+    "taxim": "Optics comparison: RoboTac and calibrated Taxim render the same gel depth and use the same markerless reference.",
+    "hydro": "Mechanics comparison: both solvers receive the same motion. Original HydroShear outputs a rigid SDF penetration proxy and marker motion; the SDF proxy is not gel depth.",
+    "hydro_rgb": "Synchronized RoboTac native markerless RGB rendered from the same contact depth; HydroShear does not output RGB.",
+    "shared_sphere": "Same Ø17.0 mm watertight full sphere geometry in both comparisons, the interactive catalog, and the marked/markerless example.",
+    "usb_c_motion": "Matched loaded sweep, release and re-contact; both methods solve the same stronger pose trajectory with the unchanged USB-C mesh and 5× visualization."
+  }
+}
