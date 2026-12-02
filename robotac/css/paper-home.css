@@ -310,3 +310,37 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
   .paper-hero .paper-name{font-size:2.35rem}
   .paper-hero .paper-subtitle{font-size:1.22rem}
 }
+
+/* Let the artwork bleed under iOS safe areas; only text and controls need insets. */
+body.paper-home {
+  --paper-safe-top:env(safe-area-inset-top,0px);
+  --paper-safe-right:env(safe-area-inset-right,0px);
+  --paper-safe-bottom:env(safe-area-inset-bottom,0px);
+  --paper-safe-left:env(safe-area-inset-left,0px);
+  --paper-side-gutter:22px;
+}
+@media(max-width:700px) {
+  body.paper-home {--paper-side-gutter:15px}
+}
+.paper-home .paper-hero {
+  padding-top:calc(34px + var(--paper-safe-top));
+  padding-right:calc(var(--paper-side-gutter) + var(--paper-safe-right));
+  padding-bottom:calc(34px + var(--paper-safe-bottom));
+  padding-left:calc(var(--paper-side-gutter) + var(--paper-safe-left));
+}
+.paper-home .paper-hero-toggle {
+  left:calc(16px + var(--paper-safe-left));
+  bottom:calc(15px + var(--paper-safe-bottom));
+}
+.paper-home main > .paper-section {
+  padding-right:calc(var(--paper-side-gutter) + var(--paper-safe-right));
+  padding-left:calc(var(--paper-side-gutter) + var(--paper-safe-left));
+}
+.paper-home main > .paper-section:last-child {
+  padding-bottom:calc(2.5rem + var(--paper-safe-bottom));
+}
+@media(max-width:768px) {
+  .paper-home main > .paper-section:last-child {
+    padding-bottom:calc(2rem + var(--paper-safe-bottom));
+  }
+}
