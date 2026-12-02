@@ -21,3 +21,7 @@
 .rt-task-section > .paper-width > h2{text-align:center}
 .rt-task-section .rt-task-head{justify-content:center}
 .rt-task-section .rt-task-replay{text-align:left}
+
+.rt-task-replay [hidden] { display: none !important; }
+.rt-task-grip { width: 100%; min-width: 0; overflow: hidden; border-radius: .625rem; background: #191919; }
+.rt-task-grip-video { display: block; width: 100%; height: auto; aspect-ratio: 1920 / 822; }

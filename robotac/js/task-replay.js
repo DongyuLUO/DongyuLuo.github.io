@@ -2,8 +2,11 @@
   const el=document.querySelector('#manipulation-replay');
   if(!el)return;
   const assetRoot=new URL('assets/task-replay/',document.baseURI);
-  const $=q=>el.querySelector(q), video=$('video'), picker=$('.rt-task-pick'), mode=$('.rt-task-mode');
+  const $=q=>el.querySelector(q), video=$('.rt-task-video'), picker=$('.rt-task-pick'), mode=$('.rt-task-mode');
   const play=$('.rt-task-play'), restart=$('.rt-task-restart'), desc=$('.rt-task-caption');
+  const grip=$('.rt-task-grip'), gripVideo=$('.rt-task-grip-video');
+  const legacy=[$('.rt-task-mode-control'),$('.rt-task-grid'),$('.rt-task-footer')];
+  const gripId='bottle-cap-grip';
   const panels=Array.from(el.querySelectorAll('canvas')).map(c=>[c,c.getContext('2d',{alpha:false})]);
   let fb=null, poster=null, shown=null, task=null, generation=0, visible=false, wanted=!matchMedia('(prefers-reduced-motion: reduce)').matches;
   function paint(src){
@@ -21,7 +24,7 @@
     fb=video.requestVideoFrameCallback?video.requestVideoFrameCallback(newFrame):requestAnimationFrame(newFrame);
   }
   function tryPlay(){
-    if(wanted&&visible&&!document.hidden)video.play().catch(()=>{play.textContent='Play'});
+    if(task&&wanted&&visible&&!document.hidden)video.play().catch(()=>{play.textContent='Play'});
   }
   video.addEventListener('play',()=>{play.textContent='Pause';watch()});
   video.addEventListener('pause',()=>{play.textContent='Play';if(fb!==null){if(video.cancelVideoFrameCallback)video.cancelVideoFrameCallback(fb);else cancelAnimationFrame(fb);fb=null}});
@@ -31,13 +34,17 @@
   mode.addEventListener('change',()=>paint(shown||displayed()));
   play.addEventListener('click',()=>{wanted=video.paused;if(wanted)tryPlay();else video.pause();});
   restart.addEventListener('click',()=>{video.currentTime=0;paint(displayed());tryPlay();});
-  const visibility=()=>{if(visible&&!document.hidden)tryPlay();else video.pause()};
+  const visibility=()=>{if(visible&&!document.hidden)tryPlay();else{video.pause();gripVideo.pause()}};
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;visibility()},{threshold:.05}).observe(el);
-  document.addEventListener('visibilitychange',visibility);
+  document.addEventListener('visibilitychange',()=>{visibility();if(document.hidden)gripVideo.pause()});
   fetch(new URL('manifest.json',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
-    picker.replaceChildren(...tasks.map(t=>new Option(t.label,t.id)));
+    picker.replaceChildren(new Option('Bottle Cap Grip',gripId),...tasks.filter(t=>t.id!=='bottle-cap-twist').map(t=>new Option(t.label,t.id)));
     function change(){
       const token=++generation;
+      const compare=picker.value===gripId;
+      grip.hidden=!compare; legacy.forEach(node=>{node.hidden=compare});
+      if(compare){ task=null;video.pause();return; }
+      gripVideo.pause();
       task=tasks.find(t=>t.id===picker.value);
       if(!task)return;
       desc.textContent=task.description;poster=null;shown=null;
