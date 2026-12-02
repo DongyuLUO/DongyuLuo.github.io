@@ -7,7 +7,7 @@
 <meta name="description" content="RoboTac simulates deformation and optical tactile feedback for contact-rich robot manipulation.">
 <link rel="stylesheet" href="./css/style.css?v=34-blue-studio">
 <link rel="stylesheet" href="./css/paper-home.css?v=32-ios-safe-area">
-<link rel="stylesheet" href="./css/task-replay.css?v=5-continuous">
+<link rel="stylesheet" href="./css/task-replay.css?v=6-layout">
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
 <link rel="shortcut icon" href="./static/images/favicon.svg">
 </head>
@@ -163,23 +163,27 @@
   <div class="paper-width">
   <h2 id="rt-task-title">Tactile Feedback in Manipulation</h2>
   <div class="rt-task-replay">
-  <div class="rt-task-head">
-  <div class="rt-task-controls"><label>Task <select class="rt-task-pick" aria-label="Manipulation task"><option value="bottle-cap-retry">Bottle Cap Grip</option></select></label><label>Tactile RGB <select class="rt-task-mode"><option value="marked">w/ Markers</option><option value="markerless">w/o Markers</option></select></label></div></div>
   <div class="rt-task-grid">
-    <figure class="rt-task-robot"><figcaption>Franka Panda</figcaption><canvas width="848" height="480" data-view="action" role="img" aria-label="Franka Panda manipulation animation"></canvas></figure>
+    <figure class="rt-task-robot">
+      <div class="rt-task-toolbar">
+        <div class="rt-task-controls"><label>Task <select class="rt-task-pick" aria-label="Manipulation task"><option value="bottle-cap-retry">Bottle Cap Grip</option><option value="usb-unplug-retry">USB Unplug</option><option value="drawer-pull-retry">Drawer Pull</option></select></label></div>
+        <div class="rt-task-player"><button type="button" class="rt-task-play">Play</button><button type="button" class="rt-task-restart">Restart</button></div>
+      </div>
+      <canvas width="848" height="480" data-view="action" role="img" aria-label="Franka Panda manipulation animation"></canvas>
+      <figcaption>Franka Panda <span class="rt-task-caption" aria-live="polite"></span></figcaption>
+    </figure>
     <div class="rt-task-signals" aria-label="Synchronized tactile channels">
       <figure><figcaption>Depth</figcaption><canvas width="320" height="240" data-view="depth" role="img" aria-label="Simulated gel depth"></canvas></figure>
       <figure><figcaption>Markers</figcaption><canvas width="320" height="240" data-view="markers" role="img" aria-label="Simulated marker displacement"></canvas></figure>
-      <figure class="rt-task-rgb"><figcaption>Tactile RGB</figcaption><canvas width="320" height="240" data-view="rgb" role="img" aria-label="Simulated tactile RGB"></canvas></figure>
+      <figure class="rt-task-rgb"><figcaption><label class="rt-task-rgb-control">Tactile RGB <select class="rt-task-mode" aria-label="Tactile RGB marker mode"><option value="marked">w/ Markers</option><option value="markerless">w/o Markers</option></select></label></figcaption><canvas width="320" height="240" data-view="rgb" role="img" aria-label="Simulated tactile RGB"></canvas></figure>
     </div>
   </div>
-  <div class="rt-task-footer"><div class="rt-task-player"><button type="button" class="rt-task-play">Play</button><button type="button" class="rt-task-restart">Restart</button></div><p class="rt-task-caption" aria-live="polite"></p></div>
   <video class="rt-task-video" hidden muted playsinline loop preload="metadata" aria-hidden="true"></video>
   </div>
   </div>
 </section>
 </main>
 <script type="module" src="./js/paper-home.js?v=41-umd-refined"></script>
-<script defer src="./js/task-replay.js?v=3-continuous"></script>
+<script defer src="./js/task-replay.js?v=4-multitask"></script>
 </body>
 </html>

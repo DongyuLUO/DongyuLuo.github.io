@@ -21,3 +21,26 @@
 .rt-task-section > .paper-width > h2{text-align:center}
 .rt-task-section .rt-task-head{justify-content:center}
 .rt-task-section .rt-task-replay{text-align:left}
+
+/* Task controls align with their media rather than stacking in a shared header. */
+.rt-task-grid{margin:0;gap:clamp(.5rem,1.4vw,.9rem)}
+.rt-task-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem;align-items:end;padding:.52rem .65rem .6rem}
+.rt-task-toolbar .rt-task-controls,.rt-task-toolbar label,.rt-task-pick{width:100%;min-width:0;box-sizing:border-box}
+.rt-task-toolbar .rt-task-player{flex-wrap:nowrap;gap:.4rem}
+.rt-task-toolbar .rt-task-player button{padding:.48rem .62rem;white-space:nowrap;line-height:1.15}
+.rt-task-toolbar .rt-task-pick,.rt-task-player button{height:2.25rem}
+.rt-task-robot figcaption{min-height:2rem}
+.rt-task-signals,.rt-task-rgb{min-width:0}
+.rt-task-rgb-control{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem .55rem;width:100%;min-width:0}
+.rt-task-rgb-control select{max-width:100%;min-width:0;color:var(--rt-task-accent);font:inherit;background:#fff;border:1px solid #cbd6e4;border-radius:7px;padding:.2rem .28rem}
+.rt-task-rgb-control select:focus-visible{outline:2px solid #455ea5;outline-offset:2px}
+@media(max-width:690px){
+ .rt-task-replay{padding:.65rem}
+ .rt-task-toolbar{padding:.48rem;gap:.32rem}
+ .rt-task-toolbar .rt-task-player{gap:.3rem}
+ .rt-task-toolbar .rt-task-player button{padding-inline:.45rem;font-size:.78rem}
+ .rt-task-rgb{width:100%}
+ .rt-task-rgb-control select{font-size:.72rem}
+}
+
+.rt-task-caption:empty{display:none}

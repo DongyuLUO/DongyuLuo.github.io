@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -16,29 +16,21 @@
       "label": "Bottle Cap Grip",
       "description": "",
       "src": "bottle-cap-retry-sync.mp4",
-      "poster": "bottle-cap-retry-sync.jpg",
-      "phases": [
-        [
-          0,
-          ""
-        ],
-        [
-          0.74,
-          "Light Grip · 1 N Per Pad"
-        ],
-        [
-          3.31,
-          "Increase Grip"
-        ],
-        [
-          4.02,
-          "Firm Grip · 8 N Per Pad"
-        ],
-        [
-          5.54,
-          "Cap Released"
-        ]
-      ]
+      "poster": "bottle-cap-retry-sync.jpg"
+    },
+    {
+      "id": "usb-unplug-retry",
+      "label": "USB Unplug",
+      "description": "",
+      "src": "usb-unplug-retry-sync.mp4",
+      "poster": "usb-unplug-retry-sync.jpg"
+    },
+    {
+      "id": "drawer-pull-retry",
+      "label": "Drawer Pull",
+      "description": "",
+      "src": "drawer-slate-studio-atlas.mp4",
+      "poster": "drawer-slate-studio-poster.jpg"
     }
   ]
 }
