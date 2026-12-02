@@ -12,7 +12,7 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
 .paper-affils{color:var(--paper-muted);font-size:clamp(13px,1.4vw,16px);margin:1px 0 0}
 .paper-credit{font-size:13px;color:var(--paper-muted);margin:1px 0 0}
 .paper-hero-reel{position:relative;overflow:hidden;background:#222930;border-radius:15px;aspect-ratio:8/3}
-.paper-hero-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.paper-hero-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 .paper-hero-toggle{position:absolute;left:12px;bottom:12px;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);background:white;color:#223;border:1px solid #777;z-index:2}
 .paper-hero-toggle:focus-visible{width:auto;height:auto;clip-path:none;padding:8px 12px;border-radius:8px}
 .paper-section{padding:clamp(48px,6vw,86px) 22px;border-bottom:1px solid #eff1f5;text-align:left;background:#fff}
@@ -58,7 +58,6 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
 .paper-comparison[data-comparison=hydro] .paper-clip-media{width:min(100%,900px)}
 .paper-empty{padding:24px;background:#f1f3f4;border-radius:8px}
 .paper-home [hidden]{display:none!important}
-@media(min-width:900px) and (max-height:820px){.paper-hero-reel{max-width:1080px}}
 @media(max-width:700px){
  .paper-home .paper-hero{padding:28px 14px 15px}
  .paper-hero-copy{margin-bottom:15px}
@@ -84,7 +83,7 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
 .paper-studio-cover img{object-position:50% 55%}
 
 /* The reel is the hero background, not a separate section. */
-.paper-home .paper-hero{position:relative;isolation:isolate;display:grid;min-height:clamp(360px,56.25vw,1080px);padding:26px 22px;place-items:center;overflow:hidden;text-align:center;background:#202b39;color:#fff}
+.paper-home .paper-hero{position:relative;isolation:isolate;display:grid;box-sizing:border-box;min-height:100vh;min-height:100svh;min-height:100dvh;padding:34px 22px;place-items:center;overflow:hidden;text-align:center;background:#202b39;color:#fff}
 .paper-hero-copy{position:relative;z-index:1;margin:0;width:min(100%,1000px);transform:translateY(calc(-1 * clamp(12px,2.3vw,36px)))}
 .paper-hero h1{margin-inline:auto;color:#fff;max-width:960px;text-shadow:0 2px 16px #081121;font-size:clamp(23px,3.6vw,56px)}
 .paper-hero .paper-name{font-size:clamp(49px,6.65vw,99px)}
@@ -94,7 +93,6 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
 .paper-hero .paper-authors a:hover,.paper-hero .paper-authors a:focus-visible{color:#fff}
 .paper-hero .paper-hero-reel{position:absolute;inset:0;z-index:0;max-width:none;aspect-ratio:auto;border-radius:0;background:#202b39}
 .paper-hero .paper-hero-reel::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#101a2abd 1%,#101a2a76 40%,#101a2a22 83%),linear-gradient(0deg,#101a2a45,transparent 30%);pointer-events:none}
-.paper-hero-reel video{object-fit:cover}
 .paper-hero .paper-hero-toggle{z-index:2;left:16px;bottom:15px}
 
 /* Same-frame wipe. Equal 4:3 images; the divider changes reveal, not time. */
@@ -112,8 +110,7 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
 .paper-wipe-tag.left{left:10px}.paper-wipe-tag.right{right:10px}
 .paper-motion{position:absolute;bottom:10px;right:10px;z-index:2;width:36px;height:33px;padding:0;border:1px solid #ffffff6b;border-radius:7px;color:#fff;background:#18263cda;font-size:15px;cursor:pointer}
 @media(max-width:700px){
- .paper-home .paper-hero{min-height:clamp(284px,78vw,375px);padding:26px 15px}
- .paper-hero .paper-hero-reel video{object-fit:cover;object-position:50% 50%}
+ .paper-home .paper-hero{padding:34px 15px}
  .paper-hero .paper-hero-reel::after{background:linear-gradient(180deg,#101a2a63 0%,#101a2a9e 45%,#101a2a73 100%)}
  .paper-hero .paper-name{font-size:clamp(43px,10vw,63px);margin-bottom:7px}
  .paper-hero h1{font-size:clamp(21px,5vw,33px)}
@@ -125,7 +122,6 @@ body.paper-home{--paper-blue:#455ea5;--paper-rust:#9b593e;--paper-sage:#486f61;-
 .paper-clip-media video{width:100%;height:100%}
 .paper-clip-media .paper-empty{position:absolute;inset:0;display:grid;align-content:center;margin:0}
 
-@media(min-width:1921px){.paper-hero-reel video{object-fit:contain}}
 
 /* Independent media cards with labels in the page; one hidden video clocks all panels. */
 .paper-comparison .paper-clip-media{width:min(100%,900px);aspect-ratio:auto;display:grid;gap:12px}
