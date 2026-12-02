@@ -1255,9 +1255,10 @@ button, select, input, textarea { font-family: inherit; }
   .rt-studio .rt-out-foot.rt-motion-stats {grid-auto-rows:1.15em}
 }
 
-/* Equal header and footer tracks give the three sensor images the same 4:3 viewport. */
+/* Explicit inline and block tracks keep readouts stable as force and timing text change. */
 .rt-studio .rt-out-card{
   display:grid;
+  grid-template-columns:minmax(0,1fr);
   grid-template-rows:24px minmax(0,1fr) 26px;
   align-items:stretch;
 }

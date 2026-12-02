@@ -228,7 +228,7 @@ const choices=document.querySelector('.paper-dual-choices');
 choices.addEventListener('click',e=>{
  const selected=e.target.closest('button[data-object]');
  if(!selected||selected.getAttribute('aria-pressed')==='true')return;
- const key=selected.dataset.object, root='./assets/paper-home/dual-'+key;
+ const key=selected.dataset.object, root='./assets/paper-home/dual-'+key+(key==='umd-m'?'-refined':'');
  for(const b of choices.children)b.setAttribute('aria-pressed',String(b===selected));
  source.pause();cancelFrame();
  source.removeAttribute('src');source.load();

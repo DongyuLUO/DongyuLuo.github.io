@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoboTac: Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</title>
 <meta name="description" content="RoboTac simulates deformation and optical tactile feedback for contact-rich robot manipulation.">
-<link rel="stylesheet" href="./css/style.css?v=32-equal-readouts">
+<link rel="stylesheet" href="./css/style.css?v=33-fixed-readout-columns">
 <link rel="stylesheet" href="./css/paper-home.css?v=32-ios-safe-area">
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
 <link rel="shortcut icon" href="./static/images/favicon.svg">
@@ -34,7 +34,7 @@
         <button class="paper-launch" type="button">Load Interactive Demo</button>
       </div>
     </div>
-    <p class="paper-studio-small"><a href="./demo.html" target="_blank" rel="noopener">Open In A New Tab ↗</a></p>
+    <p class="paper-studio-small"><a href="./demo.html" target="_blank" rel="noopener">Open In A New Tab</a></p>
   </div>
 </section>
 <section id="pipeline" class="paper-section paper-key-idea" aria-labelledby="pipeline-title">
@@ -74,12 +74,12 @@
     </div>
     <div class="paper-dual">
       <div class="paper-media paper-wipe" role="group" aria-label="Synchronized marked and native markerless tactile video">
-        <img src="./assets/paper-home/dual-umd-m-markerless.jpg" alt="" loading="lazy">
-        <img class="paper-wipe-marked" src="./assets/paper-home/dual-umd-m-marked.jpg" alt="" loading="lazy">
+        <img src="./assets/paper-home/dual-umd-m-refined-markerless.jpg" alt="" loading="lazy">
+        <img class="paper-wipe-marked" src="./assets/paper-home/dual-umd-m-refined-marked.jpg" alt="" loading="lazy">
         <canvas width="440" height="330" aria-hidden="true"></canvas>
         <canvas class="paper-wipe-marked" width="440" height="330" aria-hidden="true"></canvas>
-        <video class="paper-wipe-source" data-motion="./assets/paper-home/dual-umd-m-motion.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-        <span class="paper-wipe-tag left">Marked</span><span class="paper-wipe-tag right">Native Markerless</span>
+        <video class="paper-wipe-source" data-motion="./assets/paper-home/dual-umd-m-refined-motion.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+
         <span class="paper-wipe-line" aria-hidden="true"></span>
         <div class="paper-wipe-handle" role="slider" tabindex="0" aria-label="Reveal marked tactile image" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-orientation="horizontal">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 7-5 5 5 5m6-10 5 5-5 5M4 12h16"/></svg>
@@ -159,6 +159,6 @@
   </div>
 </section>
 </main>
-<script type="module" src="./js/paper-home.js?v=40-title-case"></script>
+<script type="module" src="./js/paper-home.js?v=41-umd-refined"></script>
 </body>
 </html>
