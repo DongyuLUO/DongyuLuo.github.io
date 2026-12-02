@@ -344,3 +344,9 @@ body.paper-home {
     padding-bottom:calc(2rem + var(--paper-safe-bottom));
   }
 }
+
+.paper-studio-toolbar{display:flex;justify-content:flex-end;margin-bottom:8px}
+.paper-studio-toolbar button{min-height:36px;border:1px solid var(--paper-line);border-radius:8px;padding:6px 12px;color:var(--paper-blue);background:#fff;font:650 14px/1.25 var(--font);cursor:pointer}
+.paper-studio-toolbar button:focus-visible{outline:2px solid var(--paper-blue);outline-offset:2px}
+.paper-studio-frame{display:block;width:100%;height:720px;border:0}
+@media(max-width:650px){.paper-studio-frame{height:850px}}

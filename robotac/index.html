@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoboTac: Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</title>
 <meta name="description" content="RoboTac simulates deformation and optical tactile feedback for contact-rich robot manipulation.">
-<link rel="stylesheet" href="./css/style.css?v=34-blue-studio">
-<link rel="stylesheet" href="./css/paper-home.css?v=32-ios-safe-area">
-<link rel="stylesheet" href="./css/task-replay.css?v=6-layout">
+<link rel="stylesheet" href="./css/style.css?v=35-select-inset">
+<link rel="stylesheet" href="./css/paper-home.css?v=33-collapsible">
+<link rel="stylesheet" href="./css/task-replay.css?v=7-select-inset">
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
 <link rel="shortcut icon" href="./static/images/favicon.svg">
 </head>
@@ -32,7 +32,7 @@
     <div id="studio-embed">
       <div class="paper-studio-cover">
         <img src="./assets/paper-home/studio-cover-umd-m-stock-step.jpg" alt="The red, gold and black Maryland M in contact with the GelSight Mini" loading="lazy">
-        <button class="paper-launch" type="button">Load Interactive Demo</button>
+        <button class="paper-launch" type="button" aria-controls="robo-studio-frame" aria-expanded="false">Load Interactive Demo</button>
       </div>
     </div>
     <p class="paper-studio-small"><a href="./demo.html" target="_blank" rel="noopener">Open In A New Tab</a></p>
@@ -166,7 +166,7 @@
   <div class="rt-task-grid">
     <figure class="rt-task-robot">
       <div class="rt-task-toolbar">
-        <div class="rt-task-controls"><label>Task <select class="rt-task-pick" aria-label="Manipulation task"><option value="bottle-cap-retry">Bottle Cap Grip</option><option value="usb-unplug-retry">USB Unplug</option><option value="drawer-pull-retry">Drawer Pull</option></select></label></div>
+        <div class="rt-task-controls"><label>Task <select class="rt-task-pick" aria-label="Manipulation task"><option value="bottle-cap-retry">Bottle Cap Grip</option><option value="usb-unplug-retry">USB Unplug</option><option value="drawer-pull-retry">Drawer Pull</option><option value="cup-grip">Cup Grip</option></select></label></div>
         <div class="rt-task-player"><button type="button" class="rt-task-play">Play</button><button type="button" class="rt-task-restart">Restart</button></div>
       </div>
       <canvas width="848" height="480" data-view="action" role="img" aria-label="Franka Panda manipulation animation"></canvas>
@@ -183,7 +183,7 @@
   </div>
 </section>
 </main>
-<script type="module" src="./js/paper-home.js?v=41-umd-refined"></script>
-<script defer src="./js/task-replay.js?v=4-multitask"></script>
+<script type="module" src="./js/paper-home.js?v=42-collapsible"></script>
+<script defer src="./js/task-replay.js?v=5-cup"></script>
 </body>
 </html>

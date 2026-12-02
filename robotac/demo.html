@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RoboTac Interactive Browser Studio</title>
-  <link rel="stylesheet" href="./css/style.css?v=34-blue-studio">
+  <link rel="stylesheet" href="./css/style.css?v=35-select-inset">
   <script type="importmap">
     {
       "imports": {
@@ -15,6 +15,7 @@
 <link rel="shortcut icon" href="./static/images/favicon.svg">
 </head>
 <body class="demo-body">
+  <script>if(new URLSearchParams(location.search).get("embed")==="1")document.body.classList.add("demo-body--embedded");</script>
   <header class="demo-header">
     <div class="demo-brand">
       <span class="brand-mark">R</span>
@@ -38,8 +39,14 @@
 
   <script type="module">
     import { mountRoboTacStudio } from './js/studio-ui.js?v=title-case';
-    mountRoboTacStudio(document.getElementById('studio-root'), {
-      fullscreen: true,
+    const mount=document.getElementById('studio-root');
+    const embedded=document.body.classList.contains('demo-body--embedded');
+    if(embedded&&window.parent!==window){
+      const resize=()=>window.parent.postMessage({type:'robotac:studio-size',height:mount.getBoundingClientRect().height},location.origin);
+      new ResizeObserver(resize).observe(mount);
+    }
+    mountRoboTacStudio(mount, {
+      fullscreen: !embedded,
       dataPath: './assets/data',
       meshesPath: './assets/meshes',
     });

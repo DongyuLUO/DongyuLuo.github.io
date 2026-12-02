@@ -56,24 +56,44 @@ if(pipeline){
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;reconcile();},{threshold:0.1}).observe(grid);
 }
 const mount=document.querySelector('#studio-embed');
-const trigger=mount.querySelector('.paper-launch');
-async function loadStudio(){
- if(trigger.disabled)return;
- trigger.disabled=true;trigger.textContent='Loading Interactive Demo…';
- const fallback=mount.firstElementChild;
- try{
-   const {mountRoboTacStudio}=await import('./studio-ui.js?v=title-case');
-   if(!document.body.contains(trigger))return;
-   mount.replaceChildren();
-   await mountRoboTacStudio(mount,{fullscreen:false,dataPath:'./assets/data',meshesPath:'./assets/meshes'});
- }catch(e){
-   console.warn('Studio did not load',e);
-   mount.replaceChildren(fallback);
-   trigger.disabled=false;trigger.textContent='Retry Interactive Demo';
- }
+const cover=mount?.querySelector('.paper-studio-cover');
+const trigger=cover?.querySelector('.paper-launch');
+let studioFrame=null;
+function closeStudio(){
+ if(!studioFrame)return;
+ studioFrame=null;
+ mount.replaceChildren(cover);
+ trigger.setAttribute('aria-expanded','false');
+ trigger.focus({preventScroll:true});
 }
-trigger.addEventListener('click',loadStudio);
-const openLinkedStudio=()=>{if(location.hash==='#studio-embed'&&trigger.isConnected)loadStudio();};
+function loadStudio(){
+ if(!trigger||studioFrame)return;
+ const bar=document.createElement('div');
+ bar.className='paper-studio-toolbar';
+ const collapse=document.createElement('button');
+ collapse.type='button';collapse.textContent='Collapse Demo';
+ collapse.setAttribute('aria-controls','robo-studio-frame');
+ collapse.addEventListener('click',closeStudio);
+ bar.append(collapse);
+ const frame=document.createElement('iframe');
+ frame.id='robo-studio-frame';
+ frame.className='paper-studio-frame';
+ frame.title='RoboTac Interactive Demo';
+ frame.src='./demo.html?embed=1&v=stock-collapsible';
+ trigger.setAttribute('aria-expanded','true');
+ studioFrame=frame;
+ mount.replaceChildren(bar,frame);
+ collapse.focus({preventScroll:true});
+}
+window.addEventListener('message',e=>{
+ const h=e.data?.height;
+ if(studioFrame&&e.origin===location.origin&&e.source===studioFrame.contentWindow&&e.data?.type==='robotac:studio-size'&&Number.isFinite(h)&&h>=200&&h<=1800){
+  const value=Math.ceil(h)+'px';
+  if(studioFrame.style.height!==value)studioFrame.style.height=value;
+ }
+});
+trigger?.addEventListener('click',loadStudio);
+const openLinkedStudio=()=>{if(location.hash==='#studio-embed'&&trigger?.isConnected)loadStudio();};
 openLinkedStudio();window.addEventListener('hashchange',openLinkedStudio);
 
 const pairInitObserver=new IntersectionObserver(entries=>{

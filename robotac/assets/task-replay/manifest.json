@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -31,6 +31,13 @@
       "description": "",
       "src": "drawer-slate-studio-atlas.mp4",
       "poster": "drawer-slate-studio-poster.jpg"
+    },
+    {
+      "id": "cup-grip",
+      "label": "Cup Grip",
+      "description": "",
+      "src": "cup-grip-compliance-sync.mp4",
+      "poster": "cup-grip-compliance-sync.jpg"
     }
   ]
 }

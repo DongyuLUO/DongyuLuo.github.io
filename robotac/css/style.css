@@ -1268,3 +1268,10 @@ button, select, input, textarea { font-family: inherit; }
 @media(max-width:600px){
  .rt-studio .rt-out-card{grid-template-rows:34px auto 15px}
 }
+
+/* Keep the native select semantics with an inset neutral chevron. */
+.rt-studio select.rt-side-select{appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2348586c' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;background-size:12px 8px}
+@media(forced-colors:active){.rt-studio select.rt-side-select{appearance:auto;background-image:none;padding-right:.7rem}}
+.demo-body.demo-body--embedded{min-height:0;margin:0;background:transparent}
+.demo-body--embedded .demo-header{display:none}
+.demo-body--embedded .demo-main{margin:0;padding:0;max-width:none}

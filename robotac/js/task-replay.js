@@ -34,7 +34,7 @@
   const visibility=()=>{if(visible&&!document.hidden)tryPlay();else video.pause()};
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;visibility()},{threshold:.05}).observe(el);
   document.addEventListener('visibilitychange',visibility);
-  fetch(new URL('manifest.json?v=3-multitask',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
+  fetch(new URL('manifest.json?v=4-cup',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
     picker.replaceChildren(...tasks.map(t=>new Option(t.label,t.id)));
     function change(){
       const token=++generation;
