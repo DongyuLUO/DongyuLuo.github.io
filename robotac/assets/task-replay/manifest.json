@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -43,8 +43,8 @@
       "id": "peg-insertion",
       "label": "Peg Insertion",
       "description": "",
-      "src": "peg-insertion-recenter-sync.mp4",
-      "poster": "peg-insertion-recenter-sync.jpg"
+      "src": "peg-insertion-seated-hold-sync.mp4",
+      "poster": "peg-insertion-seated-hold-sync.jpg"
     },
     {
       "id": "elastic-strap-pull",
