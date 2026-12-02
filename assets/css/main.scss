@@ -457,6 +457,14 @@ body.home-layout .home-nav__links a:last-child {
     font-size: 0.95rem;
 }
 
+/* Author links use the same typography as unlinked names. */
+body.home-layout .publication__authors a,
+body.home-layout .publication__authors a:hover {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration: none;
+}
+
 .publication__body p:last-child {
     margin-bottom: 0;
 }

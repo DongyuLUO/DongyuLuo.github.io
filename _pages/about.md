@@ -68,7 +68,6 @@ redirect_from:
 <section class="home-section" id="publications">
   <div class="home-section__header">
     <h2>Publications</h2>
-    <span class="home-section__note">*Equal contribution</span>
   </div>
 
   <article class="publication">
@@ -82,8 +81,8 @@ redirect_from:
         <span class="badge badge--review">Under Review</span>
       </div>
       <h3>Upaya: Reinforcement Learning from Hands-On Human Help</h3>
-      <p>
-        <strong>Dongyu Luo*</strong>, Xu Shi*, Wensi Huang,
+      <p class="publication__authors">
+        <strong>Dongyu Luo</strong>, Xu Shi, Wensi Huang,
         <a href="https://www.weiyuliu.com/">Weiyu Liu</a>,
         <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
       </p>
@@ -104,9 +103,9 @@ redirect_from:
         <span class="badge badge--review">Under Review</span>
       </div>
       <h3>RoboTac: Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</h3>
-      <p>
-        <strong>Dongyu Luo*</strong>,
-        <a href="https://colinyu1.github.io/">Kelin Yu*</a>,
+      <p class="publication__authors">
+        <strong>Dongyu Luo</strong>,
+        <a href="https://colinyu1.github.io/">Kelin Yu</a>,
         <a href="https://ruohangao.github.io/">Ruohan Gao</a>.
       </p>
       <p class="publication__desc">
@@ -128,8 +127,8 @@ redirect_from:
         <span class="badge badge--workshop">ICCV CDEL Workshop <span>(Oral), 2025</span></span>
       </div>
       <h3>ControlTac: Scaling Tactile Data with Physically Controlled Tactile Image Generation</h3>
-      <p>
-        <strong>Dongyu Luo*</strong>, <a href="https://colinyu1.github.io/">Kelin Yu*</a>,
+      <p class="publication__authors">
+        <strong>Dongyu Luo</strong>, <a href="https://colinyu1.github.io/">Kelin Yu</a>,
         <a href="https://amirshahid.github.io/">Amir-Hossein Shahidzadeh</a>,
         <a href="https://users.umiacs.umd.edu/~fermulcm/">Cornelia Fermüller</a>,
         <a href="https://users.umiacs.umd.edu/~yiannis/">Yiannis Aloimonos</a>,
@@ -162,7 +161,7 @@ redirect_from:
         <span class="badge badge--report">Technical Report</span>
       </div>
       <h3>SimDiffPDE: Simple Diffusion Baselines for Solving Partial Differential Equations</h3>
-      <p>
+      <p class="publication__authors">
         <strong>Dongyu Luo</strong>, Jianyu Wu, Qianhong Ma, Jing Wang, Hairun Xie, <a href="https://xyue.io/">Xiangyu Yue</a>, <a href="https://scholar.google.com/citations?user=pw_0Z_UAAAAJ&amp;hl=en">Wanli Ouyang</a>, Miao Zhang, <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>.
       </p>
       <p class="publication__desc">
