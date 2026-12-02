@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 6,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -52,13 +52,6 @@
       "description": "",
       "src": "elastic-strap-pull-sync.mp4",
       "poster": "elastic-strap-pull-sync.jpg"
-    },
-    {
-      "id": "edge-assisted-flip",
-      "label": "Edge-Assisted Flip",
-      "description": "",
-      "src": "edge-assisted-flip-sync.mp4",
-      "poster": "edge-assisted-flip-sync.jpg"
     }
   ]
 }
