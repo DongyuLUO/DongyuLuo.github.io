@@ -48,7 +48,7 @@ function load(){
   const active=++revision;
   cancelFrame();video.pause();mediaBegan=false;status.hidden=true;
   contexts.forEach(ctx=>{ctx.fillStyle='#edf1f7';ctx.fillRect(0,0,320,240);});
-  const base='./assets/sensor-comparison-v2/'+selected;
+  const base='./assets/sensor-comparison-v2/'+(selected==='umd-m'?'umd-m-pedestal':selected);
   const still=new Image();
   still.onload=()=>{if(active===revision&&!mediaBegan)draw(still);};
   still.src=base+'.jpg';
