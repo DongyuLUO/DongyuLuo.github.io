@@ -148,8 +148,8 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
             <button type="button" data-cam="front">Front</button>
             <button type="button" data-cam="side">Side</button>
           </div>
-          <div class="rt-vp-bottom">
-            <span class="rt-vp-hint">Drag Object or Sensor handles · Click to switch target · Gel base prevents pass-through</span>
+          <div class="rt-vp-bottom" hidden style="display:none">
+            <span class="rt-vp-hint" role="status"></span>
           </div>
           <div class="rt-vp-loading" data-el="loading">Loading real GelSight Mini CAD &amp; RoboTac physics…</div>
         </div>
@@ -233,6 +233,16 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
   const qAll = (sel) => Array.from(container.querySelectorAll(sel));
 
   const viewport = q('[data-el="viewport"]');
+  const baseStopOverlay=viewport.querySelector('.rt-vp-bottom');
+  const baseStopMessage=baseStopOverlay.querySelector('.rt-vp-hint');
+  const showBaseStop=lift=>{
+    const stopped=lift>1e-8;
+    viewport.dataset.baseStop=stopped?'active':'clear';
+    baseStopOverlay.hidden=!stopped;
+    baseStopOverlay.style.display=stopped?'':'none';
+    const message=stopped?'Gel base reached · Lift to continue':'';
+    if(baseStopMessage.textContent!==message)baseStopMessage.textContent=message;
+  };
   const loadingEl = q('[data-el="loading"]');
   const geomSelect = q('[data-el="geometry"]');
   const depthCanvas = q('[data-el="depthCanvas"]');
@@ -288,7 +298,7 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
 
   let catalog = FALLBACK_CATALOG;
   try {
-    const catResp = await fetch(`${meshesPath}/objects/catalog.json?v=title-case`);
+    const catResp = await fetch(`${meshesPath}/objects/catalog.json?v=lean-studio`);
     if (catResp.ok) {
       const catJson = await catResp.json();
       if (Array.isArray(catJson.objects) && catJson.objects.length) {
@@ -578,9 +588,7 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
     const applyGelBaseGuard = () => {
       const rel=getRelativeEngineMatrix(sensorGroup,objectGroup);
       const {lift,pose}=liftAboveBase(rel,activeGuardTris);
-      viewport.dataset.baseStop=lift>1e-8?'active':'clear';
-      const hint=viewport.querySelector('.rt-vp-hint');
-      hint.textContent=lift>1e-8?'Gel base reached · lift to continue':'Drag Object or Sensor handles · Click to switch target · Orbit: drag empty space';
+      showBaseStop(lift);
       if(lift>0){
         const worldUp=new THREE.Vector3(0,0,lift*1000).applyQuaternion(sensorGroup.quaternion);
         if(selected==='sensor'&&!activeMacro) sensorGroup.position.sub(worldUp);
@@ -872,7 +880,7 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
       let mat = { R: rotEuler(objState.rx - senState.rx, objState.ry - senState.ry, objState.rz - senState.rz), tx: (objState.x - senState.x) * 0.001, ty: -(objState.y - senState.y) * 0.001, tz: -(objState.indent - senState.z) * 0.001 };
       const guarded=liftAboveBase(mat,engine.customMesh?.trisMeters);
       mat=guarded.pose;objState.indent-=1000*guarded.lift;
-      viewport.dataset.baseStop=guarded.lift>1e-8?'active':'clear';
+      showBaseStop(guarded.lift);
       if (!skipNative && requestNative(mat, resetH, ()=>step2D(true,true))) { drawStage(); return; }
       if (resetH) engine.resetMatrix(mat);
       else engine.stepMatrix(mat, 2);
@@ -957,7 +965,6 @@ export async function mountRoboTacStudio(container, { fullscreen = false, dataPa
     geomSelect.addEventListener('change',()=>{if(geomSelect.value!=='custom'){pause2D();load2DObj(geomSelect.value).catch(showUploadError);}});
     q('[data-el="reset"]').addEventListener('click',()=>{pause2D();clearUploadError();reset2D(customUpload?.name?.length ? .42 : (catalogById.get(currentId)?.defaultIndentMm||.40));});
     q('[data-el="arrowScale"]').addEventListener('change',e=>{arrowScale=Number(e.target.value);engine.renderMarkerCanvas(markerCtx,arrowScale);});
-    viewport.querySelector('.rt-vp-hint').textContent='Drag to move or rotate · Shift + drag to press · Alt + drag to orbit';
     q('[data-el="markersMode"]').addEventListener('change', (e) => {
       showMarkersRGB = e.target.value === 'w';
       if (!nativeAdapter?.show(showMarkersRGB)) engine.renderRGBCanvas(rgbCtx, { markers: showMarkersRGB });

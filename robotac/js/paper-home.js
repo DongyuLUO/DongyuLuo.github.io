@@ -79,7 +79,7 @@ function loadStudio(){
  frame.id='robo-studio-frame';
  frame.className='paper-studio-frame';
  frame.title='RoboTac Interactive Demo';
- frame.src='./demo.html?embed=1&v=stock-collapsible';
+ frame.src='./demo.html?embed=1&v=lean-studio';
  trigger.setAttribute('aria-expanded','true');
  studioFrame=frame;
  mount.replaceChildren(bar,frame);

@@ -18,10 +18,8 @@
   <script>if(new URLSearchParams(location.search).get("embed")==="1")document.body.classList.add("demo-body--embedded");</script>
   <header class="demo-header">
     <div class="demo-brand">
-      <span class="brand-mark">R</span>
       <div>
         <strong>RoboTac</strong> <span>Interactive Browser Studio</span>
-        <small>Live 2.5D Winkler–Pasternak + SE(3) Coulomb Friction + Analytical GelSight Mini Optics</small>
       </div>
     </div>
     <div class="demo-tips-inline">
@@ -38,7 +36,7 @@
   </main>
 
   <script type="module">
-    import { mountRoboTacStudio } from './js/studio-ui.js?v=title-case';
+    import { mountRoboTacStudio } from './js/studio-ui.js?v=lean-studio';
     const mount=document.getElementById('studio-root');
     const embedded=document.body.classList.contains('demo-body--embedded');
     if(embedded&&window.parent!==window){

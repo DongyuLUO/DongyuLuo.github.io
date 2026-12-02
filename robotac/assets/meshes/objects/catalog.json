@@ -60,12 +60,12 @@
       "id": "drive_cylinder",
       "label": "Drive Cylinder Ridge",
       "group": "Drive Indenter Suite",
-      "file": "./assets/meshes/objects/drive_cylinder.stl",
-      "triCount": 654,
+      "file": "./assets/meshes/objects/drive_cylinder_paired_low_v1.stl",
+      "triCount": 508,
       "dimsMm": [
-        13.0,
-        3.32,
-        6.43
+        16,
+        4.4,
+        4.4
       ],
       "defaultIndentMm": 0.4,
       "desc": "Smooth cylindrical ridge STL from Drive suite; ideal for testing path-dependent Coulomb stick-slip hysteresis."
@@ -74,12 +74,12 @@
       "id": "drive_triple_cylinder",
       "label": "Drive Triple Cylinder",
       "group": "Drive Indenter Suite",
-      "file": "./assets/meshes/objects/drive_triple_cylinder.stl",
-      "triCount": 1200,
+      "file": "./assets/meshes/objects/drive_triple_cylinder_paired_low_v1.stl",
+      "triCount": 1284,
       "dimsMm": [
-        13.6,
-        10.26,
-        6.72
+        13.3,
+        10,
+        3.9
       ],
       "defaultIndentMm": 0.4,
       "desc": "Three parallel ridges STL from Drive suite; demonstrates inter-ridge Winkler-Pasternak elastic membrane coupling."
