@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -57,8 +57,8 @@
       "id": "wall-pivot-flip",
       "label": "Wall-Pivot Flip",
       "description": "",
-      "src": "wall-pivot-flip-sync.mp4",
-      "poster": "wall-pivot-flip-sync.jpg"
+      "src": "wall-pivot-oem-sync.mp4",
+      "poster": "wall-pivot-oem-sync.jpg"
     }
   ]
 }
