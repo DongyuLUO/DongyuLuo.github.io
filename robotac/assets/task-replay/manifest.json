@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -45,6 +45,13 @@
       "description": "",
       "src": "peg-insertion-recenter-sync.mp4",
       "poster": "peg-insertion-recenter-sync.jpg"
+    },
+    {
+      "id": "elastic-strap-pull",
+      "label": "Elastic Strap Pull",
+      "description": "",
+      "src": "elastic-strap-pull-sync.mp4",
+      "poster": "elastic-strap-pull-sync.jpg"
     }
   ]
 }
