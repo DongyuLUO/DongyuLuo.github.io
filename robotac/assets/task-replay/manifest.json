@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -9,49 +9,36 @@
     "RGB with markers",
     "RGB without markers"
   ],
-  "method": "Scripted Franka Panda motion in Blender, with RoboTacOP computing the simulated GelSight response from the same registered contact motion. Depth scale shared (0\u2013600 \u00b5m, Viridis symlog), arrows 5\u00d7; one video packs all synchronized signals.",
+  "method": "Continuous Isaac PhysX manipulation and synchronized native RoboTac Depth, Markers and RGB.",
   "tasks": [
     {
-      "id": "drawer-pull",
-      "label": "Drawer pull",
-      "description": "Grip the rounded handle and pull the drawer along its rail.",
-      "src": "drawer-pull.mp4",
-      "poster": "drawer-pull.jpg"
-    },
-    {
-      "id": "usb-unplug",
-      "label": "USB unplug",
-      "description": "Grip the connector, withdraw it from its port, then lift the freed plug.",
-      "src": "usb-unplug.mp4",
-      "poster": "usb-unplug.jpg"
-    },
-    {
-      "id": "bottle-cap-twist",
-      "label": "Bottle cap twist",
-      "description": "Grip and rotate the cap while the bottle stays stationary.",
-      "src": "bottle-cap-twist.mp4",
-      "poster": "bottle-cap-twist.jpg"
-    },
-    {
-      "id": "screw-turn",
-      "label": "Screw turn",
-      "description": "Turn a threaded screw into a fixed collar; the grip and screw descend together.",
-      "src": "screw-turn.mp4",
-      "poster": "screw-turn.jpg"
-    },
-    {
-      "id": "lever-toggle",
-      "label": "Lever toggle",
-      "description": "Grip the ball end and move the lever through its hinge arc.",
-      "src": "lever-toggle.mp4",
-      "poster": "lever-toggle.jpg"
-    },
-    {
-      "id": "bead-seat",
-      "label": "Bead placement",
-      "description": "Pick up a small bead and place it into a receiving cup.",
-      "src": "bead-seat.mp4",
-      "poster": "bead-seat.jpg"
+      "id": "bottle-cap-retry",
+      "label": "Bottle Cap Grip",
+      "description": "",
+      "src": "bottle-cap-retry-sync.mp4",
+      "poster": "bottle-cap-retry-sync.jpg",
+      "phases": [
+        [
+          0,
+          ""
+        ],
+        [
+          0.74,
+          "Light Grip · 1 N Per Pad"
+        ],
+        [
+          3.31,
+          "Increase Grip"
+        ],
+        [
+          4.02,
+          "Firm Grip · 8 N Per Pad"
+        ],
+        [
+          5.54,
+          "Cap Released"
+        ]
+      ]
     }
   ]
 }
