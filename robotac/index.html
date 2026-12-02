@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoboTac: Scalable Vision-Based Tactile Sensor Simulation for Contact-Rich Manipulation</title>
 <meta name="description" content="RoboTac simulates deformation and optical tactile feedback for contact-rich robot manipulation.">
-<link rel="stylesheet" href="./css/style.css?v=33-fixed-readout-columns">
+<link rel="stylesheet" href="./css/style.css?v=34-blue-studio">
 <link rel="stylesheet" href="./css/paper-home.css?v=32-ios-safe-area">
+<link rel="stylesheet" href="./css/task-replay.css?v=1">
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
 <link rel="shortcut icon" href="./static/images/favicon.svg">
 </head>
@@ -158,7 +159,23 @@
     <p class="paper-clip-caption" aria-live="polite"></p>
   </div>
 </section>
+<section class="rt-task-replay" id="manipulation-replay" aria-labelledby="rt-task-title">
+  <header class="rt-task-head"><div><h2 id="rt-task-title">Tactile Feedback in Manipulation</h2></div>
+  <div class="rt-task-controls"><label>Task <select class="rt-task-pick" aria-label="Manipulation task"><option>Loading tasks…</option></select></label><label>Tactile RGB <select class="rt-task-mode"><option value="marked">w/ Markers</option><option value="markerless">w/o Markers</option></select></label></div></header>
+  <div class="rt-task-grid">
+    <figure class="rt-task-robot"><figcaption>Franka Panda</figcaption><canvas width="848" height="480" data-view="action" role="img" aria-label="Franka Panda manipulation animation"></canvas></figure>
+    <div class="rt-task-signals" aria-label="Synchronized tactile channels">
+      <figure><figcaption>Depth</figcaption><canvas width="320" height="240" data-view="depth" role="img" aria-label="Simulated gel depth"></canvas></figure>
+      <figure><figcaption>Markers</figcaption><canvas width="320" height="240" data-view="markers" role="img" aria-label="Simulated marker displacement"></canvas></figure>
+      <figure class="rt-task-rgb"><figcaption>Tactile RGB</figcaption><canvas width="320" height="240" data-view="rgb" role="img" aria-label="Simulated tactile RGB"></canvas></figure>
+    </div>
+  </div>
+  <div class="rt-task-footer"><div class="rt-task-player"><button type="button" class="rt-task-play">Play</button><button type="button" class="rt-task-restart">Restart</button></div><p class="rt-task-caption" aria-live="polite"></p></div>
+  <p class="rt-task-note">Scripted motion in simulation, not a physical robot trial.</p>
+  <video class="rt-task-video" hidden muted playsinline loop preload="metadata" aria-hidden="true"></video>
+</section>
 </main>
 <script type="module" src="./js/paper-home.js?v=41-umd-refined"></script>
+<script defer src="./js/task-replay.js?v=1"></script>
 </body>
 </html>

@@ -1,0 +1,19 @@
+.rt-task-replay{--rt-task-ink:#172235;--rt-task-muted:#516071;--rt-task-border:#e1e7ee;color:var(--rt-task-ink);margin:3.5rem auto;padding:clamp(1.1rem,3vw,2rem);border:1px solid var(--rt-task-border);border-radius:20px;background:#f9fbfd}
+.rt-task-head,.rt-task-footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.rt-task-head h2{margin:0 0 .42rem}.rt-task-head p,.rt-task-footer p,.rt-task-note{margin:0;color:var(--rt-task-muted)}
+.rt-task-controls,.rt-task-player{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap}
+.rt-task-controls label{color:var(--rt-task-muted);font-size:.8rem;display:grid;gap:.2rem}
+.rt-task-controls select,.rt-task-player button{font:inherit;font-weight:600;color:var(--rt-task-ink);background:#fff;border:1px solid #cbd6e4;border-radius:8px;padding:.48rem .7rem}
+.rt-task-controls select:focus-visible,.rt-task-player button:focus-visible{outline:2px solid #455ea5;outline-offset:2px}
+.rt-task-grid{display:grid;grid-template-columns:minmax(0,1.56fr) minmax(0,1fr);gap:.8rem;margin:1.2rem 0 .85rem;align-items:start}
+.rt-task-grid figure{margin:0;overflow:hidden;background:#fff;border:1px solid var(--rt-task-border);border-radius:12px}
+.rt-task-grid figcaption{padding:.42rem .65rem;min-height:1.15rem;color:var(--rt-task-ink);font-size:.76rem;font-weight:650;display:flex;justify-content:space-between;align-items:center;gap:.25rem;flex-wrap:wrap}
+.rt-task-grid figcaption span{font-weight:500;color:var(--rt-task-muted);font-size:.67rem}
+.rt-task-grid canvas{display:block;width:100%;height:auto;background:#23292e}
+.rt-task-signals{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.55rem}
+.rt-task-rgb{grid-column:1/-1;width:calc((100% - .55rem)/2);justify-self:center}
+.rt-task-note{font-size:.75rem;margin-top:.55rem}
+@media(max-width:690px){.rt-task-grid{grid-template-columns:1fr}.rt-task-footer{align-items:flex-start}.rt-task-head{align-items:flex-start}}
+
+.rt-task-replay{--rt-task-accent:var(--paper-blue,#455ea5)}.rt-task-controls select,.rt-task-player .rt-task-play{color:var(--rt-task-accent)}
+.rt-task-replay .rt-task-head h2{font:700 clamp(1.35rem,2.8vw,2rem)/1.13 var(--font);margin:0}
