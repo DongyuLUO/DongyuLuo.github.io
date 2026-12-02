@@ -13,10 +13,10 @@
         14.48630142211914,
         2.3499999046325684
       ],
-      "src": "taxim-optical-cad-umd-m-stock-step.mp4",
-      "poster": "taxim-optical-cad-umd-m-stock-step.jpg",
-      "sha256": "8db1e354555350f131a49503d9b944347f62697fd73905c21c5401e9ae469e71",
-      "poster_sha256": "bd34f15a18bc9946341d2f2c694c316223af5fab6b974eacaf3e8fa80d3feb01",
+      "src": "taxim-optical-cad-umd-m-stock-step-inner-edge.mp4",
+      "poster": "taxim-optical-cad-umd-m-stock-step-inner-edge.jpg",
+      "sha256": "75bf95474b086c222d06c9520c2930805a5031cb6ca03bad8d120dffb83fe07c",
+      "poster_sha256": "76ce1dad1c62e981201549a4fdf693b8072a4e333bd3c90dfd86b6b713466234",
       "width": 960,
       "height": 240,
       "crops": [
@@ -51,8 +51,8 @@
       "tactile_view_rotation_deg": 180,
       "stock_base_sha256": "aa3d1139d1f8a4ed707b98a3f4094dcf19a67bebdf707f5e8a2ff552791f30f5",
       "unchanged_lanes_sampled_mae": 0.0,
-      "rgb_antialias_input_sha256": "7e5fdcb245bcd0bac5424e853b04b4a6a0db3360d4fe4f5959863ab603e93854",
-      "rgb_output_note": "Same native trajectory, approved AA optical output."
+      "rgb_antialias_input_sha256": "f93aa364e7c664b9c9c68cd71f26bd47a822708cb9ae9c3c3c6b772e81236076",
+      "rgb_output_note": "Same native trajectory and unaltered physical fields. RoboTac RGB display uses geometry-aligned optical antialiasing on the inner-left UMD edge."
     },
     {
       "id": "ring",
@@ -461,10 +461,10 @@
         14.48630142211914,
         2.3499999046325684
       ],
-      "src": "hydro-optical-cad-umd-m-stock-step.mp4",
-      "poster": "hydro-optical-cad-umd-m-stock-step.jpg",
-      "sha256": "f5272eff9c57605aa6e93e0dcc6330b40ea644cafccdd9fdc8bd130535d5e3a7",
-      "poster_sha256": "4c59f016f1073a37850ff62b429b98b3d0419afd5f2edb4aacd6eea097f47831",
+      "src": "hydro-optical-cad-umd-m-stock-step-inner-edge.mp4",
+      "poster": "hydro-optical-cad-umd-m-stock-step-inner-edge.jpg",
+      "sha256": "ea16c95debfbf9fffa7252403ed283d21e015ccf1f1013524f50daf4a244c542",
+      "poster_sha256": "9fa095a2d2f7f86a27c56235b0cbdeb63393140a2a336e50acdc013de3690795",
       "width": 3840,
       "height": 480,
       "crops": [
@@ -535,10 +535,10 @@
       "tactile_view_rotation_deg": 180,
       "stock_base_sha256": "f1f460037c9311aa1d10ea386cfac44cb7079b8b112971b1b7c084888ecd77ff",
       "unchanged_lanes_sampled_mae": 0.23019151475694444,
-      "rgb_antialias_input_sha256": "7e5fdcb245bcd0bac5424e853b04b4a6a0db3360d4fe4f5959863ab603e93854",
-      "rgb_output_note": "Same native trajectory, approved AA optical output.",
-      "rgb_source": "taxim-optical-cad-umd-m-stock-step.mp4",
-      "rgb_source_sha256": "8db1e354555350f131a49503d9b944347f62697fd73905c21c5401e9ae469e71"
+      "rgb_antialias_input_sha256": "f93aa364e7c664b9c9c68cd71f26bd47a822708cb9ae9c3c3c6b772e81236076",
+      "rgb_output_note": "Same native trajectory and unaltered physical fields. RoboTac RGB display uses geometry-aligned optical antialiasing on the inner-left UMD edge.",
+      "rgb_source": "taxim-optical-cad-umd-m-stock-step-inner-edge.mp4",
+      "rgb_source_sha256": "75bf95474b086c222d06c9520c2930805a5031cb6ca03bad8d120dffb83fe07c"
     },
     {
       "id": "ring",
