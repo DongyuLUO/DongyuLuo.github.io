@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -36,8 +36,15 @@
       "id": "cup-grip",
       "label": "Cup Grip",
       "description": "",
-      "src": "cup-grip-compliance-sync.mp4",
-      "poster": "cup-grip-compliance-sync.jpg"
+      "src": "cup-grip-compliance-centered-sync.mp4",
+      "poster": "cup-grip-compliance-centered-sync.jpg"
+    },
+    {
+      "id": "peg-insertion",
+      "label": "Peg Insertion",
+      "description": "",
+      "src": "peg-insertion-recenter-sync.mp4",
+      "poster": "peg-insertion-recenter-sync.jpg"
     }
   ]
 }
