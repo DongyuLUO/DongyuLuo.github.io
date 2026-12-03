@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -15,8 +15,8 @@
       "id": "bottle-cap-retry",
       "label": "Bottle Cap Grip",
       "description": "",
-      "src": "bottle-cap-retry-sync.mp4",
-      "poster": "bottle-cap-retry-sync.jpg"
+      "src": "bottle-cap-factory-native-synchronized.mp4",
+      "poster": "bottle-cap-factory-native-synchronized.jpg"
     },
     {
       "id": "usb-unplug-retry",
@@ -29,36 +29,36 @@
       "id": "drawer-pull-retry",
       "label": "Drawer Pull",
       "description": "",
-      "src": "drawer-slate-studio-atlas.mp4",
-      "poster": "drawer-slate-studio-poster.jpg"
+      "src": "drawer-pull-factory-native-synchronized.mp4",
+      "poster": "drawer-pull-factory-native-synchronized.jpg"
     },
     {
       "id": "cup-grip",
       "label": "Cup Grip",
       "description": "",
-      "src": "cup-grip-compliance-centered-sync.mp4",
-      "poster": "cup-grip-compliance-centered-sync.jpg"
+      "src": "thin-cup-factory-native-synchronized.mp4",
+      "poster": "thin-cup-factory-native-synchronized.jpg"
     },
     {
       "id": "peg-insertion",
       "label": "Peg Insertion",
       "description": "",
-      "src": "peg-insertion-seated-hold-sync.mp4",
-      "poster": "peg-insertion-seated-hold-sync.jpg"
+      "src": "peg-insertion-factory-synchronized.mp4",
+      "poster": "peg-insertion-factory-synchronized.jpg"
     },
     {
       "id": "elastic-strap-pull",
       "label": "Elastic Strap Pull",
       "description": "",
-      "src": "elastic-strap-pull-sync.mp4",
-      "poster": "elastic-strap-pull-sync.jpg"
+      "src": "rubber-band-factory-synchronized.mp4",
+      "poster": "rubber-band-factory-synchronized.jpg"
     },
     {
       "id": "wall-pivot-flip",
       "label": "Wall-Pivot Flip",
       "description": "",
-      "src": "wall-pivot-oem-sync.mp4",
-      "poster": "wall-pivot-oem-sync.jpg"
+      "src": "wall-pivot-factory-atlas-web.mp4",
+      "poster": "wall-pivot-factory-poster.jpg"
     },
     {
       "id": "hex-nut-tapping",
