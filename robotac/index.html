@@ -7,7 +7,7 @@
 <meta name="description" content="RoboTac simulates deformation and optical tactile feedback for contact-rich robot manipulation.">
 <link rel="stylesheet" href="./css/style.css?v=35-select-inset">
 <link rel="stylesheet" href="./css/paper-home.css?v=33-collapsible">
-<link rel="stylesheet" href="./css/task-replay.css?v=7-select-inset">
+<link rel="stylesheet" href="./css/task-replay.css?v=9-factory-film">
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
 <link rel="shortcut icon" href="./static/images/favicon.svg">
 <link rel="stylesheet" href="./css/sensor-comparison.css?v=2">
@@ -178,7 +178,7 @@
   <div class="rt-task-grid">
     <figure class="rt-task-robot">
       <div class="rt-task-toolbar">
-        <div class="rt-task-controls"><label>Task <select class="rt-task-pick" aria-label="Manipulation task"><option value="bottle-cap-retry">Bottle Cap Grip</option><option value="usb-unplug-retry">USB Unplug</option><option value="drawer-pull-retry">Drawer Pull</option><option value="cup-grip">Cup Grip</option><option value="peg-insertion">Peg Insertion</option><option value="elastic-strap-pull">Elastic Strap Pull</option><option value="wall-pivot-flip">Wall-Pivot Flip</option></select></label></div>
+        <div class="rt-task-controls"><label>Task <select class="rt-task-pick" aria-label="Manipulation task"><option value="bottle-cap-retry">Bottle Cap Grip</option><option value="usb-unplug-retry">USB Unplug</option><option value="drawer-pull-retry">Drawer Pull</option><option value="cup-grip">Cup Grip</option><option value="peg-insertion">Peg Insertion</option><option value="elastic-strap-pull">Elastic Strap Pull</option><option value="wall-pivot-flip">Wall-Pivot Flip</option><option value="hex-nut-tapping">Hex Nut Tapping</option><option value="steel-bead-pour">Steel Bead Pour</option></select></label></div>
         <div class="rt-task-player"><button type="button" class="rt-task-play">Play</button><button type="button" class="rt-task-restart">Restart</button></div>
       </div>
       <canvas width="848" height="480" data-view="action" role="img" aria-label="Franka Panda manipulation animation"></canvas>
@@ -192,11 +192,18 @@
   </div>
   <video class="rt-task-video" hidden muted playsinline preload="metadata" aria-hidden="true"></video>
   </div>
+  <figure class="rt-factory-film">
+    <figcaption><h3>Factory Demo</h3></figcaption>
+    <video controls playsinline preload="none" poster="./assets/task-replay/factory-demo-usb.jpg" aria-label="RoboTac factory with synchronized tactile feedback">
+      <source src="./assets/task-replay/factory-demo-usb.mp4" type="video/mp4">
+      <a href="./assets/task-replay/factory-demo-usb.mp4">Download Factory Demo</a>
+    </video>
+  </figure>
   </div>
 </section>
 </main>
 <script type="module" src="./js/paper-home.js?v=43-lean-studio"></script>
-<script defer src="./js/task-replay.js?v=12-wall-oem"></script>
+<script defer src="./js/task-replay.js?v=16-factory-usb"></script>
 <script defer src="./js/sensor-comparison.js?v=3-umd-pedestal"></script>
 </body>
 </html>

@@ -5,6 +5,9 @@
   const $=q=>el.querySelector(q), video=$('video'), picker=$('.rt-task-pick'), mode=$('.rt-task-mode');
   const play=$('.rt-task-play'), restart=$('.rt-task-restart'), desc=$('.rt-task-caption');
   const panels=Array.from(el.querySelectorAll('canvas')).map(c=>[c,c.getContext('2d',{alpha:false})]);
+  const action=$('canvas[data-view=action]'), actionCtx=action.getContext('2d',{alpha:false});
+  const signals=$('.rt-task-signals');
+  const atlas={width:action.width,height:action.height,label:action.getAttribute('aria-label')};
   const finalFrame=document.createElement('canvas'),finalCtx=finalFrame.getContext('2d',{alpha:false});
   const dwellMs=900;
   let fb=null, requestedVideoFrame=false, poster=null, shown=null, task=null, generation=0, visible=false;
@@ -13,9 +16,23 @@
   function isCurrentVideo(){
     return task && video.currentSrc===new URL(task.src,assetRoot).href && video.readyState>=2;
   }
+  function applyLayout(next){
+    const paired=next.layout==='paired-rgb';
+    el.classList.toggle('rt-task-paired-rgb',paired);
+    signals.hidden=paired;
+    mode.disabled=paired;
+    const width=paired?next.width:atlas.width, height=paired?next.height:atlas.height;
+    if(action.width!==width)action.width=width;
+    if(action.height!==height)action.height=height;
+    action.setAttribute('aria-label',paired?'Robot manipulation and synchronized tactile RGB':atlas.label);
+  }
   function paint(src){
     if(!src)return;
     shown=src;
+    if(task?.layout==='paired-rgb'){
+      actionCtx.drawImage(src,0,0,action.width,action.height);
+      return;
+    }
     for(const [c,ctx] of panels){
       const crops={action:[0,0,848,480],depth:[848,0,320,240],markers:[1168,0,320,240],rgb:[mode.value==='marked'?848:1168,240,320,240]};
       ctx.drawImage(src,...crops[c.dataset.view],0,0,c.width,c.height);
@@ -115,13 +132,15 @@
   restart.addEventListener('click',rewind);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;reconcile();},{threshold:.05}).observe(el);
   document.addEventListener('visibilitychange',reconcile);
-  fetch(new URL('manifest.json?v=10-wall-oem',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
+  fetch(new URL('manifest.json?v=12-factory-usb',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
     picker.replaceChildren(...tasks.map(t=>new Option(t.label,t.id)));
+    const requestedTask=new URL(document.URL).searchParams.get('task');
+    if(tasks.some(t=>t.id===requestedTask))picker.value=requestedTask;
     function change(){
       const next=tasks.find(t=>t.id===picker.value);
       if(!next)return;
       const token=++generation;
-      stopWatch();clearHold();video.pause();task=next;setRate(0);
+      stopWatch();clearHold();video.pause();task=next;applyLayout(next);setRate(0);
       desc.textContent='';poster=null;shown=null;
       const img=new Image();
       img.onload=()=>{if(token!==generation)return;poster=img;if(video.paused&&video.currentTime===0&&!hold)paint(img)};

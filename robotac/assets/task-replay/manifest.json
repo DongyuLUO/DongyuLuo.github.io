@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "width": 1488,
   "height": 480,
   "lane_order": [
@@ -9,7 +9,7 @@
     "RGB with markers",
     "RGB without markers"
   ],
-  "method": "Continuous Isaac PhysX manipulation and synchronized native RoboTac Depth, Markers and RGB.",
+  "method": "Isaac PhysX manipulation and synchronized native RoboTac tactile outputs.",
   "tasks": [
     {
       "id": "bottle-cap-retry",
@@ -22,8 +22,8 @@
       "id": "usb-unplug-retry",
       "label": "USB Unplug",
       "description": "",
-      "src": "usb-unplug-physx-release-sync.mp4",
-      "poster": "usb-unplug-physx-release-sync.jpg"
+      "src": "usb-unplug-factory-synchronized.mp4",
+      "poster": "usb-unplug-factory-synchronized.jpg"
     },
     {
       "id": "drawer-pull-retry",
@@ -59,6 +59,26 @@
       "description": "",
       "src": "wall-pivot-oem-sync.mp4",
       "poster": "wall-pivot-oem-sync.jpg"
+    },
+    {
+      "id": "hex-nut-tapping",
+      "label": "Hex Nut Tapping",
+      "description": "",
+      "layout": "paired-rgb",
+      "width": 1280,
+      "height": 720,
+      "src": "hex-nut-seven-taps-v4.mp4",
+      "poster": "hex-nut-seven-taps-v4.jpg"
+    },
+    {
+      "id": "steel-bead-pour",
+      "label": "Steel Bead Pour",
+      "description": "",
+      "layout": "paired-rgb",
+      "width": 1152,
+      "height": 648,
+      "src": "steel-bead-pour-v2.mp4",
+      "poster": "steel-bead-pour-v2.jpg"
     }
   ]
 }
