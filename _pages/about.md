@@ -168,7 +168,7 @@ redirect_from:
         We reformulate general partial differential equation (PDE) solving as conditional generation with plain diffusion Transformers across regular grids, structured meshes, and point clouds. By introducing multi-scale noise and test-time ensembling, SimDiffPDE effectively captures both low- and high-frequency physical patterns across fluid dynamics and solid mechanics benchmarks.
       </p>
       <p class="publication__links">
-        <a href="files/SimDiffPDE.pdf">PDF</a>
+        <a href="files/SimDiffPDE.pdf">Paper</a>
       </p>
     </div>
   </article>
