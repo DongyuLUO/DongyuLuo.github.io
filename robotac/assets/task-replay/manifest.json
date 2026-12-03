@@ -74,11 +74,55 @@
       "id": "steel-bead-pour",
       "label": "Steel Bead Pour",
       "description": "",
-      "layout": "paired-rgb",
-      "width": 1152,
-      "height": 648,
-      "src": "steel-bead-pour-v2.mp4",
-      "poster": "steel-bead-pour-v2.jpg"
+      "layout": "dual-arm-atlas",
+      "width": 1792,
+      "height": 720,
+      "src": "steel-bead-pour-v2-dual-arm.mp4",
+      "poster": "steel-bead-pour-v2-dual-arm.jpg",
+      "crops": {
+        "action": [
+          320,
+          36,
+          1152,
+          648
+        ],
+        "left-depth": [
+          0,
+          0,
+          320,
+          240
+        ],
+        "left-markers": [
+          0,
+          240,
+          320,
+          240
+        ],
+        "left-rgb": [
+          0,
+          480,
+          320,
+          240
+        ],
+        "right-depth": [
+          1472,
+          0,
+          320,
+          240
+        ],
+        "right-markers": [
+          1472,
+          240,
+          320,
+          240
+        ],
+        "right-rgb": [
+          1472,
+          480,
+          320,
+          240
+        ]
+      }
     }
   ]
 }

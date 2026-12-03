@@ -56,3 +56,26 @@
 .rt-factory-film{width:100%;margin:clamp(1.5rem,4vw,3rem) auto 0;text-align:center}
 .rt-factory-film h3{margin:0 0 .85rem}
 .rt-factory-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#121820;border-radius:12px}
+
+/* Dual-arm atlas: independent, synchronized cards with no overlays on the action. */
+.rt-task-dual-stack[hidden],.rt-task-dual-arm .rt-task-signals[hidden]{display:none}
+.rt-task-dual-arm .rt-task-grid{
+  grid-template-columns:minmax(0,1fr) minmax(0,4.1fr) minmax(0,1fr);
+  grid-template-areas:"left action right";
+  align-items:center;
+}
+.rt-task-dual-arm .rt-task-robot{grid-area:action;min-width:0}
+.rt-task-dual-left{grid-area:left}
+.rt-task-dual-right{grid-area:right}
+.rt-task-dual-stack{display:grid;gap:clamp(.32rem,.75vw,.56rem);min-width:0}
+.rt-task-dual-stack h3{margin:0 0 .1rem;color:var(--rt-task-muted);text-align:center;font-size:.81rem;line-height:1.12;font-weight:650}
+.rt-task-dual-stack figure{min-width:0}
+.rt-task-dual-stack figcaption{justify-content:center;min-height:0;line-height:1.15;padding:.27rem .2rem;text-align:center}
+.rt-task-dual-stack canvas{aspect-ratio:4/3}
+@media(max-width:690px){
+  .rt-task-dual-arm .rt-task-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-areas:"action action" "left right";
+    align-items:start;
+  }
+}
