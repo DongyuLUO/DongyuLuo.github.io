@@ -72,52 +72,52 @@
       "label": "Steel Bead Pour",
       "description": "",
       "layout": "dual-arm-atlas",
-      "width": 1152,
-      "height": 576,
-      "src": "steel-bead-pour-dual-marker-v4.mp4",
-      "poster": "steel-bead-pour-dual-marker-v4.jpg",
+      "width": 1792,
+      "height": 720,
+      "src": "steel-bead-pour-matched-markers-atlas.mp4",
+      "poster": "steel-bead-pour-matched-markers-atlas.jpg",
       "crops": {
         "action": [
-          232,
-          111,
-          688,
-          387
+          320,
+          36,
+          1152,
+          648
         ],
         "left-depth": [
-          22,
-          92,
-          200,
-          150
+          0,
+          0,
+          320,
+          240
         ],
         "left-markers": [
-          22,
-          254,
-          200,
-          150
+          0,
+          240,
+          320,
+          240
         ],
         "left-rgb": [
-          22,
-          416,
-          200,
-          150
+          0,
+          480,
+          320,
+          240
         ],
         "right-depth": [
-          930,
-          92,
-          200,
-          150
+          1472,
+          0,
+          320,
+          240
         ],
         "right-markers": [
-          930,
-          254,
-          200,
-          150
+          1472,
+          240,
+          320,
+          240
         ],
         "right-rgb": [
-          930,
-          416,
-          200,
-          150
+          1472,
+          480,
+          320,
+          240
         ]
       }
     }
