@@ -132,7 +132,7 @@
   restart.addEventListener('click',rewind);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;reconcile();},{threshold:.05}).observe(el);
   document.addEventListener('visibilitychange',reconcile);
-  fetch(new URL('manifest.json?v=13-factory-tasks',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
+  fetch(new URL('manifest.json?v=12-factory-usb',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
     picker.replaceChildren(...tasks.map(t=>new Option(t.label,t.id)));
     const requestedTask=new URL(document.URL).searchParams.get('task');
     if(tasks.some(t=>t.id===requestedTask))picker.value=requestedTask;
