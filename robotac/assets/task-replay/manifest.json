@@ -74,8 +74,8 @@
       "layout": "dual-arm-atlas",
       "width": 1792,
       "height": 720,
-      "src": "steel-bead-pour-matched-markers-atlas.mp4",
-      "poster": "steel-bead-pour-matched-markers-atlas.jpg",
+      "src": "steel-bead-pour-rigid-smooth-3x-atlas.mp4",
+      "poster": "steel-bead-pour-rigid-smooth-3x-atlas.jpg",
       "crops": {
         "action": [
           320,
