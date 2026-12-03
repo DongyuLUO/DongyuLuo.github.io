@@ -50,8 +50,8 @@
       "id": "elastic-strap-pull",
       "label": "Elastic Strap Pull",
       "description": "",
-      "src": "elastic-strap-pull-sync.mp4",
-      "poster": "elastic-strap-pull-sync.jpg"
+      "src": "rubber-band-hanging-sync.mp4",
+      "poster": "rubber-band-hanging-sync.jpg"
     },
     {
       "id": "wall-pivot-flip",
@@ -64,11 +64,8 @@
       "id": "hex-nut-tapping",
       "label": "Hex Nut Tapping",
       "description": "",
-      "layout": "paired-rgb",
-      "width": 1280,
-      "height": 720,
-      "src": "hex-nut-seven-taps-v4.mp4",
-      "poster": "hex-nut-seven-taps-v4.jpg"
+      "src": "hex-nut-tapping-v5-native-atlas.mp4",
+      "poster": "hex-nut-tapping-v5-native-atlas.jpg"
     },
     {
       "id": "steel-bead-pour",
