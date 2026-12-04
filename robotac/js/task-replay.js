@@ -167,7 +167,10 @@
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;reconcile();},{threshold:.05}).observe(el);
   document.addEventListener('visibilitychange',reconcile);
   fetch(new URL('manifest.json?v=20-peg-moving-dots',assetRoot)).then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(({tasks})=>{
-    picker.replaceChildren(...tasks.map(t=>new Option(t.label,t.id)));
+    const defaultId='steel-bead-pour';
+    const featured=tasks.find(t=>t.id===defaultId);
+    const orderedTasks=featured?[featured,...tasks.filter(t=>t.id!==defaultId)]:tasks;
+    picker.replaceChildren(...orderedTasks.map(t=>new Option(t.label,t.id)));
     const requestedTask=new URL(document.URL).searchParams.get('task');
     if(tasks.some(t=>t.id===requestedTask))picker.value=requestedTask;
     function change(){
