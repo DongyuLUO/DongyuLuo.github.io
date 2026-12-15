@@ -22,14 +22,7 @@ redirect_from:
   </div>
   <div class="home-intro__content">
     <p class="home-intro__eyebrow">Robotics Researcher</p>
-    <!-- <p class="home-intro__eyebrow">Incoming Ph.D. Student</p> -->
     <h1>Dongyu Luo</h1>
-    <!--
-    <p>
-      I will be pursuing my Ph.D. at the National University of Singapore under the supervision of Prof.
-      <a href="https://www.weiyuliu.com/">Weiyu Liu</a>.
-    </p>
-    -->
     <p>
       I am a robotics researcher at <strong>Sharpa</strong>, working closely with Prof.
       <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and
@@ -262,18 +255,6 @@ redirect_from:
   </div>
 
   <div class="timeline">
-    <!--
-    <div class="timeline__item">
-      <div class="timeline__content">
-        <div class="timeline__head">
-          <strong class="timeline__institution">National University of Singapore</strong>
-          <time class="timeline__date">Fall 2027 –</time>
-        </div>
-        <span class="timeline__role">Incoming Ph.D. Student in Computer Science</span>
-        <span class="timeline__meta">Advisor: Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a></span>
-      </div>
-    </div>
-    -->
     <div class="timeline__item">
       <div class="timeline__logo-box">
         <img class="timeline__logo timeline__logo--light timeline__logo--hku" src="images/logo_hku.png" alt="The University of Hong Kong logo">
