@@ -265,7 +265,7 @@ redirect_from:
           <strong class="timeline__institution">The University of Hong Kong</strong>
           <time class="timeline__date">Sep 2022 – Aug 2026</time>
         </div>
-        <span class="timeline__role">Top 3 · First Class Honours · Dean’s Honours List</span>
+        <span class="timeline__role">Bachelor of Science · Top 3 · First Class Honours · Dean’s Honours List</span>
       </div>
     </div>
 
