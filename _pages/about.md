@@ -33,7 +33,7 @@ redirect_from:
       Multisensory Machine Intelligence Lab at the <strong>University of Maryland</strong>.
     </p>
     <p>
-      I received my Bachelor of Science in Decision Analytics from
+      I graduated from
       <strong>The University of Hong Kong</strong>. Previously, I conducted research at the
       <strong>Shanghai Artificial Intelligence Laboratory</strong>, and I am deeply grateful to
       Dr. <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&amp;hl=en">Shixiang Tang</a>
@@ -265,7 +265,7 @@ redirect_from:
           <strong class="timeline__institution">The University of Hong Kong</strong>
           <time class="timeline__date">Sep 2022 – Aug 2026</time>
         </div>
-        <span class="timeline__role">B.Sc. in Decision Analytics · Top 3 · First Class Honours · Dean’s Honours List</span>
+        <span class="timeline__role">Top 3 · First Class Honours · Dean’s Honours List</span>
       </div>
     </div>
 
