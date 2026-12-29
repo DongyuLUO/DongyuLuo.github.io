@@ -24,11 +24,10 @@ redirect_from:
     <p class="home-intro__eyebrow">Robotics Researcher</p>
     <h1>Dongyu Luo</h1>
     <p>
-      I am a robotics researcher at <strong>Sharpa</strong>, working closely with Prof.
-      <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and
-      <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a>.
+      I am a robotics researcher at <strong>Sharpa</strong>, working closely with Mr. <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a> and
+      Mr. <a href="https://www.weiyuliu.com/">Weiyu Liu</a>.
       I also work closely with
-      <a href="https://colinyu1.github.io/">Kelin Yu</a> and
+      Mr. <a href="https://colinyu1.github.io/">Kelin Yu</a> and
       Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a> at the
       Multisensory Machine Intelligence Lab at the <strong>University of Maryland</strong>.
     </p>
@@ -213,7 +212,7 @@ redirect_from:
           <time class="timeline__date">Jul 2026 – Present</time>
         </div>
         <span class="timeline__role">Research Intern</span>
-        <span class="timeline__meta">Advisors: Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a></span>
+        <span class="timeline__meta">Advisors: Mr. <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a> and Mr. <a href="https://www.weiyuliu.com/">Weiyu Liu</a></span>
       </div>
     </div>
 
@@ -228,7 +227,7 @@ redirect_from:
           <time class="timeline__date">Jan 2025 – Present</time>
         </div>
         <span class="timeline__role">Research Intern</span>
-        <span class="timeline__meta">Advisors: Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a> and <a href="https://colinyu1.github.io/">Kelin Yu</a></span>
+        <span class="timeline__meta">Advisors: Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a> and Mr. <a href="https://colinyu1.github.io/">Kelin Yu</a></span>
       </div>
     </div>
 
