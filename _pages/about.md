@@ -26,7 +26,7 @@ redirect_from:
     <p>
       I am a robotics researcher at <strong>Sharpa</strong>, working closely with Prof.
       <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and
-      <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
+      <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a>.
       I also work closely with
       <a href="https://colinyu1.github.io/">Kelin Yu</a> and
       Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a> at the
@@ -77,7 +77,7 @@ redirect_from:
       <p class="publication__authors">
         <strong>Dongyu Luo</strong>, Xu Shi, Wensi Huang,
         <a href="https://www.weiyuliu.com/">Weiyu Liu</a>,
-        <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a>.
+        <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a>.
       </p>
       <p class="publication__desc">
         We introduce Upaya, a real-world reinforcement learning paradigm that adapts deployed robot policies from brief hands-on human help without teleoperation hardware or action labels. When a rollout drifts toward failure, a human simply pauses execution to guide the arm, adjust the fingers, or reposition objects, producing verified state-preference pairs that reveal which states are preferable rather than how to act. Built on a frozen base policy, Upaya-RL converts these state preferences into critic value rankings and progress-based action guidance to learn residual action edits online.
@@ -213,7 +213,7 @@ redirect_from:
           <time class="timeline__date">Jul 2026 – Present</time>
         </div>
         <span class="timeline__role">Research Intern</span>
-        <span class="timeline__meta">Advisors: Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and <a href="https://openreview.net/profile?id=~Kaifeng_Zhang1">Kaifeng Zhang</a></span>
+        <span class="timeline__meta">Advisors: Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a> and <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a></span>
       </div>
     </div>
 
