@@ -25,7 +25,7 @@ redirect_from:
     <h1>Dongyu Luo</h1>
     <p>
       I am a robotics researcher at <strong>Sharpa</strong>, working closely with Mr. <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a> and
-      Mr. <a href="https://www.weiyuliu.com/">Weiyu Liu</a>.
+      Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a>.
       I also work closely with
       Mr. <a href="https://colinyu1.github.io/">Kelin Yu</a> and
       Prof. <a href="https://ruohangao.github.io/">Ruohan Gao</a> at the
@@ -212,7 +212,7 @@ redirect_from:
           <time class="timeline__date">Jul 2026 – Present</time>
         </div>
         <span class="timeline__role">Research Intern</span>
-        <span class="timeline__meta">Advisors: Mr. <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a> and Mr. <a href="https://www.weiyuliu.com/">Weiyu Liu</a></span>
+        <span class="timeline__meta">Advisors: Mr. <a href="https://alexkfzhang.github.io/">Kaifeng Zhang</a> and Prof. <a href="https://www.weiyuliu.com/">Weiyu Liu</a></span>
       </div>
     </div>
 
