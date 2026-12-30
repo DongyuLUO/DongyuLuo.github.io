@@ -185,7 +185,7 @@ redirect_from:
       <p class="publication__links">
         <a href="https://wing-wing.intern-ai.org.cn/">Project Page</a>
         <a href="https://www.yicai.com/news/102401731.html" hreflang="zh">Yicai</a>
-        <a href="https://sh.people.com.cn/n2/2024/1214/c134768-41075483.html" hreflang="zh">People’s Daily Online</a>
+        <a href="http://sh.people.com.cn/n2/2024/1214/c134768-41075483.html" hreflang="zh">People’s Daily Online</a>
         <a href="https://www.sh.chinanews.com.cn/swzx/2024-07-06/126265.shtml" hreflang="zh">China News Network</a>
       </p>
     </div>
