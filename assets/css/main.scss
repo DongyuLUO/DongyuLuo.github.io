@@ -433,30 +433,8 @@ body.home-layout .home-nav__links a:last-child {
     object-fit: cover;
 }
 
-/* Give the airfoil workflow room for its parameter labels. */
 #selected-projects {
     scroll-margin-top: 76px;
-}
-
-#selected-projects .publication__media {
-    aspect-ratio: 2 / 1;
-    max-width: none;
-}
-
-@media (min-width: 761px) {
-    #selected-projects .publication {
-        grid-template-columns: 50% minmax(0, 1fr);
-        align-items: center;
-    }
-}
-
-#selected-projects .publication__body h3 {
-    font-size: 1.14rem;
-    margin-bottom: 0.35rem;
-}
-
-#selected-projects .project-team {
-    line-height: 1.5;
 }
 
 /* Clip the leading slash when a link wraps to the start of a line. */

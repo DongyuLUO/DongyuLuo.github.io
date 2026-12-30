@@ -180,7 +180,7 @@ redirect_from:
         <span class="badge badge--workshop">WAIC 2024</span>
       </div>
       <h3>Intern Wing-Wing</h3>
-      <p class="project-team">Shanghai AI Lab &amp; COMAC</p>
+      <p class="publication__authors">Shanghai AI Lab &amp; COMAC</p>
       <p class="publication__desc">Wing-Wing generates supercritical airfoils from design parameters such as leading-edge radius and trailing-edge angle. Engineers can refine the profile interactively and inspect the result in 3D.</p>
       <p class="publication__links">
         <a href="https://wing-wing.intern-ai.org.cn/">Project Page</a>
@@ -209,6 +209,7 @@ redirect_from:
         <span class="badge badge--workshop">CoRL 2026 · SPIN Workshop</span>
       </div>
       <h3>The Robotic Origami Challenge</h3>
+      <p class="publication__authors">Sharpa</p>
       <p class="publication__desc">
         Trained and deployed challenge baselines based on Sharpa’s CraftNet, delivering the training dataset, baseline model, and on-site live demonstrations for the IROS 2026 Robotic Origami Challenge and CoRL 2026 SPIN Workshop.
       </p>
