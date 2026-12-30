@@ -433,6 +433,55 @@ body.home-layout .home-nav__links a:last-child {
     object-fit: cover;
 }
 
+/* Give the airfoil workflow room for its parameter labels. */
+#selected-projects {
+    scroll-margin-top: 76px;
+}
+
+#selected-projects .publication__media {
+    aspect-ratio: 2 / 1;
+    max-width: none;
+}
+
+@media (min-width: 761px) {
+    #selected-projects .publication {
+        grid-template-columns: 50% minmax(0, 1fr);
+        align-items: center;
+    }
+}
+
+#selected-projects .publication__body h3 {
+    font-size: 1.14rem;
+    margin-bottom: 0.35rem;
+}
+
+#selected-projects .project-team {
+    line-height: 1.5;
+}
+
+/* Clip the leading slash when a link wraps to the start of a line. */
+#selected-projects .publication__links {
+    gap: 0.25rem 1.1rem;
+    overflow: hidden;
+}
+
+#selected-projects .publication__links a {
+    position: relative;
+    white-space: nowrap;
+    outline-offset: -1px;
+}
+
+#selected-projects .publication__links a + a::before {
+    content: "/";
+    position: absolute;
+    right: 100%;
+    width: 1.1rem;
+    text-align: center;
+    color: var(--home-muted);
+    font-weight: 400;
+    pointer-events: none;
+}
+
 /* The challenge video's logo and captions sit near the frame edges. */
 #challenges .publication__media {
     aspect-ratio: 16 / 9;
